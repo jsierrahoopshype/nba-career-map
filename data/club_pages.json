@@ -11744,7 +11744,7 @@
           "player": "Tyler Cook",
           "years": "2020",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -24285,7 +24285,7 @@
           "player": "Tyler Cook",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -26643,7 +26643,7 @@
           "player": "Tyler Cook",
           "years": "2023",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -35871,7 +35871,7 @@
           "player": "Tyler Cook",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -38285,7 +38285,7 @@
           "player": "Tyler Cook",
           "years": "2021",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -64436,7 +64436,7 @@
           "player": "Tyler Cook",
           "years": "2019–2020, 2020",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -69589,7 +69589,7 @@
           "player": "Tyler Cook",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -129741,7 +129741,7 @@
       "city": "Klaipėda",
       "state": "",
       "country": "Lithuania",
-      "count": 11,
+      "count": 12,
       "roster": [
         {
           "player": "Arinze Onuaku",
@@ -129819,9 +129819,21 @@
           "status": "retired",
           "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
+        },
+        {
+          "player": "Tyler Cook",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Neptūnas Klaipėda",
+          "nationality": "United States"
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Canton Charge",
+          "shared": 3
+        },
         {
           "type": "club",
           "name": "Sioux Falls Skyforce",
@@ -129844,22 +129856,17 @@
         },
         {
           "type": "club",
-          "name": "Aris Thessaloniki",
+          "name": "Oklahoma City Blue",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Canton Charge",
+          "name": "Windy City Bulls",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Tulsa 66ers",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Lietuvos rytas",
+          "name": "Joventut Badalona",
           "shared": 2
         }
       ]
@@ -138687,7 +138694,7 @@
           "player": "Tyler Cook",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         }
       ],
@@ -167802,7 +167809,7 @@
           "player": "Tyler Cook",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -176266,7 +176273,7 @@
           "player": "Tyler Cook",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -193210,7 +193217,7 @@
           "player": "Tyler Cook",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Jilin Northeast Tigers",
+          "last_team": "Neptūnas Klaipėda",
           "nationality": "United States"
         },
         {
@@ -266170,8 +266177,15 @@
       "city": "Kenner",
       "state": "Louisiana",
       "country": "USA",
-      "count": 5,
+      "count": 6,
       "roster": [
+        {
+          "player": "AJ Johnson",
+          "years": "2026",
+          "status": "nba_active",
+          "last_team": "New Orleans Pelicans",
+          "nationality": "United States"
+        },
         {
           "player": "Hunter Dickinson",
           "years": "2026–present",
@@ -266214,7 +266228,17 @@
         },
         {
           "type": "club",
+          "name": "Capital City Go-Go",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Rio Grande Valley Vipers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Texas Legends",
           "shared": 1
         },
         {
@@ -266224,7 +266248,7 @@
         },
         {
           "type": "club",
-          "name": "Capital City Go-Go",
+          "name": "Wisconsin Herd",
           "shared": 1
         },
         {
@@ -266234,18 +266258,8 @@
         },
         {
           "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Texas Legends",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Idaho Stampede",
-          "shared": 0
+          "name": "Illawarra Hawks",
+          "shared": 1
         }
       ]
     },
