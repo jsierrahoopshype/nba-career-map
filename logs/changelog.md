@@ -1,3 +1,19 @@
+## 2026-11-29 — incremental run
+
+- Players updated: **546** (1 new)
+- New teams discovered: **2**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **1** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+- New teams: Seattle SuperSonics / , Oklahoma City Thunder, South Bay Lakers / Coachella Valley Lakers
+  - Georgios Kalaitzakis: Promitheas Patras → AEK Athens
+  - Lawson Lovering: Memphis Hustle → Memphis Grizzlies
+  - Lawson Lovering: [overseas_active → nba_active]
+
 ## 2026-11-28 — incremental run
 
 - Players updated: **514** (1 new)

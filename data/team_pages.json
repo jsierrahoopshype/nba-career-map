@@ -72829,8 +72829,8 @@
           "player": "Lawson Lovering",
           "years": "2026",
           "stint_team": "Los Angeles Lakers",
-          "status": "overseas_active",
-          "current_team": "Memphis Hustle",
+          "status": "nba_active",
+          "current_team": "Memphis Grizzlies",
           "current_country": "USA"
         },
         {
@@ -75298,8 +75298,8 @@
         },
         {
           "player": "Lawson Lovering",
-          "status": "overseas_active",
-          "current_team": "Memphis Hustle",
+          "status": "nba_active",
+          "current_team": "Memphis Grizzlies",
           "country": "USA"
         },
         {
@@ -77539,8 +77539,16 @@
           "player": "Lawson Lovering",
           "years": "2026",
           "stint_team": "Memphis Grizzlies",
-          "status": "overseas_active",
-          "current_team": "Memphis Hustle",
+          "status": "nba_active",
+          "current_team": "Memphis Grizzlies",
+          "current_country": "USA"
+        },
+        {
+          "player": "Lawson Lovering",
+          "years": "2026–present",
+          "stint_team": "Memphis Grizzlies",
+          "status": "nba_active",
+          "current_team": "Memphis Grizzlies",
           "current_country": "USA"
         },
         {
@@ -79162,12 +79170,6 @@
           "nationality": "United States"
         },
         {
-          "player": "Lawson Lovering",
-          "status": "overseas_active",
-          "current_team": "Memphis Hustle",
-          "country": "USA"
-        },
-        {
           "player": "Luke Kennard",
           "status": "nba_active",
           "current_team": "Phoenix Suns",
@@ -79463,7 +79465,7 @@
           "nationality": "United States"
         }
       ],
-      "roster_count": 337,
+      "roster_count": 338,
       "alumni_count": 325,
       "related": [
         {
@@ -84818,7 +84820,7 @@
           "years": "2021",
           "stint_team": "Milwaukee Bucks",
           "status": "overseas_active",
-          "current_team": "Promitheas Patras",
+          "current_team": "AEK Athens",
           "current_country": "Greece",
           "nationality": "Greece"
         },
@@ -87945,7 +87947,7 @@
         {
           "player": "Georgios Kalaitzakis",
           "status": "overseas_active",
-          "current_team": "Promitheas Patras",
+          "current_team": "AEK Athens",
           "country": "Greece",
           "nationality": "Greece"
         },
@@ -103058,7 +103060,7 @@
           "years": "2022",
           "stint_team": "Oklahoma City Thunder",
           "status": "overseas_active",
-          "current_team": "Promitheas Patras",
+          "current_team": "AEK Athens",
           "current_country": "Greece",
           "nationality": "Greece"
         },
@@ -105737,7 +105739,7 @@
         {
           "player": "Georgios Kalaitzakis",
           "status": "overseas_active",
-          "current_team": "Promitheas Patras",
+          "current_team": "AEK Athens",
           "country": "Greece",
           "nationality": "Greece"
         },
