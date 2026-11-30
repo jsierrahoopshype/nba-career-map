@@ -5401,12 +5401,12 @@
         },
         {
           "type": "club",
-          "name": "Pau-Orthez",
+          "name": "PAOK Thessaloniki",
           "shared": 6
         },
         {
           "type": "club",
-          "name": "PAOK Thessaloniki",
+          "name": "Pau-Orthez",
           "shared": 6
         },
         {
@@ -23459,7 +23459,7 @@
           "player": "Justin Anderson",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -38476,7 +38476,7 @@
           "player": "Chris Livingston",
           "years": "2023–2025",
           "status": "overseas_active",
-          "last_team": "Capital City Go-Go",
+          "last_team": "Shandong Heroes",
           "nationality": "United States"
         },
         {
@@ -39217,9 +39217,9 @@
         },
         {
           "player": "Chris Livingston",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
-          "last_team": "Capital City Go-Go",
+          "last_team": "Shandong Heroes",
           "nationality": "United States"
         },
         {
@@ -43749,7 +43749,7 @@
           "player": "Justin Anderson",
           "years": "2021–2023",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -46386,7 +46386,7 @@
         },
         {
           "player": "Hassani Gravett",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
           "last_team": "Pallacanestro Cantù",
           "nationality": "United States"
@@ -53446,7 +53446,7 @@
           "player": "Justin Anderson",
           "years": "2015–2016",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -54300,7 +54300,7 @@
           "player": "Justin Anderson",
           "years": "2020",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -55038,7 +55038,7 @@
           "player": "Justin Anderson",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -63387,7 +63387,7 @@
           "player": "Justin Anderson",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -70787,7 +70787,7 @@
           "player": "Chris Livingston",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Capital City Go-Go",
+          "last_team": "Shandong Heroes",
           "nationality": "United States"
         },
         {
@@ -72252,7 +72252,7 @@
       "city": "Thessaloniki",
       "state": "",
       "country": "Greece",
-      "count": 57,
+      "count": 58,
       "roster": [
         {
           "player": "Aleksandar Radojevic",
@@ -72469,6 +72469,13 @@
           "years": "2016–2017, 2022–2023",
           "status": "overseas_active",
           "last_team": "Vikos Falcons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Justin Anderson",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -84949,7 +84956,7 @@
           "player": "Justin Anderson",
           "years": "2023",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -112180,12 +112187,12 @@
         },
         {
           "type": "club",
-          "name": "Pau-Orthez",
+          "name": "PAOK Thessaloniki",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "PAOK Thessaloniki",
+          "name": "Pau-Orthez",
           "shared": 1
         },
         {
@@ -162278,9 +162285,9 @@
         },
         {
           "player": "Justin Anderson",
-          "years": "2025–present",
+          "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Dubai Basketball",
+          "last_team": "PAOK Thessaloniki",
           "nationality": "United States"
         },
         {
@@ -179620,6 +179627,78 @@
         {
           "type": "club",
           "name": "Hapoel Tel Aviv",
+          "shared": 1
+        }
+      ]
+    },
+    "Shandong Heroes": {
+      "club": "Shandong Heroes",
+      "city": "Jinan",
+      "state": "",
+      "country": "China",
+      "count": 3,
+      "roster": [
+        {
+          "player": "Chris Livingston",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Shandong Heroes",
+          "nationality": "United States"
+        },
+        {
+          "player": "Lester Hudson",
+          "years": "2019-2022",
+          "status": "retired",
+          "last_team": "Liaoning Arctic Wolves",
+          "nationality": "United States"
+        },
+        {
+          "player": "Manny Harris",
+          "years": "2020–2021",
+          "status": "retired",
+          "last_team": "Al Riyadi Beirut",
+          "nationality": "United States"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Texas Legends",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Wisconsin Herd",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Maine Red Claws",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Capital City Go-Go",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Canton Charge",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "AEK Athens",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Los Angeles D-Fenders",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Cleveland Charge",
           "shared": 1
         }
       ]
@@ -218210,7 +218289,7 @@
         },
         {
           "type": "club",
-          "name": "Pau-Orthez",
+          "name": "PAOK Thessaloniki",
           "shared": 1
         }
       ]
@@ -241227,12 +241306,12 @@
         },
         {
           "type": "club",
-          "name": "Pau-Orthez",
+          "name": "PAOK Thessaloniki",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "PAOK Thessaloniki",
+          "name": "Pau-Orthez",
           "shared": 1
         },
         {
@@ -260376,71 +260455,6 @@
           "type": "club",
           "name": "Santa Cruz Warriors",
           "shared": 0
-        }
-      ]
-    },
-    "Shandong Heroes": {
-      "club": "Shandong Heroes",
-      "city": "Jinan",
-      "state": "",
-      "country": "China",
-      "count": 2,
-      "roster": [
-        {
-          "player": "Lester Hudson",
-          "years": "2019-2022",
-          "status": "retired",
-          "last_team": "Liaoning Arctic Wolves",
-          "nationality": "United States"
-        },
-        {
-          "player": "Manny Harris",
-          "years": "2020–2021",
-          "status": "retired",
-          "last_team": "Al Riyadi Beirut",
-          "nationality": "United States"
-        }
-      ],
-      "related": [
-        {
-          "type": "club",
-          "name": "Texas Legends",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Maine Red Claws",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Canton Charge",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "AEK Athens",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Los Angeles D-Fenders",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Austin Toros",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Dakota Wizards",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Hapoel Holon",
-          "shared": 1
         }
       ]
     },
@@ -285043,12 +285057,12 @@
         },
         {
           "type": "club",
-          "name": "Pau-Orthez",
+          "name": "PAOK Thessaloniki",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "PAOK Thessaloniki",
+          "name": "Pau-Orthez",
           "shared": 1
         }
       ]
