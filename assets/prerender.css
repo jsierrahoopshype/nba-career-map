@@ -87,6 +87,21 @@ h1{font-size:1.6rem; font-weight:700; line-height:1.2; letter-spacing:-.5px; mar
 .empty{color:var(--text-secondary); font-style:italic}
 .foot{margin-top:26px; font-size:.86rem; color:var(--text-secondary)}
 .foot a{color:var(--accent); font-weight:600}
+/* Kept (indexed) player pages: the career in words, the map's stat boxes,
+   section headings, the shared-paths list and the onward links. Pruned pages
+   do not carry these blocks, so they render exactly as before. */
+.story{font-size:.95rem; margin:0 0 14px; max-width:70ch}
+.glance{margin-bottom:10px}
+main h2{font-size:1.05rem; font-weight:700; letter-spacing:-.2px; margin:6px 0 10px}
+.shared{margin-top:26px}
+.shared p{font-size:.88rem; color:var(--text-secondary); margin-bottom:8px; max-width:70ch}
+.shared-list{list-style:none; display:grid; gap:6px; font-size:.88rem;
+  overflow-wrap:anywhere}
+.shared-list a.link{font-weight:600}
+.shared-list a.link:hover,.more a.link:hover{color:var(--accent)}
+.more{margin-top:20px; font-size:.88rem; color:var(--text-secondary); max-width:70ch;
+  overflow-wrap:anywhere}
+.more a.link{color:var(--text); font-weight:600}
 @media (max-width:560px){
   main{padding:20px 16px 44px}
   h1{font-size:1.3rem}

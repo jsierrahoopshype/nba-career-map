@@ -401,9 +401,15 @@ def test_collision_team_vs_club():
 
 
 def test_sitemap():
-    fix = [_p("Test Player", "retired", "Boston Celtics",
+    # "Test Player" is NBA-active, so the keep rule (scripts/index_keep.py)
+    # keeps him; "Pruned Player" is retired, never an All-Star and not in
+    # data/index_keep.json, so his page is noindex and stays out.
+    fix = [_p("Test Player", "nba_active", "Boston Celtics",
+              [_stint("Boston Celtics", "2000", "Boston", "MA", "USA")]),
+           _p("Pruned Player", "retired", "Boston Celtics",
               [_stint("Boston Celtics", "2000", "Boston", "MA", "USA")])]
     xml = b.build_sitemap(fix)
+    assert "/player/pruned-player.html" not in xml
     assert xml.startswith("<?xml")
     # Teams and countries are prerendered too, so the sitemap lists those
     # canonical pages rather than the query views.

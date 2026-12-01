@@ -36,6 +36,7 @@ import stint_order  # noqa: E402
 from g_league_affiliates import AFFILIATE_PARENT  # noqa: E402
 import og_cards
 import prerender
+import index_keep
 from era_correct_teams import ERA_TABLE  # noqa: E402
 from rosters import NBA_TEAMS  # noqa: E402
 from sync_era_locations import LOC  # noqa: E402  (era-accurate team locations)
@@ -727,7 +728,13 @@ def sitemap_urls(players: list) -> list:
     # that serve their own title/description/OG tags, and each self-canonicals,
     # so they are what should be indexed. The ?player= URLs keep working for
     # every existing share link; index.html points their canonical here.
-    names = sorted({p["player"] for p in players if str(p.get("player") or "").strip()})
+    #
+    # Only the player pages that stay in Google (scripts/index_keep.py): a
+    # pruned page carries "noindex, follow" and is left out here, so the
+    # sitemap never advertises a page that asks not to be indexed.
+    names = sorted({p["player"] for p in players
+                    if str(p.get("player") or "").strip()
+                    and index_keep.is_indexed(p, prerender.player_url(p["player"]))})
     urls += [prerender.player_url(n) for n in names]
     return urls
 
