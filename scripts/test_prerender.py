@@ -705,7 +705,176 @@ def test_meta_description_over_real_data():
     print(f"test_meta_description_over_real_data PASS ({len(db)} players)")
 
 
+# --- index keep rule: pruned vs kept pages ----------------------------------
+import index_keep  # noqa: E402
+
+ROBOTS_RE = re.compile(r'<meta\s+name="robots"[^>]*>', re.I)
+
+
+def _with_keep_file(rows, fn):
+    """Run fn() with index_keep reading a temporary keep file."""
+    saved = index_keep.KEEP_FILE
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "index_keep.json"
+        path.write_text(json.dumps({"pages": rows}), encoding="utf-8")
+        index_keep.KEEP_FILE = path
+        index_keep.reset_cache()
+        try:
+            return fn()
+        finally:
+            index_keep.KEEP_FILE = saved
+            index_keep.reset_cache()
+
+
+def test_keep_rule():
+    url = "https://hoopsmatic.com/nba-career-map/player/x.html"
+    retired = {"player": "X", "status": "retired"}
+
+    def check():
+        # (a) frozen in the file
+        assert index_keep.is_indexed(retired, url)
+        # not in the file, nothing live: pruned
+        assert not index_keep.is_indexed(retired, url.replace("x.html", "y.html"))
+        # (b) and (c) are live, whatever the file says
+        assert index_keep.is_indexed({"status": "retired", "all_star_count": 1},
+                                     url.replace("x.html", "y.html"))
+        assert index_keep.is_indexed({"status": "nba_active"},
+                                     url.replace("x.html", "y.html"))
+        assert not index_keep.is_indexed({"status": "overseas_active",
+                                          "all_star_count": 0},
+                                         url.replace("x.html", "y.html"))
+    _with_keep_file([{"url": url, "kept": True, "reason": "visits"}], check)
+    print("test_keep_rule PASS")
+
+
+def test_missing_keep_file_indexes_everything():
+    saved = index_keep.KEEP_FILE
+    index_keep.KEEP_FILE = Path("/nonexistent/index_keep.json")
+    index_keep.reset_cache()
+    try:
+        assert index_keep.is_indexed({"status": "retired"}, "u")
+    finally:
+        index_keep.KEEP_FILE = saved
+        index_keep.reset_cache()
+    print("test_missing_keep_file_indexes_everything PASS")
+
+
+def test_keep_file_shape():
+    doc = json.loads((ROOT / "data" / "index_keep.json").read_text(encoding="utf-8"))
+    rows = doc["pages"]
+    assert rows and all(set(r) == {"url", "kept", "reason"} for r in rows)
+    for r in rows:
+        assert r["url"].startswith("https://hoopsmatic.com/nba-career-map/player/")
+        assert r["url"].endswith(".html")
+    assert doc["counts"]["kept"] == sum(r["kept"] for r in rows)
+    print(f"test_keep_file_shape PASS ({len(rows)} pages)")
+
+
+def test_pruned_page_has_one_noindex_in_head():
+    html = pr.render(SAMPLE, indexed=False)
+    head, body = html.split("</head>", 1)
+    assert len(ROBOTS_RE.findall(html)) == 1
+    assert 'content="noindex, follow"' in ROBOTS_RE.findall(head)[0]
+    # still a normal, linked page: canonical, table and links are all there
+    assert '<link rel="canonical" href="https://hoopsmatic.com/nba-career-map/player/nikola-jokic.html">' in head
+    assert "../team/denver-nuggets.html" in body
+    assert 'class="story"' not in body and "Shared paths" not in body
+    print("test_pruned_page_has_one_noindex_in_head PASS")
+
+
+def test_pruned_page_body_matches_the_old_page():
+    """Pruning adds the robots tag and nothing else."""
+    kept_old = pr.render(SAMPLE, indexed=False).replace(pr.ROBOTS_NOINDEX, "")
+    assert "noindex" not in kept_old
+    assert "<h2>" not in kept_old
+    print("test_pruned_page_body_matches_the_old_page PASS")
+
+
+def test_kept_page_has_the_career_in_words():
+    sim = [("Jamal Murray", "teammates with the Denver Nuggets (2016–present)"),
+           ("Vlatko Čančar", "also played in Serbia")]
+    html = pr.render(SAMPLE, indexed=True, similar=sim)
+    head, body = html.split("</head>", 1)
+    assert not ROBOTS_RE.findall(html)
+    assert 'class="story"' in body and "Nikola Jokić" in body
+    assert "<h2>Every stop, in order</h2>" in body
+    assert '<a class="link" href="jamal-murray.html">Jamal Murray</a>' in body
+    assert 'href="../team/denver-nuggets.html">every player who has played for the Denver Nuggets' in body
+    assert "Data as of" not in html
+    for banned in ("/career-maps/", "github.io"):
+        assert banned not in head
+    print("test_kept_page_has_the_career_in_words PASS")
+
+
+def test_era_names():
+    assert pr.era_names("Oklahoma City Thunder", "2007–2016") == [
+        "Seattle SuperSonics", "Oklahoma City Thunder"]
+    assert pr.era_names("Oklahoma City Thunder", "2008–2016") == ["Oklahoma City Thunder"]
+    assert pr.era_names("Washington Wizards", "1996-1997") == ["Washington Bullets"]
+    assert pr.era_names("Washington Wizards", "1996-1998") == [
+        "Washington Bullets", "Washington Wizards"]
+    assert pr.era_names("Charlotte Hornets", "2013-2016") == [
+        "Charlotte Bobcats", "Charlotte Hornets"]
+    assert pr.era_names("Real Madrid", "2010") == ["Real Madrid"]
+    assert pr.era_names("Denver Nuggets", "2015–present") == ["Denver Nuggets"]
+    print("test_era_names PASS")
+
+
+def test_summary_rotates_over_real_data():
+    """Eight openings (four for a one-stop career) all in use, no em dash,
+    numbers under ten in words."""
+    players = json.loads((ROOT / "data" / "players" / "nba_players_careers.json")
+                         .read_text(encoding="utf-8"))
+    multi, single = set(), set()
+    for p in players:
+        f = pr.career_facts(p)
+        if not f:
+            continue
+        text = pr.career_summary(p)
+        assert text and "\u2014" not in text, (p["player"], text)
+        assert not re.search(r"(?<![\d–-])[2-9] (?:teams|stops|countries|moves|cities)", text), text
+        n = 4 if f["stops"] == 1 else 8
+        (single if f["stops"] == 1 else multi).add(pr._pick(f["name"], "one" if n == 4 else "open", n))
+    assert multi == set(range(8)) and single == set(range(4)), (multi, single)
+    print("test_summary_rotates_over_real_data PASS")
+
+
+def test_shipped_pages_follow_the_keep_rule():
+    """Every shipped player page: pruned ones carry exactly one noindex and are
+    out of the sitemap, kept ones carry none and are in it."""
+    players = json.loads((ROOT / "data" / "players" / "nba_players_careers.json")
+                         .read_text(encoding="utf-8"))
+    sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+    listed = set(re.findall(r"<loc>([^<]+)</loc>", sm))
+    kept = pruned = 0
+    for p in players:
+        url = pr.player_url(p["player"])
+        html = (ROOT / "player" / f"{pr.slug(p['player'])}.html").read_text(encoding="utf-8")
+        head = html.split("</head>", 1)[0]
+        tags = ROBOTS_RE.findall(html)
+        if index_keep.is_indexed(p, url):
+            kept += 1
+            assert not tags, url
+            assert url in listed, url
+            assert f'<link rel="canonical" href="{url}">' in head, url
+        else:
+            pruned += 1
+            assert len(tags) == 1 and tags[0] in head, url
+            assert url not in listed, url
+    assert all(u.startswith("https://hoopsmatic.com/nba-career-map/") for u in listed)
+    print(f"test_shipped_pages_follow_the_keep_rule PASS ({kept} kept, {pruned} pruned)")
+
+
 if __name__ == "__main__":
+    test_keep_rule()
+    test_missing_keep_file_indexes_everything()
+    test_keep_file_shape()
+    test_pruned_page_has_one_noindex_in_head()
+    test_pruned_page_body_matches_the_old_page()
+    test_kept_page_has_the_career_in_words()
+    test_era_names()
+    test_summary_rotates_over_real_data()
+    test_shipped_pages_follow_the_keep_rule()
     test_slug()
     test_slugs_unique_over_real_data()
     test_head_tags_in_served_markup()
