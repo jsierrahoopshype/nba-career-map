@@ -1,6 +1,6 @@
 {
   "counts": {
-    "date_disagreement": 115,
+    "date_disagreement": 109,
     "nba_placeholder": 19,
     "nba_placeholder_replaced": 0,
     "nba_row_rejected": 15,
@@ -9,7 +9,7 @@
     "wrong_entity": 8,
     "wrong_entity_replaced": 0
   },
-  "cross_check_source": "nba-player-data bio.json (5117 players), then nba.com commonplayerinfo (0)",
+  "cross_check_source": "nba-player-data bio.json (5119 players), then nba.com commonplayerinfo (0)",
   "date_disagreement": [
     {
       "days_apart": 1826,
@@ -134,18 +134,6 @@
     },
     {
       "days_apart": 366,
-      "nba_birth_date": "1997-02-01",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Deng Adel",
-      "used": "1997-02-01",
-      "used_source": "nba-player-data",
-      "wikidata": "1996-02-01",
-      "wikidata_id": "Q21004725",
-      "years_apart": 1
-    },
-    {
-      "days_apart": 366,
       "nba_birth_date": "1968-11-23",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -166,30 +154,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1969-01-26",
       "wikidata_id": "Q3931725",
-      "years_apart": 1
-    },
-    {
-      "days_apart": 365,
-      "nba_birth_date": "1949-09-21",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Artis Gilmore",
-      "used": "1949-09-21",
-      "used_source": "nba-player-data",
-      "wikidata": "1948-09-21",
-      "wikidata_id": "Q965688",
-      "years_apart": 1
-    },
-    {
-      "days_apart": 365,
-      "nba_birth_date": "1957-09-10",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Billy Reid",
-      "used": "1957-09-10",
-      "used_source": "nba-player-data",
-      "wikidata": "1956-09-10",
-      "wikidata_id": "Q2650732",
       "years_apart": 1
     },
     {
@@ -554,18 +518,6 @@
     },
     {
       "days_apart": 31,
-      "nba_birth_date": "1971-09-22",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Bill Edwards",
-      "used": "1971-09-22",
-      "used_source": "nba-player-data",
-      "wikidata": "1971-08-22",
-      "wikidata_id": "Q1445455",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 31,
       "nba_birth_date": "1937-09-25",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -611,18 +563,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1975-04-21",
       "wikidata_id": "Q645386",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 30,
-      "nba_birth_date": "1962-07-10",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Bob Thornton",
-      "used": "1962-07-10",
-      "used_source": "nba-player-data",
-      "wikidata": "1962-06-10",
-      "wikidata_id": "Q3641347",
       "years_apart": 0
     },
     {
@@ -710,18 +650,6 @@
       "years_apart": 0
     },
     {
-      "days_apart": 21,
-      "nba_birth_date": "1975-02-02",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Chris Garner",
-      "used": "1975-02-02",
-      "used_source": "nba-player-data",
-      "wikidata": "1975-02-23",
-      "wikidata_id": "Q3675488",
-      "years_apart": 0
-    },
-    {
       "days_apart": 19,
       "nba_birth_date": "1991-05-21",
       "nba_source": "nba-player-data",
@@ -755,18 +683,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1949-10-11",
       "wikidata_id": "Q2326383",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 16,
-      "nba_birth_date": "1971-12-03",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Askia Jones",
-      "used": "1971-12-03",
-      "used_source": "nba-player-data",
-      "wikidata": "1971-12-19",
-      "wikidata_id": "Q3625160",
       "years_apart": 0
     },
     {
@@ -1131,6 +1047,18 @@
     },
     {
       "days_apart": 2,
+      "nba_birth_date": "1955-02-26",
+      "nba_source": "nba-player-data",
+      "places_kept": true,
+      "player": "Adrian Dantley",
+      "used": "1955-02-26",
+      "used_source": "nba-player-data",
+      "wikidata": "1955-02-28",
+      "wikidata_id": "Q372859",
+      "years_apart": 0
+    },
+    {
+      "days_apart": 2,
       "nba_birth_date": "1918-03-20",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -1394,7 +1322,7 @@
       "years_apart": 0
     }
   ],
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "identity_gate": {
     "birth_year_tolerance": 1,
     "occupation": "P106 = Q3665646 (basketball player)",
