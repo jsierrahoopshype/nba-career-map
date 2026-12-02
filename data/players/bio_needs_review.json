@@ -1,6 +1,6 @@
 {
   "counts": {
-    "date_disagreement": 109,
+    "date_disagreement": 102,
     "nba_placeholder": 19,
     "nba_placeholder_replaced": 0,
     "nba_row_rejected": 15,
@@ -166,6 +166,18 @@
       "used_source": "nba-player-data",
       "wikidata": "1929-07-13",
       "wikidata_id": "Q3706938",
+      "years_apart": 1
+    },
+    {
+      "days_apart": 365,
+      "nba_birth_date": "1963-11-07",
+      "nba_source": "nba-player-data",
+      "places_kept": true,
+      "player": "Greg Dreiling",
+      "used": "1963-11-07",
+      "used_source": "nba-player-data",
+      "wikidata": "1962-11-07",
+      "wikidata_id": "Q3776403",
       "years_apart": 1
     },
     {
@@ -373,18 +385,6 @@
       "years_apart": 0
     },
     {
-      "days_apart": 116,
-      "nba_birth_date": "1971-05-01",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Julius Nwosu",
-      "used": "1971-05-01",
-      "used_source": "nba-player-data",
-      "wikidata": "1971-01-05",
-      "wikidata_id": "Q1659574",
-      "years_apart": 0
-    },
-    {
       "days_apart": 94,
       "nba_birth_date": "1983-03-06",
       "nba_source": "nba-player-data",
@@ -442,30 +442,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1967-05-19",
       "wikidata_id": "Q3618485",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 61,
-      "nba_birth_date": "1989-11-10",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Jacob Pullen",
-      "used": "1989-11-10",
-      "used_source": "nba-player-data",
-      "wikidata": "1989-09-10",
-      "wikidata_id": "Q3805795",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 61,
-      "nba_birth_date": "1963-05-17",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Jon Koncak",
-      "used": "1963-05-17",
-      "used_source": "nba-player-data",
-      "wikidata": "1963-03-17",
-      "wikidata_id": "Q2555801",
       "years_apart": 0
     },
     {
@@ -651,18 +627,6 @@
     },
     {
       "days_apart": 19,
-      "nba_birth_date": "1991-05-21",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Isaiah Canaan",
-      "used": "1991-05-21",
-      "used_source": "nba-player-data",
-      "wikidata": "1991-05-02",
-      "wikidata_id": "Q6078481",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 19,
       "nba_birth_date": "1954-01-20",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -819,18 +783,6 @@
     },
     {
       "days_apart": 10,
-      "nba_birth_date": "2000-06-13",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Jalen Lecque",
-      "used": "2000-06-13",
-      "used_source": "nba-player-data",
-      "wikidata": "2000-06-03",
-      "wikidata_id": "Q64009905",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 10,
       "nba_birth_date": "1974-01-13",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -851,18 +803,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1938-03-30",
       "wikidata_id": "Q578407",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 10,
-      "nba_birth_date": "1964-07-31",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "John Shasky",
-      "used": "1964-07-31",
-      "used_source": "nba-player-data",
-      "wikidata": "1964-07-21",
-      "wikidata_id": "Q3809611",
       "years_apart": 0
     },
     {
@@ -959,18 +899,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1994-11-24",
       "wikidata_id": "Q16236541",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 8,
-      "nba_birth_date": "1991-04-12",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Jack Cooley",
-      "used": "1991-04-12",
-      "used_source": "nba-player-data",
-      "wikidata": "1991-04-04",
-      "wikidata_id": "Q6111803",
       "years_apart": 0
     },
     {
@@ -1094,18 +1022,6 @@
       "years_apart": 0
     },
     {
-      "days_apart": 2,
-      "nba_birth_date": "1971-08-08",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Dwayne Morton",
-      "used": "1971-08-08",
-      "used_source": "nba-player-data",
-      "wikidata": "1971-08-10",
-      "wikidata_id": "Q3716814",
-      "years_apart": 0
-    },
-    {
       "days_apart": 1,
       "nba_birth_date": "1956-10-02",
       "nba_source": "nba-player-data",
@@ -1155,18 +1071,6 @@
     },
     {
       "days_apart": 1,
-      "nba_birth_date": "1972-08-21",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Dwayne Whitfield",
-      "used": "1972-08-21",
-      "used_source": "nba-player-data",
-      "wikidata": "1972-08-22",
-      "wikidata_id": "Q3716818",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 1,
       "nba_birth_date": "1974-03-23",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -1175,6 +1079,18 @@
       "used_source": "nba-player-data",
       "wikidata": "1974-03-24",
       "wikidata_id": "Q1118847",
+      "years_apart": 0
+    },
+    {
+      "days_apart": 1,
+      "nba_birth_date": "1969-02-06",
+      "nba_source": "nba-player-data",
+      "places_kept": true,
+      "player": "Gaylon Nickerson",
+      "used": "1969-02-06",
+      "used_source": "nba-player-data",
+      "wikidata": "1969-02-05",
+      "wikidata_id": "Q3759053",
       "years_apart": 0
     },
     {
