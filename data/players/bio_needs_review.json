@@ -1,6 +1,6 @@
 {
   "counts": {
-    "date_disagreement": 102,
+    "date_disagreement": 88,
     "nba_placeholder": 19,
     "nba_placeholder_replaced": 0,
     "nba_row_rejected": 15,
@@ -73,18 +73,6 @@
       "years_apart": 2
     },
     {
-      "days_apart": 731,
-      "nba_birth_date": "1995-02-07",
-      "nba_source": "nba-player-data",
-      "places_kept": false,
-      "player": "Matt Mooney",
-      "used": "1995-02-07",
-      "used_source": "nba-player-data",
-      "wikidata": "1997-02-07",
-      "wikidata_id": "Q62752685",
-      "years_apart": 2
-    },
-    {
       "days_apart": 730,
       "nba_birth_date": "1944-05-11",
       "nba_source": "nba-player-data",
@@ -130,30 +118,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1951-01-19",
       "wikidata_id": "Q3870713",
-      "years_apart": 1
-    },
-    {
-      "days_apart": 366,
-      "nba_birth_date": "1968-11-23",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Milos Babic",
-      "used": "1968-11-23",
-      "used_source": "nba-player-data",
-      "wikidata": "1967-11-23",
-      "wikidata_id": "Q2601456",
-      "years_apart": 1
-    },
-    {
-      "days_apart": 366,
-      "nba_birth_date": "1968-01-26",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Reggie Jordan",
-      "used": "1968-01-26",
-      "used_source": "nba-player-data",
-      "wikidata": "1969-01-26",
-      "wikidata_id": "Q3931725",
       "years_apart": 1
     },
     {
@@ -214,18 +178,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1927-12-25",
       "wikidata_id": "Q3329090",
-      "years_apart": 1
-    },
-    {
-      "days_apart": 365,
-      "nba_birth_date": "1982-12-31",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Luke Schenscher",
-      "used": "1982-12-31",
-      "used_source": "nba-player-data",
-      "wikidata": "1981-12-31",
-      "wikidata_id": "Q354914",
       "years_apart": 1
     },
     {
@@ -322,18 +274,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1973-06-30",
       "wikidata_id": "Q2232073",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 148,
-      "nba_birth_date": "1979-09-04",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Kevin Burleson",
-      "used": "1979-09-04",
-      "used_source": "nba-player-data",
-      "wikidata": "1979-04-09",
-      "wikidata_id": "Q324249",
       "years_apart": 0
     },
     {
@@ -442,18 +382,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1967-05-19",
       "wikidata_id": "Q3618485",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 61,
-      "nba_birth_date": "1977-05-17",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Pablo Prigioni",
-      "used": "1977-05-17",
-      "used_source": "nba-player-data",
-      "wikidata": "1977-07-17",
-      "wikidata_id": "Q359401",
       "years_apart": 0
     },
     {
@@ -599,18 +527,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1927-02-02",
       "wikidata_id": "Q4490728",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 27,
-      "nba_birth_date": "1940-12-30",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Mel Gibson",
-      "used": "1940-12-30",
-      "used_source": "nba-player-data",
-      "wikidata": "1940-12-03",
-      "wikidata_id": "Q3854066",
       "years_apart": 0
     },
     {
@@ -903,18 +819,6 @@
     },
     {
       "days_apart": 5,
-      "nba_birth_date": "1997-10-12",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Justin Robinson",
-      "used": "1997-10-12",
-      "used_source": "nba-player-data",
-      "wikidata": "1997-10-17",
-      "wikidata_id": "Q65581020",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 5,
       "nba_birth_date": "1992-07-17",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -1107,42 +1011,6 @@
     },
     {
       "days_apart": 1,
-      "nba_birth_date": "1991-08-19",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Kendall Marshall",
-      "used": "1991-08-19",
-      "used_source": "nba-player-data",
-      "wikidata": "1991-08-18",
-      "wikidata_id": "Q1372226",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 1,
-      "nba_birth_date": "1967-07-17",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Kevin Pritchard",
-      "used": "1967-07-17",
-      "used_source": "nba-player-data",
-      "wikidata": "1967-07-18",
-      "wikidata_id": "Q3814840",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 1,
-      "nba_birth_date": "1997-06-16",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Ky Bowman",
-      "used": "1997-06-16",
-      "used_source": "nba-player-data",
-      "wikidata": "1997-06-17",
-      "wikidata_id": "Q63119820",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 1,
       "nba_birth_date": "2003-11-16",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -1151,18 +1019,6 @@
       "used_source": "nba-player-data",
       "wikidata": "2003-11-15",
       "wikidata_id": "Q123248782",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 1,
-      "nba_birth_date": "1992-07-14",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Marshall Plumlee",
-      "used": "1992-07-14",
-      "used_source": "nba-player-data",
-      "wikidata": "1992-07-13",
-      "wikidata_id": "Q6773741",
       "years_apart": 0
     },
     {
@@ -1203,30 +1059,6 @@
     },
     {
       "days_apart": 1,
-      "nba_birth_date": "1974-01-31",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Othella Harrington",
-      "used": "1974-01-31",
-      "used_source": "nba-player-data",
-      "wikidata": "1974-01-30",
-      "wikidata_id": "Q3887091",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 1,
-      "nba_birth_date": "1956-11-05",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Otis Howard",
-      "used": "1956-11-05",
-      "used_source": "nba-player-data",
-      "wikidata": "1956-11-06",
-      "wikidata_id": "Q3887110",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 1,
       "nba_birth_date": "1976-12-26",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -1238,7 +1070,7 @@
       "years_apart": 0
     }
   ],
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "identity_gate": {
     "birth_year_tolerance": 1,
     "occupation": "P106 = Q3665646 (basketball player)",
