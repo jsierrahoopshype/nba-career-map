@@ -1,15 +1,15 @@
 {
   "counts": {
-    "date_disagreement": 88,
+    "date_disagreement": 80,
     "nba_placeholder": 19,
     "nba_placeholder_replaced": 0,
-    "nba_row_rejected": 15,
+    "nba_row_rejected": 16,
     "still_missing": 1,
     "wikipedia_url_wrong_person": 8,
     "wrong_entity": 8,
     "wrong_entity_replaced": 0
   },
-  "cross_check_source": "nba-player-data bio.json (5119 players), then nba.com commonplayerinfo (0)",
+  "cross_check_source": "nba-player-data bio.json (5120 players), then nba.com commonplayerinfo (0)",
   "date_disagreement": [
     {
       "days_apart": 1826,
@@ -70,6 +70,18 @@
       "used_source": "nba-player-data",
       "wikidata": "1921-02-22",
       "wikidata_id": "Q6707436",
+      "years_apart": 2
+    },
+    {
+      "days_apart": 731,
+      "nba_birth_date": "1963-12-06",
+      "nba_source": "nba-player-data",
+      "places_kept": false,
+      "player": "Wayne Englestad",
+      "used": "1963-12-06",
+      "used_source": "nba-player-data",
+      "wikidata": "1965-12-06",
+      "wikidata_id": "Q4018597",
       "years_apart": 2
     },
     {
@@ -205,30 +217,6 @@
       "years_apart": 1
     },
     {
-      "days_apart": 365,
-      "nba_birth_date": "1962-02-04",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Vern Fleming",
-      "used": "1962-02-04",
-      "used_source": "nba-player-data",
-      "wikidata": "1961-02-04",
-      "wikidata_id": "Q962408",
-      "years_apart": 1
-    },
-    {
-      "days_apart": 365,
-      "nba_birth_date": "1967-01-08",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Willie Anderson",
-      "used": "1967-01-08",
-      "used_source": "nba-player-data",
-      "wikidata": "1966-01-08",
-      "wikidata_id": "Q2032738",
-      "years_apart": 1
-    },
-    {
       "days_apart": 334,
       "nba_birth_date": "1914-12-17",
       "nba_source": "nba-player-data",
@@ -265,18 +253,6 @@
       "years_apart": 0
     },
     {
-      "days_apart": 151,
-      "nba_birth_date": "1973-01-30",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Sharone Wright",
-      "used": "1973-01-30",
-      "used_source": "nba-player-data",
-      "wikidata": "1973-06-30",
-      "wikidata_id": "Q2232073",
-      "years_apart": 0
-    },
-    {
       "days_apart": 146,
       "nba_birth_date": "1980-02-07",
       "nba_source": "nba-player-data",
@@ -298,18 +274,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1935-12-16",
       "wikidata_id": "Q3666683",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 122,
-      "nba_birth_date": "1958-04-14",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Ron Crevier",
-      "used": "1958-04-14",
-      "used_source": "nba-player-data",
-      "wikidata": "1958-08-14",
-      "wikidata_id": "Q3940962",
       "years_apart": 0
     },
     {
@@ -458,18 +422,6 @@
       "years_apart": 0
     },
     {
-      "days_apart": 31,
-      "nba_birth_date": "1975-03-21",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Vitaly Potapenko",
-      "used": "1975-03-21",
-      "used_source": "nba-player-data",
-      "wikidata": "1975-04-21",
-      "wikidata_id": "Q645386",
-      "years_apart": 0
-    },
-    {
       "days_apart": 30,
       "nba_birth_date": "1927-06-08",
       "nba_source": "nba-player-data",
@@ -503,18 +455,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1925-10-19",
       "wikidata_id": "Q446086",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 30,
-      "nba_birth_date": "1979-07-24",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Ryan Humphrey",
-      "used": "1979-07-24",
-      "used_source": "nba-player-data",
-      "wikidata": "1979-06-24",
-      "wikidata_id": "Q1618767",
       "years_apart": 0
     },
     {
@@ -747,18 +687,6 @@
     },
     {
       "days_apart": 10,
-      "nba_birth_date": "1968-04-16",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Rodney Monroe",
-      "used": "1968-04-16",
-      "used_source": "nba-player-data",
-      "wikidata": "1968-04-26",
-      "wikidata_id": "Q3939904",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 10,
       "nba_birth_date": "1920-09-09",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -803,30 +731,6 @@
       "used_source": "nba-player-data",
       "wikidata": "1958-08-29",
       "wikidata_id": "Q3935035",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 9,
-      "nba_birth_date": "1994-11-15",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Sindarius Thornwell",
-      "used": "1994-11-15",
-      "used_source": "nba-player-data",
-      "wikidata": "1994-11-24",
-      "wikidata_id": "Q16236541",
-      "years_apart": 0
-    },
-    {
-      "days_apart": 5,
-      "nba_birth_date": "1992-07-17",
-      "nba_source": "nba-player-data",
-      "places_kept": true,
-      "player": "Vander Blue",
-      "used": "1992-07-17",
-      "used_source": "nba-player-data",
-      "wikidata": "1992-07-22",
-      "wikidata_id": "Q14473981",
       "years_apart": 0
     },
     {
@@ -1070,7 +974,7 @@
       "years_apart": 0
     }
   ],
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "identity_gate": {
     "birth_year_tolerance": 1,
     "occupation": "P106 = Q3665646 (basketball player)",
@@ -1325,6 +1229,14 @@
       "player": "Kevin Porter",
       "why": "born 2000-05-04, but his article's title says born 1950",
       "wikidata": "1950-04-17"
+    },
+    {
+      "first_stint": 2026,
+      "nba_birth_date": "0200-06-03",
+      "nba_player_data_row": "Nate Bittle",
+      "player": "Nate Bittle",
+      "why": "born 0200-06-03, 1826 years before his first listed stint",
+      "wikidata": "2003-06-03"
     },
     {
       "first_stint": 2022,
