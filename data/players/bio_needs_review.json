@@ -1,15 +1,15 @@
 {
   "counts": {
-    "date_disagreement": 80,
+    "date_disagreement": 81,
     "nba_placeholder": 19,
     "nba_placeholder_replaced": 0,
-    "nba_row_rejected": 16,
+    "nba_row_rejected": 15,
     "still_missing": 1,
     "wikipedia_url_wrong_person": 8,
     "wrong_entity": 8,
     "wrong_entity_replaced": 0
   },
-  "cross_check_source": "nba-player-data bio.json (5120 players), then nba.com commonplayerinfo (0)",
+  "cross_check_source": "nba-player-data bio.json (5123 players), then nba.com commonplayerinfo (0)",
   "date_disagreement": [
     {
       "days_apart": 1826,
@@ -663,6 +663,18 @@
     },
     {
       "days_apart": 10,
+      "nba_birth_date": "2002-12-20",
+      "nba_source": "nba-player-data",
+      "places_kept": true,
+      "player": "Jonas Aidoo",
+      "used": "2002-12-20",
+      "used_source": "nba-player-data",
+      "wikidata": "2002-12-10",
+      "wikidata_id": "Q125132516",
+      "years_apart": 0
+    },
+    {
+      "days_apart": 10,
       "nba_birth_date": "1965-07-16",
       "nba_source": "nba-player-data",
       "places_kept": true,
@@ -974,7 +986,7 @@
       "years_apart": 0
     }
   ],
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "identity_gate": {
     "birth_year_tolerance": 1,
     "occupation": "P106 = Q3665646 (basketball player)",
@@ -1229,14 +1241,6 @@
       "player": "Kevin Porter",
       "why": "born 2000-05-04, but his article's title says born 1950",
       "wikidata": "1950-04-17"
-    },
-    {
-      "first_stint": 2026,
-      "nba_birth_date": "0200-06-03",
-      "nba_player_data_row": "Nate Bittle",
-      "player": "Nate Bittle",
-      "why": "born 0200-06-03, 1826 years before his first listed stint",
-      "wikidata": "2003-06-03"
     },
     {
       "first_stint": 2022,
