@@ -1,3 +1,17 @@
+## 2026-12-06 — incremental run
+
+- Players updated: **499** (1 new)
+- New teams discovered: **0**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+  - Dejounte Murray: New Orleans Pelicans → Phoenix Suns
+  - Jabari Parker: Joventut Badalona → Shenzhen Leopards
+
 ## 2026-12-05 — incremental run
 
 - Players updated: **553** (1 new)
