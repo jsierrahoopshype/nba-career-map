@@ -1,3 +1,19 @@
+## 2026-12-07 — incremental run
+
+- Players updated: **497** (1 new)
+- New teams discovered: **1**
+- Team moves detected: **3**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+- New teams: Strong Group Athletics
+  - Raymond Spalding: Dorados de Chihuahua → Dewa United Banten
+  - Rodrigue Beaubois: Anadolu Efes → Paris Basketball
+  - Boban Marjanovic: Ilirija → Strong Group Athletics
+
 ## 2026-12-06 — incremental run
 
 - Players updated: **499** (1 new)
