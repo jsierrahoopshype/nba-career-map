@@ -9,7 +9,7 @@
     "wrong_entity": 8,
     "wrong_entity_replaced": 0
   },
-  "cross_check_source": "nba-player-data bio.json (5123 players), then nba.com commonplayerinfo (0)",
+  "cross_check_source": "nba-player-data bio.json (5124 players), then nba.com commonplayerinfo (0)",
   "date_disagreement": [
     {
       "days_apart": 1826,
@@ -986,7 +986,7 @@
       "years_apart": 0
     }
   ],
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "identity_gate": {
     "birth_year_tolerance": 1,
     "occupation": "P106 = Q3665646 (basketball player)",

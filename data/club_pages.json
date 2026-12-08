@@ -11180,7 +11180,7 @@
       "city": "Oklahoma City",
       "state": "Oklahoma",
       "country": "USA",
-      "count": 88,
+      "count": 89,
       "roster": [
         {
           "player": "Aaron Harrison",
@@ -11628,6 +11628,13 @@
           "status": "nba_active",
           "last_team": "Oklahoma City Thunder",
           "nationality": "Serbia"
+        },
+        {
+          "player": "Nique Clifford",
+          "years": "2026",
+          "status": "nba_active",
+          "last_team": "Oklahoma City Thunder",
+          "nationality": "United States"
         },
         {
           "player": "Olivier Sarr",
@@ -22722,8 +22729,8 @@
         {
           "player": "Dalano Banton",
           "years": "2024",
-          "status": "nba_active",
-          "last_team": "Boston Celtics",
+          "status": "overseas_active",
+          "last_team": "Texas Legends",
           "nationality": "Canada"
         },
         {
@@ -31619,17 +31626,17 @@
         },
         {
           "type": "club",
+          "name": "Oklahoma City Blue",
+          "shared": 6
+        },
+        {
+          "type": "club",
           "name": "Memphis Hustle",
           "shared": 6
         },
         {
           "type": "club",
           "name": "Iowa Wolves",
-          "shared": 6
-        },
-        {
-          "type": "club",
-          "name": "South Bay Lakers",
           "shared": 6
         }
       ]
@@ -53058,9 +53065,9 @@
         },
         {
           "player": "Dalano Banton",
-          "years": "2025–2026",
-          "status": "nba_active",
-          "last_team": "Boston Celtics",
+          "years": "2025–2026, 2026–present",
+          "status": "overseas_active",
+          "last_team": "Texas Legends",
           "nationality": "Canada"
         },
         {
@@ -54749,8 +54756,8 @@
         {
           "player": "Dalano Banton",
           "years": "2021–2023",
-          "status": "nba_active",
-          "last_team": "Boston Celtics",
+          "status": "overseas_active",
+          "last_team": "Texas Legends",
           "nationality": "Canada"
         },
         {
@@ -55470,7 +55477,7 @@
         },
         {
           "player": "D'Angelo Russell",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
           "last_team": "Shanghai Sharks",
           "nationality": "United States",
@@ -138619,8 +138626,8 @@
         {
           "player": "Dalano Banton",
           "years": "2026",
-          "status": "nba_active",
-          "last_team": "Boston Celtics",
+          "status": "overseas_active",
+          "last_team": "Texas Legends",
           "nationality": "Canada"
         },
         {
@@ -139796,6 +139803,11 @@
         },
         {
           "type": "club",
+          "name": "Noblesville Boom",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Rio Grande Valley Vipers",
           "shared": 2
         },
@@ -139817,11 +139829,6 @@
         {
           "type": "club",
           "name": "Memphis Hustle",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Iowa Wolves",
           "shared": 2
         }
       ]
@@ -185937,7 +185944,7 @@
       "city": "Noblesville",
       "state": "Indiana",
       "country": "USA",
-      "count": 14,
+      "count": 15,
       "roster": [
         {
           "player": "Braden Smith",
@@ -185978,6 +185985,13 @@
           "status": "nba_active",
           "last_team": "Indiana Pacers",
           "nationality": "United States"
+        },
+        {
+          "player": "Johnny Furphy",
+          "years": "2026",
+          "status": "nba_active",
+          "last_team": "Indiana Pacers",
+          "nationality": "Australia"
         },
         {
           "player": "Jordan Bell",
@@ -186038,6 +186052,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Indiana Mad Ants",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Sioux Falls Skyforce",
           "shared": 2
         },
@@ -186069,11 +186088,6 @@
         {
           "type": "club",
           "name": "Tenerife",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Osos de Manatí",
           "shared": 2
         }
       ]
@@ -247695,12 +247709,12 @@
         },
         {
           "type": "club",
-          "name": "Osos de Manatí",
+          "name": "Noblesville Boom",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Noblesville Boom",
+          "name": "Osos de Manatí",
           "shared": 1
         },
         {
@@ -300503,6 +300517,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Noblesville Boom",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Indiana Mad Ants",
           "shared": 1
         },
@@ -300534,11 +300553,6 @@
         {
           "type": "club",
           "name": "Al Gharafa",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Bosna",
           "shared": 0
         }
       ]
