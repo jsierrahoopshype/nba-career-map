@@ -1,3 +1,19 @@
+## 2026-12-09 — incremental run
+
+- Players updated: **504** (2 new)
+- New teams discovered: **1**
+- Team moves detected: **3**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **1**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: John Ukomadu, Walt Lemon Jr.
+- New teams: Kagawa Five Arrows
+  - Tyrone Wallace: Galatasaray → Dewa United Banten
+  - Anthony Bennett: Al-Najma → Kagawa Five Arrows
+  - Chris Livingston: Shandong Heroes → Shandong Hi-Speed Kirin
+
 ## 2026-12-08 — incremental run
 
 - Players updated: **547** (1 new)
