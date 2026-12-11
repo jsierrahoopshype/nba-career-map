@@ -1,3 +1,20 @@
+## 2026-12-11 — incremental run
+
+- Players updated: **495** (1 new)
+- New teams discovered: **0**
+- Team moves detected: **4**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **1** (1 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+  - Lawson Lovering: Memphis Grizzlies → Memphis Hustle
+  - Kevin Jones: Sun Rockers Shibuya → Ryukyu Golden Kings
+  - Myles Powell: Scarborough Shooting Stars → Fujian Sturgeons
+  - Renaldo Balkman: Vaqueros de Bayamón → Real Estelí
+  - Lawson Lovering: [nba_active → overseas_active]
+
 ## 2026-12-09 — incremental run
 
 - Players updated: **504** (2 new)
