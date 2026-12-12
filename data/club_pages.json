@@ -4042,7 +4042,7 @@
           "player": "Angel Delgado",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -7942,7 +7942,7 @@
           "player": "Angel Delgado",
           "years": "2020",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -12718,7 +12718,7 @@
         },
         {
           "player": "Hannes Steinbach",
-          "years": "2026",
+          "years": "2026–present",
           "status": "nba_active",
           "last_team": "Charlotte Hornets"
         },
@@ -14161,7 +14161,7 @@
           "player": "Angel Delgado",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -18764,7 +18764,7 @@
           "player": "Angel Delgado",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -23200,7 +23200,7 @@
           "player": "Amida Brimah",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -29897,7 +29897,7 @@
           "player": "Amida Brimah",
           "years": "2018",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -30404,7 +30404,7 @@
           "player": "Amida Brimah",
           "years": "2017–2019",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -34402,7 +34402,7 @@
           "player": "Amida Brimah",
           "years": "2025",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -34430,7 +34430,7 @@
           "player": "Angel Delgado",
           "years": "2020–2021",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -36594,7 +36594,7 @@
           "player": "Amida Brimah",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -37435,7 +37435,7 @@
           "player": "Angel Delgado",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -43375,7 +43375,7 @@
           "player": "Amida Brimah",
           "years": "2021",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -70954,7 +70954,7 @@
         },
         {
           "player": "Khalifa Diop",
-          "years": "2026",
+          "years": "2026–present",
           "status": "nba_active",
           "last_team": "Cleveland Cavaliers"
         },
@@ -74752,7 +74752,7 @@
           "player": "Angel Delgado",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -84862,7 +84862,7 @@
       "city": "Lugo",
       "state": "",
       "country": "Spain",
-      "count": 26,
+      "count": 27,
       "roster": [
         {
           "player": "Alex Stivrins",
@@ -84870,6 +84870,13 @@
           "status": "retired",
           "last_team": "Japan Energy Griffins",
           "nationality": "United States"
+        },
+        {
+          "player": "Amida Brimah",
+          "years": "2026",
+          "status": "overseas_active",
+          "last_team": "Breogán",
+          "nationality": "Ghana"
         },
         {
           "player": "Anthony Bonner",
@@ -85051,12 +85058,27 @@
       "related": [
         {
           "type": "club",
+          "name": "Estudiantes",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Baskonia",
           "shared": 3
         },
         {
           "type": "club",
+          "name": "Austin Spurs",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Quad City Thunder",
+          "shared": 3
+        },
+        {
+          "type": "club",
+          "name": "Valencia",
           "shared": 3
         },
         {
@@ -85073,21 +85095,6 @@
           "type": "club",
           "name": "Hapoel Jerusalem",
           "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Estudiantes",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Omaha Racers",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
-          "shared": 2
         }
       ]
     },
@@ -94858,7 +94865,7 @@
           "player": "Amida Brimah",
           "years": "2021–2022, 2024",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -95234,7 +95241,7 @@
           "player": "Amida Brimah",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -95474,7 +95481,7 @@
           "player": "Amida Brimah",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -95859,7 +95866,7 @@
           "player": "Amida Brimah",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -96250,7 +96257,7 @@
           "player": "Jordan Poole",
           "years": "2019–2021",
           "status": "nba_active",
-          "last_team": "New Orleans Pelicans",
+          "last_team": "Brooklyn Nets",
           "nationality": "United States"
         },
         {
@@ -96661,7 +96668,7 @@
           "player": "Amida Brimah",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -96963,9 +96970,9 @@
       "roster": [
         {
           "player": "Amida Brimah",
-          "years": "2025–present",
+          "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "Breogán",
           "nationality": "Ghana"
         },
         {
@@ -97261,7 +97268,7 @@
           "player": "Angel Delgado",
           "years": "2018–2019",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -97478,7 +97485,7 @@
           "player": "Terance Mann",
           "years": "2019–2020",
           "status": "nba_active",
-          "last_team": "Brooklyn Nets",
+          "last_team": "New Orleans Pelicans",
           "nationality": "United States"
         },
         {
@@ -118257,7 +118264,7 @@
           "player": "Angel Delgado",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Trabzonspor",
+          "last_team": "Força Lleida",
           "nationality": "Dominican Republic"
         },
         {
@@ -118483,6 +118490,64 @@
           "type": "club",
           "name": "Olympiacos",
           "shared": 3
+        }
+      ]
+    },
+    "Força Lleida": {
+      "club": "Força Lleida",
+      "city": "",
+      "state": "",
+      "country": "",
+      "count": 1,
+      "roster": [
+        {
+          "player": "Angel Delgado",
+          "years": "2026–",
+          "status": "overseas_active",
+          "last_team": "Força Lleida",
+          "nationality": "Dominican Republic"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Sioux Falls Skyforce",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Galatasaray",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Beşiktaş",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Hapoel Holon",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Estudiantes",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Agua Caliente Clippers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Bilbao Basket",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Pınar Karşıyaka",
+          "shared": 1
         }
       ]
     },
@@ -163688,7 +163753,7 @@
           "player": "Trey Murphy",
           "years": "2021–2022",
           "status": "nba_active",
-          "last_team": "New Orleans Pelicans",
+          "last_team": "Brooklyn Nets",
           "nationality": "United States"
         },
         {
