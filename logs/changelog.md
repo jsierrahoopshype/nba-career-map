@@ -1,5 +1,20 @@
 ## 2026-12-12 — incremental run
 
+- Players updated: **497** (1 new)
+- New teams discovered: **0**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **1** (1 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+  - Reece Beekman: Washington Wizards → Capital City Go-Go
+  - John Poulakidas: San Diego Clippers → Cleveland Charge
+  - Reece Beekman: [nba_active → overseas_active]
+
+## 2026-12-12 — incremental run
+
 - Players updated: **553** (1 new)
 - New teams discovered: **3**
 - Team moves detected: **6**
