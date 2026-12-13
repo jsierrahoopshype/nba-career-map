@@ -1,3 +1,21 @@
+## 2026-12-13 — incremental run
+
+- Players updated: **497** (1 new)
+- New teams discovered: **1**
+- Team moves detected: **4**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **1** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+- New teams: SG Apes
+  - Jalen Harris: New Taipei Kings → SG Apes
+  - Mac McClung: Valvi Girona → Chicago Bulls
+  - Nathan Mensah: San Diego Clippers → Shanghai Sharks
+  - Ray McCallum: Tainan TSG GhostHawks → Johor Southern Tigers
+  - Mac McClung: [overseas_active → nba_active]
+
 ## 2026-12-12 — incremental run
 
 - Players updated: **497** (1 new)
