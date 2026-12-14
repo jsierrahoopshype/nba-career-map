@@ -1201,6 +1201,41 @@ for _eras in ERA_TABLE.values():
         _NBA_SLACK_NAMES.add(_n)
 
 
+# G League clubs (current names plus recent former ones). A move to one of
+# these reads "has joined <club> of the G League" in Slack, never "of USA".
+_G_LEAGUE_SLACK_NAMES = {
+    "Austin Spurs", "Birmingham Squadron", "Capital City Go-Go",
+    "Cleveland Charge", "College Park Skyhawks", "Delaware Blue Coats",
+    "Grand Rapids Gold", "Greensboro Swarm", "Iowa Wolves", "Long Island Nets",
+    "Maine Celtics", "Memphis Hustle", "Mexico City Capitanes",
+    "Motor City Cruise", "Noblesville Boom", "Oklahoma City Blue",
+    "Osceola Magic", "Raptors 905", "Rio Grande Valley Vipers",
+    "Rip City Remix", "Salt Lake City Stars", "San Diego Clippers",
+    "Santa Cruz Warriors", "Sioux Falls Skyforce", "South Bay Lakers",
+    "Stockton Kings", "Texas Legends", "Valley Suns", "Westchester Knicks",
+    "Windy City Bulls", "Wisconsin Herd",
+    # recent former names
+    "Indiana Mad Ants", "Fort Wayne Mad Ants", "Ontario Clippers",
+    "Agua Caliente Clippers", "Lakeland Magic", "Erie BayHawks",
+    "Canton Charge", "Northern Arizona Suns", "Delaware 87ers",
+    "Reno Bighorns", "Lakeland Magic", "G League Ignite",
+}
+
+# "San Diego Clippers" was the NBA franchise in 1978-84 AND is the Clippers'
+# G League affiliate from 2024 on. A stint from 2024 or later is the G League
+# club, so it must not be read as an NBA team ("Former San Diego Clippers
+# player John Poulakidas" was wrong: he is a former Dallas Mavericks player).
+_G_LEAGUE_NAME_COLLISIONS = {"San Diego Clippers": 2024}
+
+
+def _is_modern_g_league_name(team: str, years) -> bool:
+    cut = _G_LEAGUE_NAME_COLLISIONS.get(team)
+    if cut is None:
+        return False
+    m = re.search(r"\d{4}", str(years or ""))
+    return bool(m) and int(m.group()) >= cut
+
+
 def _last_nba_team(record: dict, exclude_team: str = "") -> str:
     """Most recent NBA franchise in the player's career history, or ''.
 
@@ -1222,8 +1257,9 @@ def _last_nba_team(record: dict, exclude_team: str = "") -> str:
     while exclude_team and history and history[-1].get("team") == exclude_team:
         history.pop()
     for stint in reversed(history):
-        if stint.get("team") in _NBA_SLACK_NAMES:
-            return stint["team"]
+        team = stint.get("team")
+        if team in _NBA_SLACK_NAMES and not _is_modern_g_league_name(team, stint.get("years")):
+            return team
     return ""
 
 
@@ -1242,9 +1278,10 @@ def _slack_sentence(mv: dict, db, locations: dict) -> str:
       previous team at all the sentence simply opens with the player's name.
       The team takes no article in this shape ("Former Utah Jazz player",
       never "Former the Utah Jazz player"), NBA or not.
-    - An NBA destination reads "has joined the X" (no country); a
-      non-NBA destination appends "of <country>" from team_locations,
-      omitted entirely when the country is unknown.
+    - An NBA destination reads "has joined the X" (no country); a G League
+      destination reads "has joined X of the G League"; any other non-NBA
+      destination appends "of <country>" from team_locations, omitted
+      entirely when the country is unknown.
     """
     player = mv.get("player", "")
     to_team = mv.get("to_team", "")
@@ -1257,7 +1294,11 @@ def _slack_sentence(mv: dict, db, locations: dict) -> str:
     # a bug to anyone in the channel even when the underlying move is real.
     if former == to_team:
         former = ""
-    if to_team in _NBA_SLACK_NAMES:
+    if to_team in _G_LEAGUE_SLACK_NAMES:
+        # Checked first: "San Diego Clippers" is also an old NBA era name,
+        # but a signing detected today is always the G League club.
+        dest = f"{to_team} of the G League"
+    elif to_team in _NBA_SLACK_NAMES:
         dest = f"the {to_team}"
     else:
         country = (locations.get(to_team) or {}).get("country", "")
