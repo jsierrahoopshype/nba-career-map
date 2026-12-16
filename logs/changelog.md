@@ -1,5 +1,21 @@
 ## 2026-12-16 — incremental run
 
+- Players updated: **501** (1 new)
+- New teams discovered: **0**
+- Team moves detected: **4**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+  - Pierre Jackson: Al Ittihad Alexandria → Zamalek SC
+  - RJ Nembhard: BCM Gravelines → Mexico City Capitanes
+  - Max Shulga: Real Madrid → Tenerife
+  - Ian Clark: Cangrejeros de Santurce → Melbourne United
+
+## 2026-12-16 — incremental run
+
 - Players updated: **507** (1 new)
 - New teams discovered: **0**
 - Team moves detected: **1**
