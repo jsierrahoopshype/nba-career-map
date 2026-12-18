@@ -1272,12 +1272,12 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 4
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "FC Barcelona",
           "shared": 4
         },
         {
@@ -9476,7 +9476,7 @@
       "city": "Edinburg",
       "state": "Texas",
       "country": "USA",
-      "count": 150,
+      "count": 151,
       "roster": [
         {
           "player": "Aaron Brooks",
@@ -9712,7 +9712,7 @@
           "player": "Darius Days",
           "years": "2022–2023, 2023–2024",
           "status": "overseas_active",
-          "last_team": "Illawarra Hawks",
+          "last_team": "Bnei Herzliya",
           "nationality": "United States"
         },
         {
@@ -9996,6 +9996,12 @@
           "nationality": "United States"
         },
         {
+          "player": "Jermaine Samuels Jr.",
+          "years": "2023–2024, 2024–2025",
+          "status": "overseas_active",
+          "last_team": "Scaligera Verona"
+        },
+        {
           "player": "Jermaine Taylor",
           "years": "2010, 2012",
           "status": "retired",
@@ -10195,7 +10201,7 @@
           "player": "Nate Williams",
           "years": "2023–2025",
           "status": "overseas_active",
-          "last_team": "Chiba Jets",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States",
           "all_star": [
             2025
@@ -10548,6 +10554,11 @@
         },
         {
           "type": "club",
+          "name": "Fort Wayne Mad Ants",
+          "shared": 12
+        },
+        {
+          "type": "club",
           "name": "Reno Bighorns",
           "shared": 12
         },
@@ -10555,11 +10566,6 @@
           "type": "club",
           "name": "Iowa Energy",
           "shared": 12
-        },
-        {
-          "type": "club",
-          "name": "Fort Wayne Mad Ants",
-          "shared": 11
         },
         {
           "type": "club",
@@ -10648,7 +10654,7 @@
           "player": "Eric Moreland",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "Liaoning Flying Leopards",
+          "last_team": "Zhejiang Lions",
           "nationality": "United States"
         },
         {
@@ -10979,7 +10985,7 @@
           "player": "Darius Days",
           "years": "2024–2025, 2026",
           "status": "overseas_active",
-          "last_team": "Illawarra Hawks",
+          "last_team": "Bnei Herzliya",
           "nationality": "United States"
         },
         {
@@ -12532,7 +12538,7 @@
       "city": "Greensboro",
       "state": "North Carolina",
       "country": "USA",
-      "count": 86,
+      "count": 85,
       "roster": [
         {
           "player": "Aaron Harrison",
@@ -12679,13 +12685,6 @@
           "years": "2025",
           "status": "overseas_active",
           "last_team": "Baskonia",
-          "nationality": "United States"
-        },
-        {
-          "player": "Dereon Seabron",
-          "years": "2026–present",
-          "status": "overseas_active",
-          "last_team": "Greensboro Swarm",
           "nationality": "United States"
         },
         {
@@ -12958,7 +12957,7 @@
           "player": "Mike Tobey",
           "years": "2016–2017",
           "status": "overseas_active",
-          "last_team": "Scaligera Verona",
+          "last_team": "Unicaja",
           "nationality": "American / Slovenian"
         },
         {
@@ -13133,7 +13132,7 @@
         {
           "type": "club",
           "name": "Salt Lake City Stars",
-          "shared": 13
+          "shared": 12
         },
         {
           "type": "club",
@@ -13152,17 +13151,17 @@
         },
         {
           "type": "club",
-          "name": "Motor City Cruise",
-          "shared": 7
-        },
-        {
-          "type": "club",
           "name": "Rio Grande Valley Vipers",
           "shared": 6
         },
         {
           "type": "club",
           "name": "Iowa Wolves",
+          "shared": 6
+        },
+        {
+          "type": "club",
+          "name": "Motor City Cruise",
           "shared": 6
         },
         {
@@ -13746,7 +13745,7 @@
           "player": "Eric Moreland",
           "years": "2014–2016",
           "status": "overseas_active",
-          "last_team": "Liaoning Flying Leopards",
+          "last_team": "Zhejiang Lions",
           "nationality": "United States"
         },
         {
@@ -15885,7 +15884,7 @@
           "player": "Isaiah Briscoe",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -17148,9 +17147,9 @@
         },
         {
           "player": "Haywood Highsmith",
-          "years": "2018–2019, 2019, 2019–2020, 2021, 2022",
-          "status": "nba_active",
-          "last_team": "Phoenix Suns",
+          "years": "2018–2019, 2019, 2019–2020, 2021, 2022, 2026–present",
+          "status": "overseas_active",
+          "last_team": "Delaware Blue Coats",
           "nationality": "United States"
         },
         {
@@ -17374,7 +17373,7 @@
           "player": "Marial Shayok",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -19650,7 +19649,7 @@
       "city": "Hangzhou",
       "state": "",
       "country": "China",
-      "count": 29,
+      "count": 30,
       "roster": [
         {
           "player": "Aaron Jackson",
@@ -19706,6 +19705,13 @@
           "years": "2011",
           "status": "retired",
           "last_team": "Atenas de Córdoba",
+          "nationality": "United States"
+        },
+        {
+          "player": "Eric Moreland",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Zhejiang Lions",
           "nationality": "United States"
         },
         {
@@ -19874,6 +19880,11 @@
         },
         {
           "type": "club",
+          "name": "Reno Bighorns",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "CSKA Moscow",
           "shared": 4
         },
@@ -19890,11 +19901,6 @@
         {
           "type": "club",
           "name": "Maccabi Tel Aviv",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Fort Wayne Mad Ants",
           "shared": 3
         }
       ]
@@ -20340,7 +20346,7 @@
           "player": "Marial Shayok",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -22632,12 +22638,12 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 5
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "FC Barcelona",
           "shared": 5
         },
         {
@@ -22938,7 +22944,7 @@
           "player": "Marial Shayok",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -23564,7 +23570,7 @@
           "player": "Mike Tobey",
           "years": "2017, 2018–2022",
           "status": "overseas_active",
-          "last_team": "Scaligera Verona",
+          "last_team": "Unicaja",
           "nationality": "American / Slovenian"
         },
         {
@@ -23585,7 +23591,7 @@
           "player": "Nemanja Nedovic",
           "years": "2014–2015",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -23775,7 +23781,7 @@
         {
           "type": "club",
           "name": "Unicaja",
-          "shared": 8
+          "shared": 9
         },
         {
           "type": "club",
@@ -28304,12 +28310,12 @@
         },
         {
           "type": "club",
-          "name": "Liaoning Flying Leopards",
+          "name": "Melbourne United",
           "shared": 4
         },
         {
           "type": "club",
-          "name": "Melbourne United",
+          "name": "Liaoning Flying Leopards",
           "shared": 4
         },
         {
@@ -32075,7 +32081,7 @@
           "player": "Mike Tobey",
           "years": "2024–2026",
           "status": "overseas_active",
-          "last_team": "Scaligera Verona",
+          "last_team": "Unicaja",
           "nationality": "American / Slovenian"
         },
         {
@@ -32199,12 +32205,12 @@
         },
         {
           "type": "club",
-          "name": "Valencia",
-          "shared": 6
+          "name": "Unicaja",
+          "shared": 7
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Valencia",
           "shared": 6
         },
         {
@@ -32361,12 +32367,12 @@
         },
         {
           "type": "club",
-          "name": "Piratas de Quebradillas",
+          "name": "Bnei Herzliya",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Piratas de Quebradillas",
           "shared": 2
         },
         {
@@ -33863,7 +33869,7 @@
           "player": "Dominique Jones",
           "years": "2013",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -37079,7 +37085,7 @@
           "player": "Mike Tobey",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Scaligera Verona",
+          "last_team": "Unicaja",
           "nationality": "American / Slovenian"
         },
         {
@@ -37128,7 +37134,7 @@
           "player": "Nemanja Nedovic",
           "years": "2008–2012, 2022–2026",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -37791,12 +37797,12 @@
         },
         {
           "type": "club",
-          "name": "Quad City Thunder",
+          "name": "Fort Wayne Mad Ants",
           "shared": 5
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "Quad City Thunder",
           "shared": 5
         },
         {
@@ -37983,7 +37989,7 @@
           "player": "Isaiah Briscoe",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -39845,7 +39851,7 @@
           "player": "Isaiah Briscoe",
           "years": "2018",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -42822,7 +42828,7 @@
       "city": "Herzliya",
       "state": "",
       "country": "Israel",
-      "count": 40,
+      "count": 41,
       "roster": [
         {
           "player": "Adonis Thomas",
@@ -42879,6 +42885,13 @@
           "status": "overseas_active",
           "last_team": "Caimito, Minao",
           "nationality": "American"
+        },
+        {
+          "player": "Darius Days",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Bnei Herzliya",
+          "nationality": "United States"
         },
         {
           "player": "Derrick Caracter",
@@ -43108,6 +43121,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Rio Grande Valley Vipers",
+          "shared": 5
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 5
         },
@@ -43120,11 +43138,6 @@
           "type": "club",
           "name": "BCM Gravelines",
           "shared": 5
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
-          "shared": 4
         },
         {
           "type": "club",
@@ -43341,7 +43354,7 @@
       "city": "Fort Wayne",
       "state": "Indiana",
       "country": "USA",
-      "count": 98,
+      "count": 99,
       "roster": [
         {
           "player": "Adreian Payne",
@@ -43685,6 +43698,12 @@
           "status": "overseas_active",
           "last_team": "Scaligera Verona",
           "nationality": "United States"
+        },
+        {
+          "player": "Jermaine Samuels Jr.",
+          "years": "2022–2023",
+          "status": "overseas_active",
+          "last_team": "Scaligera Verona"
         },
         {
           "player": "Joe Alexander",
@@ -44034,13 +44053,13 @@
       "related": [
         {
           "type": "club",
-          "name": "Erie BayHawks",
+          "name": "Rio Grande Valley Vipers",
           "shared": 12
         },
         {
           "type": "club",
-          "name": "Rio Grande Valley Vipers",
-          "shared": 11
+          "name": "Erie BayHawks",
+          "shared": 12
         },
         {
           "type": "club",
@@ -44500,7 +44519,7 @@
           "player": "Nemanja Nedovic",
           "years": "2020–2022",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -45106,7 +45125,7 @@
       "city": "Malaga",
       "state": "",
       "country": "Spain",
-      "count": 60,
+      "count": 61,
       "roster": [
         {
           "player": "Adrian Branch",
@@ -45377,10 +45396,17 @@
           "nationality": "United States"
         },
         {
-          "player": "Nemanja Nedovic",
-          "years": "2015–2018",
+          "player": "Mike Tobey",
+          "years": "2026–present",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
+          "nationality": "American / Slovenian"
+        },
+        {
+          "player": "Nemanja Nedovic",
+          "years": "2015–2018, 2026–present",
+          "status": "overseas_active",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -45540,16 +45566,21 @@
         {
           "type": "club",
           "name": "FC Barcelona",
-          "shared": 9
+          "shared": 10
         },
         {
           "type": "club",
           "name": "Valencia",
-          "shared": 8
+          "shared": 9
         },
         {
           "type": "club",
           "name": "Olimpia Milano",
+          "shared": 7
+        },
+        {
+          "type": "club",
+          "name": "Gran Canaria",
           "shared": 7
         },
         {
@@ -45565,11 +45596,6 @@
         {
           "type": "club",
           "name": "Anadolu Efes",
-          "shared": 6
-        },
-        {
-          "type": "club",
-          "name": "Joventut Badalona",
           "shared": 6
         }
       ]
@@ -45754,7 +45780,7 @@
           "player": "Nemanja Nedovic",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -46697,12 +46723,12 @@
         },
         {
           "type": "club",
-          "name": "Quad City Thunder",
+          "name": "Fort Wayne Mad Ants",
           "shared": 5
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "Quad City Thunder",
           "shared": 5
         },
         {
@@ -47066,7 +47092,7 @@
           "player": "Marial Shayok",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -50992,7 +51018,7 @@
         },
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 4
         }
       ]
@@ -53150,7 +53176,7 @@
           "player": "Dominique Jones",
           "years": "2010, 2012",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -54416,7 +54442,7 @@
           "player": "Nate Williams",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Chiba Jets",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States",
           "all_star": [
             2025
@@ -55451,7 +55477,7 @@
       "city": "Shanghai",
       "state": "",
       "country": "China",
-      "count": 43,
+      "count": 44,
       "roster": [
         {
           "player": "AJ Price",
@@ -55544,6 +55570,13 @@
           "years": "2014",
           "status": "retired",
           "last_team": "Texas Legends",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dereon Seabron",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Shanghai Sharks",
           "nationality": "United States"
         },
         {
@@ -57249,7 +57282,7 @@
           "player": "Isaiah Briscoe",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -58017,7 +58050,7 @@
           "player": "Dominique Jones",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -63117,12 +63150,12 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "FC Barcelona",
           "shared": 1
         }
       ]
@@ -63574,7 +63607,7 @@
           "player": "Mike Tobey",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Scaligera Verona",
+          "last_team": "Unicaja",
           "nationality": "American / Slovenian"
         },
         {
@@ -63847,12 +63880,12 @@
         },
         {
           "type": "club",
-          "name": "Olimpia Milano",
-          "shared": 9
+          "name": "Unicaja",
+          "shared": 10
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Olimpia Milano",
           "shared": 9
         },
         {
@@ -64153,7 +64186,7 @@
           "player": "Eric Moreland",
           "years": "2016–2017",
           "status": "overseas_active",
-          "last_team": "Liaoning Flying Leopards",
+          "last_team": "Zhejiang Lions",
           "nationality": "United States"
         },
         {
@@ -65491,7 +65524,7 @@
           "player": "Dominique Jones",
           "years": "2016–2017",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -66948,7 +66981,7 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -68315,7 +68348,7 @@
           "player": "Nemanja Nedovic",
           "years": "2018–2020",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -69187,7 +69220,7 @@
           "player": "Dereon Seabron",
           "years": "2024, 2026",
           "status": "overseas_active",
-          "last_team": "Greensboro Swarm",
+          "last_team": "Shanghai Sharks",
           "nationality": "United States"
         },
         {
@@ -69460,7 +69493,7 @@
           "player": "Nate Williams",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Chiba Jets",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States",
           "all_star": [
             2025
@@ -69685,7 +69718,7 @@
         {
           "type": "club",
           "name": "Greensboro Swarm",
-          "shared": 13
+          "shared": 12
         },
         {
           "type": "club",
@@ -74725,12 +74758,12 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "FC Barcelona",
           "shared": 1
         },
         {
@@ -81837,7 +81870,7 @@
       "city": "Nanjing",
       "state": "",
       "country": "China",
-      "count": 36,
+      "count": 37,
       "roster": [
         {
           "player": "Alex Scales",
@@ -81925,7 +81958,7 @@
         },
         {
           "player": "Feron Hunt",
-          "years": "2025–present",
+          "years": "2025–2026",
           "status": "overseas_active",
           "last_team": "Jiangsu Dragons",
           "nationality": "United States"
@@ -82034,6 +82067,13 @@
           "status": "retired",
           "last_team": "SIG Strasbourg",
           "nationality": "United States"
+        },
+        {
+          "player": "Marial Shayok",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Jiangsu Dragons",
+          "nationality": "South Sudanese / Canadian"
         },
         {
           "player": "Mike Harris",
@@ -83304,7 +83344,7 @@
       "city": "San Germán",
       "state": "",
       "country": "Puerto Rico",
-      "count": 43,
+      "count": 44,
       "roster": [
         {
           "player": "Alex Scales",
@@ -83346,6 +83386,13 @@
           "years": "2020",
           "status": "retired",
           "last_team": "Atléticos de San Germán",
+          "nationality": "United States"
+        },
+        {
+          "player": "Darius Days",
+          "years": "2025",
+          "status": "overseas_active",
+          "last_team": "Bnei Herzliya",
           "nationality": "United States"
         },
         {
@@ -83636,17 +83683,17 @@
         },
         {
           "type": "club",
+          "name": "Rio Grande Valley Vipers",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Fort Wayne Mad Ants",
           "shared": 4
         },
         {
           "type": "club",
           "name": "Erie BayHawks",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Capitanes de Arecibo",
           "shared": 4
         }
       ]
@@ -84335,7 +84382,7 @@
       "city": "Tenerife",
       "state": "",
       "country": "Spain",
-      "count": 21,
+      "count": 22,
       "roster": [
         {
           "player": "Alex Stivrins",
@@ -84457,6 +84504,13 @@
           "nationality": "Ukraine"
         },
         {
+          "player": "Mike Tobey",
+          "years": "2017–2018",
+          "status": "overseas_active",
+          "last_team": "Unicaja",
+          "nationality": "American / Slovenian"
+        },
+        {
           "player": "Patrick Mills",
           "years": "2026",
           "status": "overseas_active",
@@ -84493,12 +84547,12 @@
         },
         {
           "type": "club",
-          "name": "Baskonia",
-          "shared": 3
+          "name": "FC Barcelona",
+          "shared": 4
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Baskonia",
           "shared": 3
         },
         {
@@ -84533,7 +84587,7 @@
       "city": "Las Palmas",
       "state": "",
       "country": "Spain",
-      "count": 7,
+      "count": 6,
       "roster": [
         {
           "player": "Alex Stivrins",
@@ -84555,13 +84609,6 @@
           "status": "retired",
           "last_team": "Virtus Roma",
           "nationality": "United States"
-        },
-        {
-          "player": "Mike Tobey",
-          "years": "2017–2018",
-          "status": "overseas_active",
-          "last_team": "Scaligera Verona",
-          "nationality": "American / Slovenian"
         },
         {
           "player": "Nicolas Brussino",
@@ -84588,17 +84635,7 @@
       "related": [
         {
           "type": "club",
-          "name": "Valencia",
-          "shared": 2
-        },
-        {
-          "type": "club",
           "name": "Virtus Roma",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Gran Canaria",
           "shared": 2
         },
         {
@@ -84613,17 +84650,27 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "Erie BayHawks",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Valencia",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Joventut Badalona",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Zaragoza",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Hapoel Holon",
           "shared": 1
         }
       ]
@@ -85501,7 +85548,7 @@
       "city": "Shenyang",
       "state": "",
       "country": "China",
-      "count": 25,
+      "count": 24,
       "roster": [
         {
           "player": "Alexander Johnson",
@@ -85535,14 +85582,14 @@
           "player": "Dominique Jones",
           "years": "2013–2014",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
           "player": "Eric Moreland",
           "years": "2021–2024, 2025–2026",
           "status": "overseas_active",
-          "last_team": "Liaoning Flying Leopards",
+          "last_team": "Zhejiang Lions",
           "nationality": "United States"
         },
         {
@@ -85550,13 +85597,6 @@
           "years": "2013-2014",
           "status": "retired",
           "last_team": "Iowa Wolves",
-          "nationality": "United States"
-        },
-        {
-          "player": "Izaiah Brockington",
-          "years": "2026",
-          "status": "overseas_active",
-          "last_team": "Scaligera Verona",
           "nationality": "United States"
         },
         {
@@ -85633,7 +85673,7 @@
           "player": "Marial Shayok",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -86411,7 +86451,7 @@
           "player": "Eric Moreland",
           "years": "2019–2021",
           "status": "overseas_active",
-          "last_team": "Liaoning Flying Leopards",
+          "last_team": "Zhejiang Lions",
           "nationality": "United States"
         },
         {
@@ -88776,7 +88816,7 @@
           "player": "Isaiah Briscoe",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -90833,7 +90873,7 @@
           "player": "Dereon Seabron",
           "years": "2024, 2024",
           "status": "overseas_active",
-          "last_team": "Greensboro Swarm",
+          "last_team": "Shanghai Sharks",
           "nationality": "United States"
         },
         {
@@ -91067,12 +91107,12 @@
       "related": [
         {
           "type": "club",
-          "name": "Greensboro Swarm",
-          "shared": 7
+          "name": "Long Island Nets",
+          "shared": 6
         },
         {
           "type": "club",
-          "name": "Long Island Nets",
+          "name": "Greensboro Swarm",
           "shared": 6
         },
         {
@@ -93385,12 +93425,12 @@
         },
         {
           "type": "club",
-          "name": "Vaqueros de Bayamón",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Vaqueros de Bayamón",
           "shared": 1
         }
       ]
@@ -93834,7 +93874,7 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 1
         }
       ]
@@ -96446,7 +96486,7 @@
           "player": "Nate Williams",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "Chiba Jets",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States",
           "all_star": [
             2025
@@ -96456,7 +96496,7 @@
           "player": "Nemanja Nedovic",
           "years": "2013–2014",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -98237,12 +98277,12 @@
         },
         {
           "type": "club",
-          "name": "Estudiantes",
+          "name": "Atléticos de San Germán",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Estudiantes",
           "shared": 2
         }
       ]
@@ -101646,7 +101686,7 @@
           "player": "Nemanja Nedovic",
           "years": "2012–2013",
           "status": "overseas_active",
-          "last_team": "AS Monaco",
+          "last_team": "Unicaja",
           "nationality": "Serbian"
         },
         {
@@ -101737,7 +101777,7 @@
         },
         {
           "type": "club",
-          "name": "Los Angeles D-Fenders",
+          "name": "Unicaja",
           "shared": 4
         }
       ]
@@ -110045,7 +110085,7 @@
           "player": "Isaiah Briscoe",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -110256,12 +110296,12 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "FC Barcelona",
           "shared": 2
         },
         {
@@ -112217,12 +112257,12 @@
         },
         {
           "type": "club",
-          "name": "Maroussi",
+          "name": "Tenerife",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Tenerife",
+          "name": "Maroussi",
           "shared": 1
         }
       ]
@@ -113498,7 +113538,7 @@
           "player": "Dereon Seabron",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Greensboro Swarm",
+          "last_team": "Shanghai Sharks",
           "nationality": "United States"
         },
         {
@@ -113592,11 +113632,6 @@
         },
         {
           "type": "club",
-          "name": "Greensboro Swarm",
-          "shared": 3
-        },
-        {
-          "type": "club",
           "name": "Shanxi Loongs",
           "shared": 3
         },
@@ -113618,6 +113653,11 @@
         {
           "type": "club",
           "name": "Fenerbahçe",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Greensboro Swarm",
           "shared": 2
         }
       ]
@@ -114242,7 +114282,7 @@
         },
         {
           "type": "club",
-          "name": "Los Angeles D-Fenders",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -121982,7 +122022,7 @@
           "player": "Marial Shayok",
           "years": "2021",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -127060,7 +127100,7 @@
       "city": "Nanjing",
       "state": "",
       "country": "China",
-      "count": 14,
+      "count": 15,
       "roster": [
         {
           "player": "Antonio Blakeney",
@@ -127085,9 +127125,9 @@
         },
         {
           "player": "Dominique Jones",
-          "years": "2017",
+          "years": "2017, 2026–present",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -127124,6 +127164,16 @@
           "status": "overseas_active",
           "last_team": "Victoria Libertas Pesaro",
           "nationality": "United States"
+        },
+        {
+          "player": "Nate Williams",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Nanjing Monkey Kings",
+          "nationality": "United States",
+          "all_star": [
+            2025
+          ]
         },
         {
           "player": "Pierre Jackson",
@@ -127189,17 +127239,17 @@
         },
         {
           "type": "club",
+          "name": "Rio Grande Valley Vipers",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Raptors 905",
           "shared": 2
         },
         {
           "type": "club",
           "name": "Maccabi Tel Aviv",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Fort Wayne Mad Ants",
           "shared": 2
         }
       ]
@@ -129117,7 +129167,7 @@
         },
         {
           "player": "Frank Jackson",
-          "years": "2025–present",
+          "years": "2025–2026",
           "status": "overseas_active",
           "last_team": "Ningbo Rockets",
           "nationality": "United States"
@@ -130573,7 +130623,7 @@
           "player": "Dominique Jones",
           "years": "2015",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -131117,7 +131167,7 @@
           "player": "Isaiah Briscoe",
           "years": "2017–2018",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -131280,7 +131330,7 @@
         },
         {
           "type": "club",
-          "name": "Lakeland Magic",
+          "name": "Jiangsu Dragons",
           "shared": 1
         }
       ]
@@ -131929,7 +131979,7 @@
         },
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 1
         }
       ]
@@ -138832,7 +138882,7 @@
           "player": "Marial Shayok",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -142682,7 +142732,7 @@
       "city": "Verona",
       "state": "",
       "country": "Italy",
-      "count": 39,
+      "count": 40,
       "roster": [
         {
           "player": "Bill Edwards",
@@ -142790,6 +142840,12 @@
           "nationality": "United States"
         },
         {
+          "player": "Jermaine Samuels Jr.",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Scaligera Verona"
+        },
+        {
           "player": "Jerry Smith",
           "years": "2013-2014",
           "status": "retired",
@@ -142868,9 +142924,9 @@
         },
         {
           "player": "Mike Tobey",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
-          "last_team": "Scaligera Verona",
+          "last_team": "Unicaja",
           "nationality": "American / Slovenian"
         },
         {
@@ -142981,6 +143037,11 @@
         },
         {
           "type": "club",
+          "name": "Rio Grande Valley Vipers",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Olimpia Milano",
           "shared": 4
         },
@@ -142992,11 +143053,6 @@
         {
           "type": "club",
           "name": "Iowa Energy",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Pau-Orthez",
           "shared": 4
         }
       ]
@@ -154241,7 +154297,7 @@
           "player": "Darius Days",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "Illawarra Hawks",
+          "last_team": "Bnei Herzliya",
           "nationality": "United States"
         },
         {
@@ -154256,6 +154312,11 @@
         {
           "type": "club",
           "name": "Rio Grande Valley Vipers",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Atléticos de San Germán",
           "shared": 2
         },
         {
@@ -154286,11 +154347,6 @@
         {
           "type": "club",
           "name": "Mets de Guaynabo",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Atléticos de San Germán",
           "shared": 1
         }
       ]
@@ -154429,7 +154485,7 @@
           "player": "Dominique Jones",
           "years": "2015",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -156269,12 +156325,12 @@
         },
         {
           "type": "club",
-          "name": "Vaqueros de Bayamón",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Vaqueros de Bayamón",
           "shared": 1
         },
         {
@@ -157021,12 +157077,12 @@
         },
         {
           "type": "club",
-          "name": "Grand Rapids Drive",
+          "name": "Atléticos de San Germán",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Grand Rapids Drive",
           "shared": 2
         },
         {
@@ -158055,9 +158111,9 @@
         },
         {
           "player": "Marial Shayok",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         },
         {
@@ -158804,12 +158860,12 @@
         },
         {
           "type": "club",
-          "name": "Quad City Thunder",
+          "name": "Fort Wayne Mad Ants",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "Quad City Thunder",
           "shared": 1
         },
         {
@@ -159545,9 +159601,9 @@
         },
         {
           "player": "Nate Williams",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
-          "last_team": "Chiba Jets",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States",
           "all_star": [
             2025
@@ -162966,12 +163022,12 @@
         },
         {
           "type": "club",
-          "name": "Los Angeles D-Fenders",
+          "name": "Unicaja",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Los Angeles D-Fenders",
           "shared": 1
         }
       ]
@@ -163570,7 +163626,7 @@
           "player": "Dereon Seabron",
           "years": "2022–2024",
           "status": "overseas_active",
-          "last_team": "Greensboro Swarm",
+          "last_team": "Shanghai Sharks",
           "nationality": "United States"
         },
         {
@@ -163821,11 +163877,6 @@
         },
         {
           "type": "club",
-          "name": "Greensboro Swarm",
-          "shared": 4
-        },
-        {
-          "type": "club",
           "name": "Delaware Blue Coats",
           "shared": 4
         },
@@ -163837,6 +163888,11 @@
         {
           "type": "club",
           "name": "Grand Rapids Gold",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Osceola Magic",
           "shared": 4
         }
       ]
@@ -166165,12 +166221,12 @@
       "related": [
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Memphis Hustle",
+          "name": "Greensboro Swarm",
           "shared": 1
         },
         {
@@ -166302,12 +166358,12 @@
       "related": [
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Memphis Hustle",
+          "name": "Greensboro Swarm",
           "shared": 1
         },
         {
@@ -166714,7 +166770,7 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -166744,7 +166800,7 @@
           "player": "Dominique Jones",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -167999,7 +168055,7 @@
           "player": "Dominique Jones",
           "years": "2014–2015, 2018–2023, 2024–2025",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -170254,7 +170310,7 @@
           "player": "Darius Days",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Illawarra Hawks",
+          "last_team": "Bnei Herzliya",
           "nationality": "United States"
         },
         {
@@ -170360,6 +170416,11 @@
         },
         {
           "type": "club",
+          "name": "Bnei Herzliya",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Olympiacos",
           "shared": 2
         },
@@ -170376,11 +170437,6 @@
         {
           "type": "club",
           "name": "Iowa Energy",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Los Angeles D-Fenders",
           "shared": 2
         }
       ]
@@ -175998,7 +176054,7 @@
           "player": "Isaiah Briscoe",
           "years": "2026–present",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         }
       ],
@@ -177173,12 +177229,12 @@
         },
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Memphis Hustle",
+          "name": "Greensboro Swarm",
           "shared": 1
         },
         {
@@ -181600,7 +181656,7 @@
         },
         {
           "type": "club",
-          "name": "Maccabi Rishon LeZion",
+          "name": "Bnei Herzliya",
           "shared": 2
         }
       ]
@@ -182354,12 +182410,12 @@
         },
         {
           "type": "club",
-          "name": "Los Angeles D-Fenders",
+          "name": "Unicaja",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Los Angeles D-Fenders",
           "shared": 1
         },
         {
@@ -182424,12 +182480,12 @@
         },
         {
           "type": "club",
-          "name": "Los Angeles D-Fenders",
+          "name": "Unicaja",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Los Angeles D-Fenders",
           "shared": 1
         }
       ]
@@ -182608,7 +182664,7 @@
         },
         {
           "type": "club",
-          "name": "Los Angeles D-Fenders",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -182673,7 +182729,7 @@
         },
         {
           "type": "club",
-          "name": "Los Angeles D-Fenders",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -185137,7 +185193,7 @@
           "player": "Dominique Jones",
           "years": "2019",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -185372,7 +185428,7 @@
         },
         {
           "type": "club",
-          "name": "Maccabi Rishon LeZion",
+          "name": "Bnei Herzliya",
           "shared": 0
         }
       ]
@@ -187330,12 +187386,12 @@
         },
         {
           "type": "club",
-          "name": "Piratas de Quebradillas",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Piratas de Quebradillas",
           "shared": 1
         },
         {
@@ -187388,12 +187444,12 @@
         },
         {
           "type": "club",
-          "name": "Piratas de Quebradillas",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Piratas de Quebradillas",
           "shared": 1
         },
         {
@@ -187751,12 +187807,12 @@
         },
         {
           "type": "club",
-          "name": "Avtodor Saratov",
+          "name": "Zhejiang Lions",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Zhejiang Lions",
+          "name": "Avtodor Saratov",
           "shared": 1
         },
         {
@@ -188187,12 +188243,12 @@
         },
         {
           "type": "club",
-          "name": "Avtodor Saratov",
+          "name": "Zhejiang Lions",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Zhejiang Lions",
+          "name": "Avtodor Saratov",
           "shared": 1
         },
         {
@@ -190146,12 +190202,12 @@
         },
         {
           "type": "club",
-          "name": "Peristeri",
+          "name": "Zhejiang Lions",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Zhejiang Lions",
+          "name": "Peristeri",
           "shared": 2
         },
         {
@@ -190498,7 +190554,7 @@
           "player": "Dominique Jones",
           "years": "2025",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -192614,7 +192670,7 @@
           "player": "Dominique Jones",
           "years": "2018",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         },
         {
@@ -194903,7 +194959,7 @@
           "player": "Darius Days",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Illawarra Hawks",
+          "last_team": "Bnei Herzliya",
           "nationality": "United States"
         },
         {
@@ -198480,12 +198536,12 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Iowa Energy",
           "shared": 1
         },
         {
@@ -200352,12 +200408,12 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Fort Wayne Mad Ants",
+          "name": "FC Barcelona",
           "shared": 1
         },
         {
@@ -202381,7 +202437,7 @@
           "player": "Isaiah Briscoe",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -202804,7 +202860,7 @@
         },
         {
           "type": "club",
-          "name": "FC Barcelona",
+          "name": "Fort Wayne Mad Ants",
           "shared": 1
         }
       ]
@@ -205241,12 +205297,12 @@
         },
         {
           "type": "club",
-          "name": "Grand Rapids Drive",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Grand Rapids Drive",
           "shared": 1
         },
         {
@@ -208819,7 +208875,7 @@
           "player": "Dominique Jones",
           "years": "2017",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         }
       ],
@@ -208877,7 +208933,7 @@
           "player": "Dominique Jones",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "Indian Railways",
+          "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
         }
       ],
@@ -213110,7 +213166,7 @@
       "city": "Burgos",
       "state": "",
       "country": "Spain",
-      "count": 12,
+      "count": 13,
       "roster": [
         {
           "player": "Earl Clark",
@@ -213132,6 +213188,12 @@
           "status": "overseas_active",
           "last_team": "Scaligera Verona",
           "nationality": "United States"
+        },
+        {
+          "player": "Jermaine Samuels Jr.",
+          "years": "2025–2026",
+          "status": "overseas_active",
+          "last_team": "Scaligera Verona"
         },
         {
           "player": "John Jenkins",
@@ -213201,7 +213263,12 @@
         {
           "type": "club",
           "name": "Rio Grande Valley Vipers",
-          "shared": 2
+          "shared": 3
+        },
+        {
+          "type": "club",
+          "name": "Fort Wayne Mad Ants",
+          "shared": 3
         },
         {
           "type": "club",
@@ -213211,11 +213278,6 @@
         {
           "type": "club",
           "name": "Austin Spurs",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Fort Wayne Mad Ants",
           "shared": 2
         },
         {
@@ -214410,7 +214472,7 @@
         },
         {
           "type": "club",
-          "name": "Maccabi Rishon LeZion",
+          "name": "Bnei Herzliya",
           "shared": 0
         }
       ]
@@ -215230,12 +215292,12 @@
         },
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Memphis Hustle",
+          "name": "Greensboro Swarm",
           "shared": 1
         },
         {
@@ -215885,12 +215947,12 @@
         },
         {
           "type": "club",
-          "name": "Panionios",
+          "name": "Scaligera Verona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Scaligera Verona",
+          "name": "Panionios",
           "shared": 1
         },
         {
@@ -221798,12 +221860,12 @@
         },
         {
           "type": "club",
-          "name": "Cocodrilos de Caracas",
+          "name": "Zhejiang Lions",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Zhejiang Lions",
+          "name": "Cocodrilos de Caracas",
           "shared": 1
         },
         {
@@ -221856,12 +221918,12 @@
         },
         {
           "type": "club",
-          "name": "Cocodrilos de Caracas",
+          "name": "Zhejiang Lions",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Zhejiang Lions",
+          "name": "Cocodrilos de Caracas",
           "shared": 1
         },
         {
@@ -227883,12 +227945,12 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Iowa Energy",
           "shared": 1
         },
         {
@@ -227953,12 +228015,12 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Iowa Energy",
           "shared": 1
         },
         {
@@ -229810,8 +229872,8 @@
         {
           "player": "Haywood Highsmith",
           "years": "2020–2021",
-          "status": "nba_active",
-          "last_team": "Phoenix Suns",
+          "status": "overseas_active",
+          "last_team": "Delaware Blue Coats",
           "nationality": "United States"
         },
         {
@@ -232480,7 +232542,7 @@
           "player": "Isaiah Briscoe",
           "years": "2020",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -232545,7 +232607,7 @@
           "player": "Isaiah Briscoe",
           "years": "2025",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -232610,7 +232672,7 @@
           "player": "Isaiah Briscoe",
           "years": "2025",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         },
         {
@@ -232696,7 +232758,65 @@
           "player": "Isaiah Briscoe",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "APR",
+          "last_team": "Jiangxi Daqian",
+          "nationality": "United States"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Iowa Wolves",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Lakeland Magic",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "ratiopharm Ulm",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Fujian Sturgeons",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Maroussi",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "BC Kalev",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Kaohsiung Steelers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Jiangxi Ganchi",
+          "shared": 1
+        }
+      ]
+    },
+    "Jiangxi Daqian": {
+      "club": "Jiangxi Daqian",
+      "city": "",
+      "state": "",
+      "country": "",
+      "count": 1,
+      "roster": [
+        {
+          "player": "Isaiah Briscoe",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Jiangxi Daqian",
           "nationality": "United States"
         }
       ],
@@ -233894,6 +234014,64 @@
           "type": "club",
           "name": "Raptors 905",
           "shared": 1
+        }
+      ]
+    },
+    "Liaoning Bengang": {
+      "club": "Liaoning Bengang",
+      "city": "",
+      "state": "",
+      "country": "",
+      "count": 1,
+      "roster": [
+        {
+          "player": "Izaiah Brockington",
+          "years": "2026",
+          "status": "overseas_active",
+          "last_team": "Scaligera Verona",
+          "nationality": "United States"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Scaligera Verona",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Birmingham Squadron",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "New Zealand Breakers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "San Diego Clippers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Vancouver Bandits",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "NBA G League United",
+          "shared": 0
+        },
+        {
+          "type": "club",
+          "name": "Manchester British-Americans",
+          "shared": 0
+        },
+        {
+          "type": "club",
+          "name": "Johor Southern Tigers",
+          "shared": 0
         }
       ]
     },
@@ -236227,12 +236405,12 @@
         },
         {
           "type": "club",
-          "name": "Guangdong",
+          "name": "Shanghai Sharks",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Shanghai Sharks",
+          "name": "Guangdong",
           "shared": 0
         },
         {
@@ -237065,17 +237243,17 @@
         },
         {
           "type": "club",
+          "name": "Unicaja",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Iowa Energy",
           "shared": 1
         },
         {
           "type": "club",
           "name": "Los Angeles D-Fenders",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -238426,12 +238604,12 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Unicaja",
+          "name": "Iowa Energy",
           "shared": 1
         },
         {
@@ -240616,12 +240794,12 @@
         },
         {
           "type": "club",
-          "name": "Grand Rapids Drive",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Grand Rapids Drive",
           "shared": 1
         },
         {
@@ -241161,7 +241339,7 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -246750,7 +246928,7 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -247701,12 +247879,12 @@
         },
         {
           "type": "club",
-          "name": "Liaoning Flying Leopards",
+          "name": "Shanxi Loongs",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Shanxi Loongs",
+          "name": "Liaoning Flying Leopards",
           "shared": 1
         },
         {
@@ -247759,12 +247937,12 @@
         },
         {
           "type": "club",
-          "name": "Liaoning Flying Leopards",
+          "name": "Shanxi Loongs",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Shanxi Loongs",
+          "name": "Liaoning Flying Leopards",
           "shared": 1
         },
         {
@@ -250630,12 +250808,12 @@
         },
         {
           "type": "club",
-          "name": "Maccabi Rishon LeZion",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Maccabi Rishon LeZion",
           "shared": 1
         },
         {
@@ -252218,12 +252396,12 @@
       "related": [
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Memphis Hustle",
+          "name": "Greensboro Swarm",
           "shared": 1
         },
         {
@@ -252276,12 +252454,12 @@
       "related": [
         {
           "type": "club",
-          "name": "Greensboro Swarm",
+          "name": "Memphis Hustle",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Memphis Hustle",
+          "name": "Greensboro Swarm",
           "shared": 1
         },
         {
@@ -252753,12 +252931,12 @@
         },
         {
           "type": "club",
-          "name": "Estudiantes",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Estudiantes",
           "shared": 1
         }
       ]
@@ -252806,12 +252984,12 @@
         },
         {
           "type": "club",
-          "name": "Estudiantes",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Estudiantes",
           "shared": 1
         },
         {
@@ -253076,7 +253254,7 @@
         },
         {
           "type": "club",
-          "name": "Iowa Energy",
+          "name": "Unicaja",
           "shared": 1
         }
       ]
@@ -256848,12 +257026,12 @@
         },
         {
           "type": "club",
-          "name": "Guangdong",
+          "name": "Shanghai Sharks",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Shanghai Sharks",
+          "name": "Guangdong",
           "shared": 0
         },
         {
@@ -263636,12 +263814,12 @@
         },
         {
           "type": "club",
-          "name": "Grand Rapids Drive",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Grand Rapids Drive",
           "shared": 1
         },
         {
@@ -264550,12 +264728,12 @@
         },
         {
           "type": "club",
-          "name": "Guangdong",
+          "name": "Shanghai Sharks",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Shanghai Sharks",
+          "name": "Guangdong",
           "shared": 0
         },
         {
@@ -265253,7 +265431,7 @@
           "player": "Marial Shayok",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "Budućnost",
+          "last_team": "Jiangsu Dragons",
           "nationality": "South Sudanese / Canadian"
         }
       ],
@@ -265280,6 +265458,11 @@
         },
         {
           "type": "club",
+          "name": "Jiangsu Dragons",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Liaoning Flying Leopards",
           "shared": 1
         },
@@ -265291,11 +265474,6 @@
         {
           "type": "club",
           "name": "Bursaspor",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Shandong Hi-Speed Kirin",
           "shared": 1
         }
       ]
@@ -266299,12 +266477,12 @@
         },
         {
           "type": "club",
-          "name": "Gigantes de Carolina",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Gigantes de Carolina",
           "shared": 1
         },
         {
@@ -266687,12 +266865,12 @@
         },
         {
           "type": "club",
-          "name": "Estudiantes",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Estudiantes",
           "shared": 1
         },
         {
@@ -267408,12 +267586,12 @@
         },
         {
           "type": "club",
-          "name": "Napoli Basket",
+          "name": "Scaligera Verona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Scaligera Verona",
+          "name": "Napoli Basket",
           "shared": 1
         },
         {
@@ -270818,12 +270996,12 @@
         },
         {
           "type": "club",
-          "name": "Grand Rapids Drive",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Grand Rapids Drive",
           "shared": 1
         },
         {
@@ -271480,12 +271658,12 @@
         },
         {
           "type": "club",
-          "name": "Piratas de Quebradillas",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Piratas de Quebradillas",
           "shared": 1
         },
         {
@@ -273548,12 +273726,12 @@
         },
         {
           "type": "club",
-          "name": "Vaqueros de Bayamón",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Vaqueros de Bayamón",
           "shared": 1
         },
         {
@@ -273606,12 +273784,12 @@
         },
         {
           "type": "club",
-          "name": "Vaqueros de Bayamón",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Vaqueros de Bayamón",
           "shared": 1
         },
         {
@@ -273681,12 +273859,12 @@
         },
         {
           "type": "club",
-          "name": "Vaqueros de Bayamón",
+          "name": "Bnei Herzliya",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bnei Herzliya",
+          "name": "Vaqueros de Bayamón",
           "shared": 1
         },
         {
@@ -273922,12 +274100,12 @@
         },
         {
           "type": "club",
-          "name": "Canarias",
+          "name": "Peñarol",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Peñarol",
+          "name": "Canarias",
           "shared": 1
         },
         {
@@ -278290,7 +278468,7 @@
         },
         {
           "type": "club",
-          "name": "Guangdong",
+          "name": "Shanghai Sharks",
           "shared": 0
         }
       ]
@@ -287705,7 +287883,7 @@
         },
         {
           "type": "club",
-          "name": "Guangdong",
+          "name": "Shanghai Sharks",
           "shared": 0
         }
       ]
@@ -294187,12 +294365,12 @@
         },
         {
           "type": "club",
-          "name": "Grand Rapids Drive",
+          "name": "Atléticos de San Germán",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Atléticos de San Germán",
+          "name": "Grand Rapids Drive",
           "shared": 1
         },
         {
@@ -298147,12 +298325,12 @@
       "related": [
         {
           "type": "club",
-          "name": "Guangdong",
+          "name": "Shanghai Sharks",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Shanghai Sharks",
+          "name": "Guangdong",
           "shared": 0
         },
         {

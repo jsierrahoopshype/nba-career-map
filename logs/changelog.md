@@ -1,3 +1,27 @@
+## 2026-12-18 — incremental run
+
+- Players updated: **483** (2 new)
+- New teams discovered: **2**
+- Team moves detected: **10**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **1** (1 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr., Jermaine Samuels Jr.
+- New teams: Jiangxi Daqian, Liaoning Bengang
+  - Haywood Highsmith: Phoenix Suns → Delaware Blue Coats
+  - Darius Days: Illawarra Hawks → Bnei Herzliya
+  - Dereon Seabron: Greensboro Swarm → Shanghai Sharks
+  - Dominique Jones: Indian Railways → Nanjing Monkey Kings
+  - Eric Moreland: Liaoning Flying Leopards → Zhejiang Lions
+  - Isaiah Briscoe: APR → Jiangxi Daqian
+  - Marial Shayok: Budućnost → Jiangsu Dragons
+  - Mike Tobey: Scaligera Verona → Unicaja
+  - Nate Williams: Chiba Jets → Nanjing Monkey Kings
+  - Nemanja Nedovic: AS Monaco → Unicaja
+  - Haywood Highsmith: [nba_active → overseas_active]
+
 ## 2026-12-17 — incremental run
 
 - Players updated: **542** (1 new)
