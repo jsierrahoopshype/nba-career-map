@@ -8265,7 +8265,7 @@
           "player": "Derrick Jones",
           "years": "2017–2018",
           "status": "nba_active",
-          "last_team": "LA Clippers",
+          "last_team": "Denver Nuggets",
           "nationality": "United States"
         },
         {
@@ -65807,7 +65807,7 @@
           "player": "Derrick Jones",
           "years": "2016–2017",
           "status": "nba_active",
-          "last_team": "LA Clippers",
+          "last_team": "Denver Nuggets",
           "nationality": "United States"
         },
         {
@@ -127198,7 +127198,7 @@
         },
         {
           "player": "Taze Moore",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
           "last_team": "Nanjing Monkey Kings",
           "nationality": "United States"
@@ -161292,7 +161292,7 @@
       "city": "",
       "state": "",
       "country": "",
-      "count": 16,
+      "count": 17,
       "roster": [
         {
           "player": "Brodric Thomas",
@@ -161357,6 +161357,12 @@
           "nationality": "United States"
         },
         {
+          "player": "John Ukomadu",
+          "years": "2026",
+          "status": "nba_active",
+          "last_team": "Washington Wizards"
+        },
+        {
           "player": "Juan Toscano-Anderson",
           "years": "2024",
           "status": "overseas_active",
@@ -161418,6 +161424,11 @@
         },
         {
           "type": "club",
+          "name": "Capital City Go-Go",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Santa Cruz Warriors",
           "shared": 3
         },
@@ -161439,11 +161450,6 @@
         {
           "type": "club",
           "name": "Delaware Blue Coats",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Iowa Wolves",
           "shared": 3
         }
       ]
@@ -213239,7 +213245,7 @@
         },
         {
           "player": "Sekou Doumbouya",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
           "last_team": "San Pablo Burgos",
           "nationality": "French / Guinean"
