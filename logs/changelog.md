@@ -1,3 +1,20 @@
+## 2026-12-21 — incremental run
+
+- Players updated: **487** (1 new)
+- New teams discovered: **0**
+- Team moves detected: **4**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **1**
+- Status changes: **1** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+  - Gary Clark: Yokohama B-Corsairs → Levanga Hokkaido
+  - Jared Butler: Crvena Zvezda → Hapoel Tel Aviv
+  - Monte Morris: Olympiacos → Iowa Wolves
+  - Blake Wesley: San Diego Clippers → Indiana Pacers
+  - Blake Wesley: [overseas_active → nba_active]
+
 ## 2026-12-20 — incremental run
 
 - Players updated: **535** (1 new)

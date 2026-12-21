@@ -1598,7 +1598,7 @@
           "player": "Markel Brown",
           "years": "2024–2026",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -9796,7 +9796,7 @@
           "player": "Gary Clark",
           "years": "2019",
           "status": "overseas_active",
-          "last_team": "Yokohama B-Corsairs",
+          "last_team": "Levanga Hokkaido",
           "nationality": "United States"
         },
         {
@@ -10124,7 +10124,7 @@
           "player": "Markel Brown",
           "years": "2018",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -10166,7 +10166,7 @@
           "player": "Monte Morris",
           "years": "2017–2018",
           "status": "overseas_active",
-          "last_team": "Olympiacos",
+          "last_team": "Iowa Wolves",
           "nationality": "Nigeria"
         },
         {
@@ -10570,7 +10570,7 @@
         {
           "type": "club",
           "name": "Iowa Wolves",
-          "shared": 10
+          "shared": 11
         },
         {
           "type": "club",
@@ -11020,7 +11020,7 @@
           "player": "Gary Clark",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "Yokohama B-Corsairs",
+          "last_team": "Levanga Hokkaido",
           "nationality": "United States"
         },
         {
@@ -11458,7 +11458,7 @@
           "player": "Jared Butler",
           "years": "2023",
           "status": "overseas_active",
-          "last_team": "Crvena Zvezda",
+          "last_team": "Hapoel Tel Aviv",
           "nationality": "United States"
         },
         {
@@ -11569,7 +11569,7 @@
           "player": "Markel Brown",
           "years": "2017–2018, 2019–2020",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -15191,7 +15191,7 @@
           "player": "Monte Morris",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Olympiacos",
+          "last_team": "Iowa Wolves",
           "nationality": "Nigeria"
         },
         {
@@ -26278,7 +26278,7 @@
           "player": "Markel Brown",
           "years": "2015",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -29247,7 +29247,7 @@
           "player": "Markel Brown",
           "years": "2018–2019",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -30430,8 +30430,8 @@
         {
           "player": "Blake Wesley",
           "years": "2022–2023",
-          "status": "overseas_active",
-          "last_team": "San Diego Clippers",
+          "status": "nba_active",
+          "last_team": "Indiana Pacers",
           "nationality": "United States"
         },
         {
@@ -36971,9 +36971,9 @@
         },
         {
           "player": "Jared Butler",
-          "years": "2025–present",
+          "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Crvena Zvezda",
+          "last_team": "Hapoel Tel Aviv",
           "nationality": "United States"
         },
         {
@@ -37822,7 +37822,7 @@
       "city": "Des Moines",
       "state": "Iowa",
       "country": "USA",
-      "count": 75,
+      "count": 76,
       "roster": [
         {
           "player": "AJ Lawson",
@@ -38195,6 +38195,13 @@
           "nationality": "United States"
         },
         {
+          "player": "Monte Morris",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Iowa Wolves",
+          "nationality": "Nigeria"
+        },
+        {
           "player": "Nathan Knight",
           "years": "2021–2022",
           "status": "overseas_active",
@@ -38353,7 +38360,7 @@
         {
           "type": "club",
           "name": "Rio Grande Valley Vipers",
-          "shared": 10
+          "shared": 11
         },
         {
           "type": "club",
@@ -39369,7 +39376,7 @@
           "player": "Jared Butler",
           "years": "2023–2025",
           "status": "overseas_active",
-          "last_team": "Crvena Zvezda",
+          "last_team": "Hapoel Tel Aviv",
           "nationality": "United States"
         },
         {
@@ -50334,7 +50341,7 @@
           "player": "Gary Clark",
           "years": "2021, 2022–2023",
           "status": "overseas_active",
-          "last_team": "Yokohama B-Corsairs",
+          "last_team": "Levanga Hokkaido",
           "nationality": "United States"
         },
         {
@@ -51678,7 +51685,7 @@
       "city": "Tel Aviv",
       "state": "",
       "country": "Israel",
-      "count": 55,
+      "count": 56,
       "roster": [
         {
           "player": "AJ Guyton",
@@ -51868,6 +51875,13 @@
           "years": "2021–2022",
           "status": "overseas_active",
           "last_team": "Ipswich Force",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jared Butler",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Hapoel Tel Aviv",
           "nationality": "United States"
         },
         {
@@ -52099,13 +52113,13 @@
         },
         {
           "type": "club",
-          "name": "Tofaş",
+          "name": "Crvena Zvezda",
           "shared": 5
         },
         {
           "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 4
+          "name": "Tofaş",
+          "shared": 5
         }
       ]
     },
@@ -67684,7 +67698,7 @@
           "player": "Markel Brown",
           "years": "2020–2021",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -69327,7 +69341,7 @@
           "player": "Jared Butler",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "Crvena Zvezda",
+          "last_team": "Hapoel Tel Aviv",
           "nationality": "United States"
         },
         {
@@ -84021,9 +84035,9 @@
         },
         {
           "player": "Gary Clark",
-          "years": "2024–present",
+          "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "Yokohama B-Corsairs",
+          "last_team": "Levanga Hokkaido",
           "nationality": "United States"
         },
         {
@@ -86013,7 +86027,7 @@
           "player": "Markel Brown",
           "years": "2016–2017",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -95695,7 +95709,7 @@
           "player": "Jared Butler",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Crvena Zvezda",
+          "last_team": "Hapoel Tel Aviv",
           "nationality": "United States"
         },
         {
@@ -112998,7 +113012,7 @@
           "player": "Markel Brown",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -117353,7 +117367,7 @@
           "player": "Markel Brown",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "Napoli Basket",
+          "last_team": "Napoli",
           "nationality": "United States"
         },
         {
@@ -118919,7 +118933,7 @@
         },
         {
           "type": "club",
-          "name": "Napoli Basket",
+          "name": "Alba Berlin",
           "shared": 1
         }
       ]
@@ -136839,7 +136853,7 @@
       "city": "Napoli",
       "state": "",
       "country": "Italy",
-      "count": 39,
+      "count": 38,
       "roster": [
         {
           "player": "Ben Bentil",
@@ -136989,13 +137003,6 @@
           "nationality": "United States"
         },
         {
-          "player": "Markel Brown",
-          "years": "2023–2024, 2026–present",
-          "status": "overseas_active",
-          "last_team": "Napoli Basket",
-          "nationality": "United States"
-        },
-        {
           "player": "Marty Conlon",
           "years": "2002-2003, 2005",
           "status": "retired",
@@ -137139,11 +137146,6 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Varese",
-          "shared": 4
-        },
-        {
-          "type": "club",
           "name": "Montepaschi Siena",
           "shared": 4
         },
@@ -137155,6 +137157,11 @@
         {
           "type": "club",
           "name": "Maccabi Tel Aviv",
+          "shared": 3
+        },
+        {
+          "type": "club",
+          "name": "Fort Wayne Mad Ants",
           "shared": 3
         }
       ]
@@ -143664,7 +143671,7 @@
       "city": "Naples",
       "state": "",
       "country": "Italy",
-      "count": 9,
+      "count": 10,
       "roster": [
         {
           "player": "Bill Jones",
@@ -143723,6 +143730,13 @@
           "nationality": "Canadian / Slovenian"
         },
         {
+          "player": "Markel Brown",
+          "years": "2023–2024, 2026–present",
+          "status": "overseas_active",
+          "last_team": "Napoli",
+          "nationality": "United States"
+        },
+        {
           "player": "Milton Doyle",
           "years": "2026",
           "status": "overseas_active",
@@ -143731,6 +143745,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Pallacanestro Trieste",
+          "shared": 3
+        },
         {
           "type": "club",
           "name": "Raptors 905",
@@ -143748,6 +143767,11 @@
         },
         {
           "type": "club",
+          "name": "Oklahoma City Blue",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Windy City Bulls",
           "shared": 2
         },
@@ -143758,18 +143782,8 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Trieste",
+          "name": "Khimki",
           "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Melbourne United",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Texas Legends",
-          "shared": 1
         }
       ]
     },
@@ -148318,9 +148332,9 @@
         },
         {
           "player": "Blake Wesley",
-          "years": "2026–present",
-          "status": "overseas_active",
-          "last_team": "San Diego Clippers",
+          "years": "2026",
+          "status": "nba_active",
+          "last_team": "Indiana Pacers",
           "nationality": "United States"
         },
         {
@@ -156665,7 +156679,7 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         }
       ]
@@ -163463,12 +163477,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
@@ -179094,12 +179108,12 @@
         },
         {
           "type": "club",
-          "name": "Napoli Basket",
+          "name": "Panionios",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Panionios",
+          "name": "Napoli Basket",
           "shared": 1
         },
         {
@@ -179728,12 +179742,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
@@ -179786,12 +179800,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
@@ -188326,12 +188340,12 @@
         },
         {
           "type": "club",
-          "name": "Napoli Basket",
+          "name": "Trotamundos de Carabobo",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Trotamundos de Carabobo",
+          "name": "Napoli Basket",
           "shared": 1
         },
         {
@@ -195599,17 +195613,17 @@
         },
         {
           "type": "club",
+          "name": "Hapoel Tel Aviv",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
           "type": "club",
           "name": "Austin Toros",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Hapoel Tel Aviv",
           "shared": 1
         }
       ]
@@ -202571,7 +202585,7 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         }
       ]
@@ -207592,12 +207606,19 @@
       "city": "Sapporo",
       "state": "",
       "country": "Japan",
-      "count": 8,
+      "count": 9,
       "roster": [
         {
           "player": "Dijon Thompson",
           "years": "2018",
           "status": "retired",
+          "last_team": "Levanga Hokkaido",
+          "nationality": "United States"
+        },
+        {
+          "player": "Gary Clark",
+          "years": "2026–present",
+          "status": "overseas_active",
           "last_team": "Levanga Hokkaido",
           "nationality": "United States"
         },
@@ -207654,6 +207675,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Rio Grande Valley Vipers",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Greensboro Swarm",
           "shared": 2
         },
@@ -207674,6 +207700,11 @@
         },
         {
           "type": "club",
+          "name": "Mexico City Capitanes",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Alvark Tokyo",
           "shared": 2
         },
@@ -207681,16 +207712,6 @@
           "type": "club",
           "name": "Sun Rockers Shibuya",
           "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Yamagata Wyverns",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 1
         }
       ]
     },
@@ -234696,7 +234717,7 @@
         },
         {
           "type": "club",
-          "name": "Kawasaki Brave Thunders",
+          "name": "Levanga Hokkaido",
           "shared": 0
         }
       ]
@@ -236837,12 +236858,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
@@ -258200,12 +258221,12 @@
         },
         {
           "type": "club",
-          "name": "Napoli Basket",
+          "name": "Alba Berlin",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Alba Berlin",
+          "name": "Napoli Basket",
           "shared": 1
         }
       ]
@@ -259020,7 +259041,7 @@
         },
         {
           "type": "club",
-          "name": "Kawasaki Brave Thunders",
+          "name": "Levanga Hokkaido",
           "shared": 0
         }
       ]
@@ -270697,12 +270718,12 @@
         },
         {
           "type": "club",
-          "name": "Napoli Basket",
+          "name": "Alba Berlin",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Alba Berlin",
+          "name": "Napoli Basket",
           "shared": 1
         },
         {
@@ -284634,12 +284655,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
@@ -284692,12 +284713,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
@@ -284750,12 +284771,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
@@ -284808,12 +284829,12 @@
         },
         {
           "type": "club",
-          "name": "Pallacanestro Cantù",
+          "name": "Hapoel Tel Aviv",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hapoel Tel Aviv",
+          "name": "Pallacanestro Cantù",
           "shared": 1
         },
         {
