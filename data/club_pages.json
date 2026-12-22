@@ -4091,7 +4091,7 @@
           "player": "Damir Markota",
           "years": "2012-2013",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -18812,7 +18812,7 @@
           "player": "Damir Markota",
           "years": "2009-2010, 2013-2014",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -19159,7 +19159,7 @@
           "player": "Gordan Giricek",
           "years": "2001-2002",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Cibona",
           "nationality": "Croatia"
         },
         {
@@ -25915,12 +25915,12 @@
         },
         {
           "type": "club",
-          "name": "Cibona",
+          "name": "Cedevita",
           "shared": 3
         },
         {
           "type": "club",
-          "name": "Cedevita",
+          "name": "Cibona",
           "shared": 3
         },
         {
@@ -26756,7 +26756,7 @@
           "player": "Tom Kozelko",
           "years": "1976-1977",
           "status": "retired",
-          "last_team": "Lazio Basket",
+          "last_team": "Lazio",
           "nationality": "United States"
         }
       ],
@@ -31700,6 +31700,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Cedevita",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Adirondack Wildcats",
           "shared": 2
         },
@@ -31731,11 +31736,6 @@
         {
           "type": "club",
           "name": "Limoges CSP",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Dakota Wizards",
           "shared": 1
         }
       ]
@@ -32427,12 +32427,12 @@
         },
         {
           "type": "club",
-          "name": "Springfield Armor",
+          "name": "Cedevita",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cedevita",
+          "name": "Springfield Armor",
           "shared": 1
         },
         {
@@ -32528,7 +32528,7 @@
           "player": "Damir Markota",
           "years": "2013",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -32776,8 +32776,15 @@
       "city": "Zagreb",
       "state": "",
       "country": "Croatia",
-      "count": 17,
+      "count": 31,
       "roster": [
+        {
+          "player": "AJ Guyton",
+          "years": "2007",
+          "status": "retired",
+          "last_team": "Al Rayyan",
+          "nationality": "United States"
+        },
         {
           "player": "Adam Harrington",
           "years": "2007",
@@ -32786,10 +32793,38 @@
           "nationality": "United States"
         },
         {
+          "player": "Allan Ray",
+          "years": "2013-2014",
+          "status": "retired",
+          "last_team": "Byblos Club",
+          "nationality": "United States"
+        },
+        {
           "player": "Bracey Wright",
           "years": "2011, 2012-2013",
           "status": "retired",
           "last_team": "ČEZ Nymburk",
+          "nationality": "United States"
+        },
+        {
+          "player": "Chris Johnson",
+          "years": "2017–2018",
+          "status": "overseas_active",
+          "last_team": "Auckland Tuatara",
+          "nationality": "United States"
+        },
+        {
+          "player": "Chris Owens",
+          "years": "2011-2012",
+          "status": "retired",
+          "last_team": "Argentino de Junín",
+          "nationality": "United States"
+        },
+        {
+          "player": "Corsley Edwards",
+          "years": "2010-2011",
+          "status": "retired",
+          "last_team": "İstanbul Teknik Üniversitesi",
           "nationality": "United States"
         },
         {
@@ -32803,7 +32838,7 @@
           "player": "Damir Markota",
           "years": "2017-2018",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -32814,11 +32849,39 @@
           "nationality": "Croatia"
         },
         {
+          "player": "David Stockton",
+          "years": "2016",
+          "status": "overseas_active",
+          "last_team": "Valley Suns",
+          "nationality": "United States"
+        },
+        {
+          "player": "Demetris Nichols",
+          "years": "2017-2018",
+          "status": "retired",
+          "last_team": "Sidigas Avellino",
+          "nationality": "United States"
+        },
+        {
+          "player": "Duje Dukan",
+          "years": "2016–2017",
+          "status": "retired",
+          "last_team": "Klosterneuburg Dukes",
+          "nationality": "Croatia"
+        },
+        {
           "player": "Dzanan Musa",
           "years": "2015–2018",
           "status": "overseas_active",
           "last_team": "Dubai Basketball",
           "nationality": "Bosnia"
+        },
+        {
+          "player": "God Shammgod",
+          "years": "2008",
+          "status": "retired",
+          "last_team": "Oregon Waves",
+          "nationality": "United States"
         },
         {
           "player": "Henry Walker",
@@ -32833,6 +32896,27 @@
           "status": "overseas_active",
           "last_team": "MKE Ankaragücü",
           "nationality": "American / Georgian"
+        },
+        {
+          "player": "James White",
+          "years": "2015-2016",
+          "status": "retired",
+          "last_team": "Virtus Roma",
+          "nationality": "United States"
+        },
+        {
+          "player": "Josh Magette",
+          "years": "2018",
+          "status": "retired",
+          "last_team": "Tasmania JackJumpers",
+          "nationality": "United States"
+        },
+        {
+          "player": "Josh Selby",
+          "years": "2014",
+          "status": "retired",
+          "last_team": "Pieno žvaigždės Pasvalys",
+          "nationality": "United States"
         },
         {
           "player": "Jusuf Nurkic",
@@ -32870,6 +32954,13 @@
           "nationality": "France"
         },
         {
+          "player": "Nolan Smith",
+          "years": "2013-2014",
+          "status": "retired",
+          "last_team": "Delaware 87ers",
+          "nationality": "United States"
+        },
+        {
           "player": "Pierre Jackson",
           "years": "2016",
           "status": "overseas_active",
@@ -32896,48 +32987,55 @@
           "status": "retired",
           "last_team": "Atenienses de Manatí",
           "nationality": "United States"
+        },
+        {
+          "player": "Will Cherry",
+          "years": "2017–2018",
+          "status": "overseas_active",
+          "last_team": "Dorados de Chihuahua",
+          "nationality": "United States"
         }
       ],
       "related": [
         {
           "type": "club",
-          "name": "Idaho Stampede",
-          "shared": 3
+          "name": "Sioux Falls Skyforce",
+          "shared": 5
         },
         {
           "type": "club",
           "name": "Galatasaray",
+          "shared": 5
+        },
+        {
+          "type": "club",
+          "name": "Idaho Stampede",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Fenerbahçe",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Reno Bighorns",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Capitanes de Arecibo",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Panathinaikos",
           "shared": 3
         },
         {
           "type": "club",
-          "name": "Brose Bamberg",
+          "name": "Virtus Bologna",
           "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Cibona",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Split",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Cedevita Olimpija",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Baskonia",
-          "shared": 2
         }
       ]
     },
@@ -33029,7 +33127,7 @@
           "player": "Damir Markota",
           "years": "2007",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -34085,12 +34183,12 @@
         },
         {
           "type": "club",
-          "name": "Springfield Armor",
+          "name": "Cedevita",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cedevita",
+          "name": "Springfield Armor",
           "shared": 1
         },
         {
@@ -46959,7 +47057,7 @@
           "player": "Gordan Giricek",
           "years": "2008-2010",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Cibona",
           "nationality": "Croatia"
         },
         {
@@ -48980,17 +49078,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -49021,7 +49119,7 @@
           "player": "Chuck Noble",
           "years": "1954-1955",
           "status": "retired",
-          "last_team": "Fort Wayne / Detroit Pistons",
+          "last_team": "Detroit Pistons",
           "nationality": "United States",
           "all_star_count": 1
         },
@@ -49036,7 +49134,7 @@
           "player": "Jake Pelkington",
           "years": "1940-1941",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -49055,6 +49153,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Waterloo Hawks",
@@ -49088,11 +49191,6 @@
         {
           "type": "club",
           "name": "Cleveland Pipers",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Fort Wayne Zollner Pistons",
           "shared": 1
         }
       ]
@@ -52400,295 +52498,6 @@
         }
       ]
     },
-    "Cedevita Zagreb": {
-      "club": "Cedevita Zagreb",
-      "city": "Zagreb",
-      "state": "",
-      "country": "Croatia",
-      "count": 34,
-      "roster": [
-        {
-          "player": "AJ Guyton",
-          "years": "2007",
-          "status": "retired",
-          "last_team": "Al Rayyan",
-          "nationality": "United States"
-        },
-        {
-          "player": "Allan Ray",
-          "years": "2013-2014",
-          "status": "retired",
-          "last_team": "Byblos Club",
-          "nationality": "United States"
-        },
-        {
-          "player": "Chris Johnson",
-          "years": "2017–2018",
-          "status": "overseas_active",
-          "last_team": "Auckland Tuatara",
-          "nationality": "United States"
-        },
-        {
-          "player": "Chris Owens",
-          "years": "2011-2012",
-          "status": "retired",
-          "last_team": "Argentino de Junín",
-          "nationality": "United States"
-        },
-        {
-          "player": "Chucky Atkins",
-          "years": "1997-1999",
-          "status": "retired",
-          "last_team": "Detroit Pistons",
-          "nationality": "United States"
-        },
-        {
-          "player": "Corsley Edwards",
-          "years": "2010-2011",
-          "status": "retired",
-          "last_team": "İstanbul Teknik Üniversitesi",
-          "nationality": "United States"
-        },
-        {
-          "player": "D.J. Strawberry",
-          "years": "2012-2013",
-          "status": "retired",
-          "last_team": "Zamalek",
-          "nationality": "United States"
-        },
-        {
-          "player": "Dalibor Bagaric",
-          "years": "1997-1998, 1999-2000",
-          "status": "retired",
-          "last_team": "Brose Bamberg",
-          "nationality": "Croatia"
-        },
-        {
-          "player": "Damir Markota",
-          "years": "2012, 2022-2023",
-          "status": "retired",
-          "last_team": "Cedevita Zagreb",
-          "nationality": "Croatia"
-        },
-        {
-          "player": "Dario Saric",
-          "years": "2009–2012",
-          "status": "overseas_active",
-          "last_team": "Anadolu Efes",
-          "nationality": "Croatia"
-        },
-        {
-          "player": "David Stockton",
-          "years": "2016",
-          "status": "overseas_active",
-          "last_team": "Valley Suns",
-          "nationality": "United States"
-        },
-        {
-          "player": "DeMarcus Nelson",
-          "years": "2009",
-          "status": "retired",
-          "last_team": "Limoges CSP",
-          "nationality": "United States"
-        },
-        {
-          "player": "Dell Demps",
-          "years": "1998-1999",
-          "status": "retired",
-          "last_team": "Galatasaray",
-          "nationality": "United States"
-        },
-        {
-          "player": "Demetris Nichols",
-          "years": "2017-2018",
-          "status": "retired",
-          "last_team": "Sidigas Avellino",
-          "nationality": "United States"
-        },
-        {
-          "player": "Diante Garrett",
-          "years": "2011",
-          "status": "retired",
-          "last_team": "CBet Jonava",
-          "nationality": "United States"
-        },
-        {
-          "player": "Doug Lee",
-          "years": "1993-1994",
-          "status": "retired",
-          "last_team": "Las Vegas Silver Bandits",
-          "nationality": "United States"
-        },
-        {
-          "player": "Duje Dukan",
-          "years": "2016–2017",
-          "status": "retired",
-          "last_team": "Klosterneuburg Dukes",
-          "nationality": "Croatia"
-        },
-        {
-          "player": "Erik Daniels",
-          "years": "2010",
-          "status": "retired",
-          "last_team": "Quimsa",
-          "nationality": "United States"
-        },
-        {
-          "player": "God Shammgod",
-          "years": "2008",
-          "status": "retired",
-          "last_team": "Oregon Waves",
-          "nationality": "United States"
-        },
-        {
-          "player": "Gordan Giricek",
-          "years": "1993-2001, 2010-2011",
-          "status": "retired",
-          "last_team": "Cedevita Zagreb",
-          "nationality": "Croatia"
-        },
-        {
-          "player": "James White",
-          "years": "2015-2016",
-          "status": "retired",
-          "last_team": "Virtus Roma",
-          "nationality": "United States"
-        },
-        {
-          "player": "Jamison Brewer",
-          "years": "2005-2006",
-          "status": "retired",
-          "last_team": "Eisbären Bremerhaven",
-          "nationality": "United States"
-        },
-        {
-          "player": "Josh Magette",
-          "years": "2018",
-          "status": "retired",
-          "last_team": "Tasmania JackJumpers",
-          "nationality": "United States"
-        },
-        {
-          "player": "Josh Selby",
-          "years": "2014",
-          "status": "retired",
-          "last_team": "Pieno žvaigždės Pasvalys",
-          "nationality": "United States"
-        },
-        {
-          "player": "Khalid El-Amin",
-          "years": "2011-2012",
-          "status": "retired",
-          "last_team": "Marinos de Anzoátegui",
-          "nationality": "United States"
-        },
-        {
-          "player": "Mario Kasun",
-          "years": "2010-2012",
-          "status": "retired",
-          "last_team": "Al Wasl",
-          "nationality": "Croatia"
-        },
-        {
-          "player": "Mike James (1990)",
-          "years": "2012",
-          "status": "overseas_active",
-          "last_team": "Anadolu Efes",
-          "nationality": "United States"
-        },
-        {
-          "player": "Nolan Smith",
-          "years": "2013-2014",
-          "status": "retired",
-          "last_team": "Delaware 87ers",
-          "nationality": "United States"
-        },
-        {
-          "player": "Rawle Marshall",
-          "years": "2008",
-          "status": "retired",
-          "last_team": "Shahrdari Gorgan",
-          "nationality": "Guyana"
-        },
-        {
-          "player": "Sean May",
-          "years": "2011-2012",
-          "status": "retired",
-          "last_team": "Orléans Loiret Basket",
-          "nationality": "United States"
-        },
-        {
-          "player": "TJ Ford",
-          "years": "2011",
-          "status": "retired",
-          "last_team": "San Antonio Spurs",
-          "nationality": "United States"
-        },
-        {
-          "player": "Trey Gilder",
-          "years": "2010",
-          "status": "retired",
-          "last_team": "Gigantes de Guayana",
-          "nationality": "United States"
-        },
-        {
-          "player": "Will Cherry",
-          "years": "2017–2018",
-          "status": "overseas_active",
-          "last_team": "Dorados de Chihuahua",
-          "nationality": "United States"
-        },
-        {
-          "player": "Zoran Planinic",
-          "years": "1999-2000",
-          "status": "retired",
-          "last_team": "Anadolu Efes",
-          "nationality": "Croatia"
-        }
-      ],
-      "related": [
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Fenerbahçe",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Anadolu Efes",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "CSKA Moscow",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Capitanes de Arecibo",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Cibona",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Olympiacos",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Panathinaikos",
-          "shared": 3
-        }
-      ]
-    },
     "Olympia Larissa": {
       "club": "Olympia Larissa",
       "city": "Larissa",
@@ -52880,7 +52689,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -56023,6 +55832,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Waterloo Hawks",
           "shared": 1
         },
@@ -56055,11 +55869,6 @@
           "type": "club",
           "name": "Bellingham Fricrests",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 0
         }
       ]
     },
@@ -56821,6 +56630,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 6
+        },
+        {
+          "type": "club",
           "name": "Sunbury Mercuries",
           "shared": 5
         },
@@ -56842,11 +56656,6 @@
         {
           "type": "club",
           "name": "Wilmington Blue Bombers",
-          "shared": 4
-        },
-        {
-          "type": "club",
-          "name": "Scranton Apollos",
           "shared": 4
         }
       ]
@@ -56889,6 +56698,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -56900,11 +56714,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -57018,6 +56827,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 7
+        },
+        {
+          "type": "club",
           "name": "Philadelphia Sphas",
           "shared": 7
         },
@@ -57050,11 +56864,6 @@
           "type": "club",
           "name": "Washington Brewers",
           "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Chicago Stags",
-          "shared": 1
         }
       ]
     },
@@ -57975,17 +57784,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Limoges CSP",
           "shared": 1
         },
         {
           "type": "club",
           "name": "Benetton Treviso",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Providence Steamrollers",
           "shared": 1
         }
       ]
@@ -58382,7 +58191,7 @@
           "player": "Buddy Jeannette",
           "years": "1943",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -58424,7 +58233,7 @@
           "player": "Hal Tidrick",
           "years": "1945",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -58536,6 +58345,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 6
+        },
+        {
+          "type": "club",
           "name": "Waterloo Hawks",
           "shared": 4
         },
@@ -58567,11 +58381,6 @@
         {
           "type": "club",
           "name": "Chicago American Gears",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Denver Refiners",
           "shared": 2
         }
       ]
@@ -58659,7 +58468,7 @@
           "player": "Chick Halbert",
           "years": "1949-1951",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -58814,7 +58623,7 @@
           "player": "John Mandic",
           "years": "1949-1950",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -58905,11 +58714,16 @@
           "player": "Tommy O'Keefe",
           "years": "1950",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 17
+        },
         {
           "type": "club",
           "name": "Chicago Stags",
@@ -58944,11 +58758,6 @@
           "type": "club",
           "name": "Cleveland Rebels",
           "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Sheboygan Red Skins",
-          "shared": 2
         }
       ]
     },
@@ -59024,6 +58833,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Wilkes-Barre Barons",
           "shared": 1
         },
@@ -59051,11 +58865,6 @@
           "type": "club",
           "name": "Anderson Chiefs/ Packers",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 0
         }
       ]
     },
@@ -59168,6 +58977,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Utica Pros",
           "shared": 4
         },
@@ -59200,11 +59014,898 @@
           "type": "club",
           "name": "Kansas City Hi-Spots",
           "shared": 1
+        }
+      ]
+    },
+    "Baltimore Bullets (1944–1954)": {
+      "club": "Baltimore Bullets (1944–1954)",
+      "city": "Baltimore",
+      "state": "Maryland",
+      "country": "USA",
+      "count": 119,
+      "roster": [
+        {
+          "player": "Al McGuire",
+          "years": "1954-1955",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Al Roges",
+          "years": "1953-1954",
+          "status": "retired",
+          "last_team": "Fort Wayne Pistons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Alex Hannum",
+          "years": "1951-1952",
+          "status": "retired",
+          "last_team": "St. Louis Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Andy O'Donnell",
+          "years": "1950",
+          "status": "retired",
+          "last_team": "Reading Rangers",
+          "nationality": "United States"
+        },
+        {
+          "player": "Art Spector",
+          "years": "1944-1946",
+          "status": "retired",
+          "last_team": "Boston Celtics",
+          "nationality": "United States"
+        },
+        {
+          "player": "Belus Smawley",
+          "years": "1950-1952",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Ben Scharnus",
+          "years": "1944-1945",
+          "status": "retired",
+          "last_team": "Cohoes Mastadons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Bill Bolger",
+          "years": "1953-1954",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Bill Calhoun",
+          "years": "1951-1952",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Billy Hassett",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Blackie Towery",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Blaine Denning",
+          "years": "1952",
+          "status": "retired",
+          "last_team": "Elmira Colonels",
+          "nationality": "United States"
+        },
+        {
+          "player": "Bob Houbregs",
+          "years": "1953-1954",
+          "status": "retired",
+          "last_team": "Detroit Pistons",
+          "nationality": "Canada"
+        },
+        {
+          "player": "Bob Peterson",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "New York Knicks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Bob Priddy",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "Wilkes-Barre Barons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Bob Tough",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "Kansas City Hi-Spots",
+          "nationality": "United States"
+        },
+        {
+          "player": "Brady Walker",
+          "years": "1950-1952",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Buddy Jeannette",
+          "years": "1946-1950",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Carl Meinhold",
+          "years": "1947-1948",
+          "status": "retired",
+          "last_team": "Berwick Carbuilders",
+          "nationality": "United States"
+        },
+        {
+          "player": "Chet McNabb",
+          "years": "1947",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Chick Halbert",
+          "years": "1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Chick Reiser",
+          "years": "1947-1949",
+          "status": "retired",
+          "last_team": "Washington Capitols",
+          "nationality": "United States"
+        },
+        {
+          "player": "Connie Rea",
+          "years": "1954",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Connie Simmons",
+          "years": "1948-1949, 1954",
+          "status": "retired",
+          "last_team": "Rochester Royals",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dan King",
+          "years": "1954-1955",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dan Kraus",
+          "years": "1948-1949",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Darrell Brown",
+          "years": "1948-1949",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dave Minor",
+          "years": "1951-1953",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dick Bunt",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dick Mehen",
+          "years": "1950",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dick Schulz",
+          "years": "1947-1948",
+          "status": "retired",
+          "last_team": "Sheboygan Red Skins",
+          "nationality": "United States"
+        },
+        {
+          "player": "Dick Triptow",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Don Asmonga",
+          "years": "1953-1954",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Don Barksdale",
+          "years": "1951-1953",
+          "status": "retired",
+          "last_team": "Boston Celtics",
+          "nationality": "United States",
+          "all_star_count": 1
+        },
+        {
+          "player": "Don Boven",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "Fort Wayne Pistons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Don Carlson",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Don Henriksen",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "Rochester Royals",
+          "nationality": "United States"
+        },
+        {
+          "player": "Don Martin",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Don Otten",
+          "years": "1950",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Don Rehfeldt",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Doug Holcomb",
+          "years": "1948",
+          "status": "retired",
+          "last_team": "Berwick Carbuilders",
+          "nationality": "United States"
+        },
+        {
+          "player": "Ed Sadowski",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Eddie Miller",
+          "years": "1952-1954",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Elmer Gainer",
+          "years": "1947",
+          "status": "retired",
+          "last_team": "Waterloo Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Frank Kudelka",
+          "years": "1951-1952",
+          "status": "retired",
+          "last_team": "Philadelphia Warriors",
+          "nationality": "United States"
+        },
+        {
+          "player": "Frank Selvy",
+          "years": "1954",
+          "status": "retired",
+          "last_team": "Los Angeles Lakers",
+          "nationality": "United States",
+          "all_star_count": 2
+        },
+        {
+          "player": "Fred Scolari",
+          "years": "1951-1953",
+          "status": "retired",
+          "last_team": "Boston Celtics",
+          "nationality": "United States",
+          "all_star_count": 2
+        },
+        {
+          "player": "Gene James",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "George Feigenbaum",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Hazleton Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "George Kaftan",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "George McLeod",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "George Ratkovicz",
+          "years": "1952",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Grady Lewis",
+          "years": "1948",
+          "status": "retired",
+          "last_team": "St. Louis Bombers",
+          "nationality": "United States"
+        },
+        {
+          "player": "Hal Tidrick",
+          "years": "1948-1949",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Hal Uplinger",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Herb Krautblatt",
+          "years": "1948",
+          "status": "retired",
+          "last_team": "Paterson Crescents",
+          "nationality": "United States"
+        },
+        {
+          "player": "Herm Fuetsch",
+          "years": "1946-1948",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Howie Janotta",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Paterson Crescents",
+          "nationality": "United States"
+        },
+        {
+          "player": "Howie Rader",
+          "years": "1948-1949",
+          "status": "retired",
+          "last_team": "Hartford Hurricanes",
+          "nationality": "United States"
+        },
+        {
+          "player": "Irv Rothenberg",
+          "years": "1947-1948",
+          "status": "retired",
+          "last_team": "Paterson Crescents",
+          "nationality": "United States"
+        },
+        {
+          "player": "Irv Torgoff",
+          "years": "1948-1949",
+          "status": "retired",
+          "last_team": "Trenton Tigers",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jack Kerris",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jack Toomay",
+          "years": "1948-1949",
+          "status": "retired",
+          "last_team": "Denver Nuggets",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jake Pelkington",
+          "years": "1948-1949",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jerry Rullo",
+          "years": "1947",
+          "status": "retired",
+          "last_team": "Sunbury Mercuries",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jim Baechtold",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "New York Knicks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jim Fritsche",
+          "years": "1954",
+          "status": "retired",
+          "last_team": "Fort Wayne Pistons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jim Neal",
+          "years": "1954",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jim Slaughter",
+          "years": "1951-1952",
+          "status": "retired",
+          "last_team": "Washington Capitols",
+          "nationality": "United States"
+        },
+        {
+          "player": "Joe Dolhon",
+          "years": "1949-1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Joe McNamee",
+          "years": "1951-1952",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Joe Smyth",
+          "years": "1954",
+          "status": "retired",
+          "last_team": "New York Knicks",
+          "nationality": "United States"
+        },
+        {
+          "player": "John Abramovic",
+          "years": "1947",
+          "status": "retired",
+          "last_team": "Syracuse Nationals",
+          "nationality": "United States"
+        },
+        {
+          "player": "John Mahnken",
+          "years": "1948",
+          "status": "retired",
+          "last_team": "Boston Celtics",
+          "nationality": "United States"
+        },
+        {
+          "player": "John Mandic",
+          "years": "1950",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Johnny Ezersky",
+          "years": "1948-1949, 1949-1950",
+          "status": "retired",
+          "last_team": "Scranton Miners",
+          "nationality": "United States"
+        },
+        {
+          "player": "Johnny Jorgensen",
+          "years": "1947-1948",
+          "status": "retired",
+          "last_team": "Minneapolis Lakers",
+          "nationality": "United States"
+        },
+        {
+          "player": "Johnny Norlander",
+          "years": "1945-1946",
+          "status": "retired",
+          "last_team": "York Victory A.C.",
+          "nationality": "United States"
+        },
+        {
+          "player": "Ken Murray",
+          "years": "1950-1951, 1954",
+          "status": "retired",
+          "last_team": "Philadelphia Warriors",
+          "nationality": "United States"
+        },
+        {
+          "player": "Kenny Sailors",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Kevin O'Shea",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "Wilkes-Barre Barons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Kleggie Hermsen",
+          "years": "1947-1948",
+          "status": "retired",
+          "last_team": "Boston Celtics",
+          "nationality": "United States"
+        },
+        {
+          "player": "Lee Knorek",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Leo Barnhorst",
+          "years": "1953-1954",
+          "status": "retired",
+          "last_team": "Fort Wayne Pistons",
+          "nationality": "United States",
+          "all_star_count": 2
+        },
+        {
+          "player": "Leo Mogus",
+          "years": "1948",
+          "status": "retired",
+          "last_team": "Philadelphia Warriors",
+          "nationality": "United States"
+        },
+        {
+          "player": "Leon Brown",
+          "years": "1946-1947",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Les Pugh",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Mark Workman",
+          "years": "1953-1954",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Marv Schatzman",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Lancaster Rockets",
+          "nationality": "United States"
+        },
+        {
+          "player": "Max Zaslofsky",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "Wilkes-Barre Barons",
+          "nationality": "United States",
+          "all_star_count": 1
+        },
+        {
+          "player": "Mike Bloom",
+          "years": "1945-1948",
+          "status": "retired",
+          "last_team": "Chicago Stags",
+          "nationality": "United States"
+        },
+        {
+          "player": "Mike McCarron",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "Elmira Colonels",
+          "nationality": "United States"
+        },
+        {
+          "player": "Mo Mahoney",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "Boston Celtics",
+          "nationality": "United States"
+        },
+        {
+          "player": "Moe Becker",
+          "years": "1944-1945",
+          "status": "retired",
+          "last_team": "Pitt-Altoona Railroaders",
+          "nationality": "United States"
+        },
+        {
+          "player": "Norm Mager",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Paul Cloyd",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "Sheboygan Red Skins",
+          "nationality": "United States"
+        },
+        {
+          "player": "Paul Gordon",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "Lancaster Rockets",
+          "nationality": "United States"
+        },
+        {
+          "player": "Paul Hoffman",
+          "years": "1947-1954",
+          "status": "retired",
+          "last_team": "New York Knicks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Paul Nolen",
+          "years": "1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Paul Seymour",
+          "years": "1947-1948",
+          "status": "retired",
+          "last_team": "Syracuse Nationals",
+          "nationality": "United States",
+          "all_star_count": 3
+        },
+        {
+          "player": "Pep Saul",
+          "years": "1951-1952",
+          "status": "retired",
+          "last_team": "Minneapolis Lakers",
+          "nationality": "United States"
+        },
+        {
+          "player": "Price Brookfield",
+          "years": "1945-1946",
+          "status": "retired",
+          "last_team": "Mexico Aztecas",
+          "nationality": "United States"
+        },
+        {
+          "player": "Ralph O'Brien",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Ray Corley",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Fort Wayne Pistons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Ray Felix",
+          "years": "1953-1954",
+          "status": "retired",
+          "last_team": "Los Angeles Lakers",
+          "nationality": "United States",
+          "all_star_count": 1
+        },
+        {
+          "player": "Ray Lumpp",
+          "years": "1952-1953",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Red Owens",
+          "years": "1951",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Red Rocha",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Fort Wayne Pistons",
+          "nationality": "United States",
+          "all_star_count": 2
+        },
+        {
+          "player": "Rollen Hans",
+          "years": "1953-1955",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Ron Livingstone",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "Philadelphia Warriors",
+          "nationality": "United States"
+        },
+        {
+          "player": "Sid Tanenbaum",
+          "years": "1949",
+          "status": "retired",
+          "last_team": "New York Knicks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Stan Miasek",
+          "years": "1951-1952",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Stan Stutz",
+          "years": "1944-1946, 1948-1949",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Tommy Byrnes",
+          "years": "1949-1950",
+          "status": "retired",
+          "last_team": "Milwaukee Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Tommy O'Keefe",
+          "years": "1950-1951",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (1944–1954)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Virgil Vaughn",
+          "years": "1945-1946",
+          "status": "retired",
+          "last_team": "Syracuse Nationals",
+          "nationality": "United States"
+        },
+        {
+          "player": "Walt Budko",
+          "years": "1948-1951",
+          "status": "retired",
+          "last_team": "Philadelphia Warriors",
+          "nationality": "United States"
+        },
+        {
+          "player": "Whitey Von Nieda",
+          "years": "1950",
+          "status": "retired",
+          "last_team": "Lancaster Rockets / Red Roses",
+          "nationality": "United States"
+        },
+        {
+          "player": "Wilbert Kautz",
+          "years": "1945-1946",
+          "status": "retired",
+          "last_team": "Grand Rapids Rangers",
+          "nationality": "United States"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Washington Capitols",
+          "shared": 17
         },
         {
           "type": "club",
-          "name": "New York Gothams",
-          "shared": 1
+          "name": "Chicago Stags",
+          "shared": 13
+        },
+        {
+          "type": "club",
+          "name": "Providence Steamrollers",
+          "shared": 8
+        },
+        {
+          "type": "club",
+          "name": "Indianapolis Jets",
+          "shared": 8
+        },
+        {
+          "type": "club",
+          "name": "Cleveland Rebels",
+          "shared": 8
+        },
+        {
+          "type": "club",
+          "name": "St. Louis Bombers",
+          "shared": 7
+        },
+        {
+          "type": "club",
+          "name": "Philadelphia Sphas",
+          "shared": 7
+        },
+        {
+          "type": "club",
+          "name": "Trenton Tigers",
+          "shared": 7
         }
       ]
     },
@@ -59373,7 +60074,7 @@
           "player": "Ralph O'Brien",
           "years": "1951",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -59408,6 +60109,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 6
+        },
+        {
+          "type": "club",
           "name": "Sheboygan Red Skins",
           "shared": 4
         },
@@ -59439,11 +60145,6 @@
         {
           "type": "club",
           "name": "Denver Refiners",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Toledo Jeeps",
           "shared": 2
         }
       ]
@@ -59494,7 +60195,7 @@
           "player": "Ralph O'Brien",
           "years": "1950-1951",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
@@ -59508,6 +60209,11 @@
           "type": "club",
           "name": "Waterloo Hawks",
           "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
         },
         {
           "type": "club",
@@ -59532,11 +60238,6 @@
         {
           "type": "club",
           "name": "Hammond Calumet Buccaneers",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Akron Goodyear Wingfoots",
           "shared": 1
         }
       ]
@@ -62930,7 +63631,7 @@
       "city": "Zagreb",
       "state": "",
       "country": "Croatia",
-      "count": 19,
+      "count": 27,
       "roster": [
         {
           "player": "Alan Anderson",
@@ -62968,6 +63669,20 @@
           "nationality": "Croatia"
         },
         {
+          "player": "Chucky Atkins",
+          "years": "1997-1999",
+          "status": "retired",
+          "last_team": "Detroit Pistons",
+          "nationality": "United States"
+        },
+        {
+          "player": "D.J. Strawberry",
+          "years": "2012-2013",
+          "status": "retired",
+          "last_team": "Zamalek",
+          "nationality": "United States"
+        },
+        {
           "player": "Dalibor Bagaric",
           "years": "1998-1999, 2009-2010",
           "status": "retired",
@@ -62978,7 +63693,7 @@
           "player": "Damir Markota",
           "years": "2001-2006, 2008, 2014-2015, 2018-2019, 2020-2021",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -62996,11 +63711,25 @@
           "nationality": "Croatia"
         },
         {
+          "player": "Dell Demps",
+          "years": "1998-1999",
+          "status": "retired",
+          "last_team": "Galatasaray",
+          "nationality": "United States"
+        },
+        {
           "player": "Dino Radja",
           "years": "2001-2002",
           "status": "retired",
           "last_team": "Split",
           "nationality": "Croatia"
+        },
+        {
+          "player": "Doug Lee",
+          "years": "1993-1994",
+          "status": "retired",
+          "last_team": "Las Vegas Silver Bandits",
+          "nationality": "United States"
         },
         {
           "player": "Drazen Petrovic",
@@ -63017,6 +63746,13 @@
           "nationality": "United States"
         },
         {
+          "player": "Gordan Giricek",
+          "years": "1993-2001, 2010-2011",
+          "status": "retired",
+          "last_team": "Cibona",
+          "nationality": "Croatia"
+        },
+        {
           "player": "Ivica Zubac",
           "years": "2014–2016",
           "status": "nba_active",
@@ -63024,11 +63760,25 @@
           "nationality": "Croatian"
         },
         {
+          "player": "Jamison Brewer",
+          "years": "2005-2006",
+          "status": "retired",
+          "last_team": "Eisbären Bremerhaven",
+          "nationality": "United States"
+        },
+        {
           "player": "Justin Hamilton",
           "years": "2012-2013",
           "status": "retired",
           "last_team": "Guangdong",
           "nationality": "Croatia"
+        },
+        {
+          "player": "Khalid El-Amin",
+          "years": "2011-2012",
+          "status": "retired",
+          "last_team": "Marinos de Anzoátegui",
+          "nationality": "United States"
         },
         {
           "player": "Luka Samanic",
@@ -63052,6 +63802,13 @@
           "nationality": "United States"
         },
         {
+          "player": "Rawle Marshall",
+          "years": "2008",
+          "status": "retired",
+          "last_team": "Shahrdari Gorgan",
+          "nationality": "Guyana"
+        },
+        {
           "player": "Smush Parker",
           "years": "2012-2013",
           "status": "retired",
@@ -63069,8 +63826,23 @@
       "related": [
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Valencia",
           "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Beşiktaş",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Murcia",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Olympiacos",
+          "shared": 3
         },
         {
           "type": "club",
@@ -63084,22 +63856,7 @@
         },
         {
           "type": "club",
-          "name": "Valencia",
-          "shared": 3
-        },
-        {
-          "type": "club",
           "name": "Anadolu Efes",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Murcia",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Union Olimpija",
           "shared": 3
         },
         {
@@ -65436,7 +66193,7 @@
         },
         {
           "type": "club",
-          "name": "Quad City Thunder",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 1
         }
       ]
@@ -71712,7 +72469,7 @@
           "player": "Damir Markota",
           "years": "2010-2012",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -74457,7 +75214,7 @@
           "player": "Damir Markota",
           "years": "2015-2017",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -79937,7 +80694,7 @@
           "player": "Ralph O'Brien",
           "years": "1951-1952",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -79956,6 +80713,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 4
+        },
         {
           "type": "club",
           "name": "Chicago Stags",
@@ -79989,11 +80751,6 @@
         {
           "type": "club",
           "name": "Denver Refiners",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Grand Rapids Hornets",
           "shared": 2
         }
       ]
@@ -80127,6 +80884,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Washington Capitols",
           "shared": 1
         },
@@ -80138,11 +80900,6 @@
         {
           "type": "club",
           "name": "Indianapolis Jets",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Anderson Packers",
           "shared": 1
         }
       ]
@@ -100946,11 +101703,6 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 2
-        },
-        {
-          "type": "club",
           "name": "Cocodrilos de Caracas",
           "shared": 2
         },
@@ -100967,6 +101719,11 @@
         {
           "type": "club",
           "name": "Sioux Falls Skyforce",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Rio Grande Valley Vipers",
           "shared": 1
         }
       ]
@@ -103678,12 +104435,12 @@
         },
         {
           "type": "club",
-          "name": "Perth Wildcats",
+          "name": "Cibona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cibona",
+          "name": "Perth Wildcats",
           "shared": 1
         },
         {
@@ -104529,12 +105286,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "AS Monaco",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "AS Monaco",
+          "name": "Granada",
           "shared": 2
         }
       ]
@@ -110801,7 +111558,7 @@
           "player": "Damir Markota",
           "years": "2007-2008",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -111510,7 +112267,7 @@
           "player": "Norm Nixon",
           "years": "1989",
           "status": "retired",
-          "last_team": "Victoria Libertas Pesaro",
+          "last_team": "LA Clippers",
           "nationality": "United States",
           "all_star_count": 2
         },
@@ -114886,7 +115643,7 @@
           "player": "Mike Riordan",
           "years": "1967-1968",
           "status": "retired",
-          "last_team": "Baltimore / Capital / Washington Bullets",
+          "last_team": "Washington Bullets",
           "nationality": "United States"
         },
         {
@@ -115158,7 +115915,7 @@
           "player": "Blackie Towery",
           "years": "1948-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -115186,7 +115943,7 @@
           "player": "Hal Tidrick",
           "years": "1948-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -115228,7 +115985,7 @@
           "player": "John Mandic",
           "years": "1948-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -115277,7 +116034,7 @@
           "player": "Ray Lumpp",
           "years": "1948-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -115303,6 +116060,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 8
+        },
         {
           "type": "club",
           "name": "Washington Capitols",
@@ -115336,11 +116098,6 @@
         {
           "type": "club",
           "name": "Hammond Calumet Buccaneers",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "St. Paul Saints",
           "shared": 2
         }
       ]
@@ -115377,6 +116134,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Washington Capitols",
           "shared": 1
         },
@@ -115409,11 +116171,6 @@
           "type": "club",
           "name": "Elizabeth Braves",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Kansas City Blues",
-          "shared": 1
         }
       ]
     },
@@ -115433,6 +116190,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Carbondale Aces",
@@ -115466,11 +116228,6 @@
         {
           "type": "club",
           "name": "Al Gharafa",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Donar",
           "shared": 0
         }
       ]
@@ -116547,7 +117304,7 @@
           "player": "Chick Halbert",
           "years": "1946-1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -116561,7 +117318,7 @@
           "player": "Don Carlson",
           "years": "1946-1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -116596,7 +117353,7 @@
           "player": "Gene Vance",
           "years": "1947-1949",
           "status": "retired",
-          "last_team": "Tri-Cities Blackhawks / Milwaukee Hawks",
+          "last_team": "Milwaukee Hawks",
           "nationality": "United States"
         },
         {
@@ -116666,7 +117423,7 @@
           "player": "Kenny Sailors",
           "years": "1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -116766,6 +117523,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 13
+        },
+        {
+          "type": "club",
           "name": "Washington Capitols",
           "shared": 6
         },
@@ -116797,11 +117559,6 @@
         {
           "type": "club",
           "name": "Scranton Miners",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Sheboygan Red Skins",
           "shared": 2
         }
       ]
@@ -117113,7 +117870,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Reggiana",
           "shared": 2
         }
       ]
@@ -117862,7 +118619,7 @@
           "player": "Brady Walker",
           "years": "1948-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -117883,7 +118640,7 @@
           "player": "Chick Halbert",
           "years": "1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -118023,7 +118780,7 @@
           "player": "Kenny Sailors",
           "years": "1947-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -118037,7 +118794,7 @@
           "player": "Les Pugh",
           "years": "1948-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -118114,6 +118871,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 8
+        },
+        {
+          "type": "club",
           "name": "Washington Capitols",
           "shared": 5
         },
@@ -118146,11 +118908,6 @@
           "type": "club",
           "name": "Toronto Huskies",
           "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Wilkes-Barre Barons",
-          "shared": 2
         }
       ]
     },
@@ -118833,6 +119590,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Wilkes-Barre Barons",
           "shared": 4
         },
@@ -118864,11 +119626,6 @@
         {
           "type": "club",
           "name": "Camden Bullets",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Miami Floridians",
           "shared": 2
         }
       ]
@@ -120631,12 +121388,12 @@
         },
         {
           "type": "club",
-          "name": "Fabriano Basket",
+          "name": "Cibona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Enel Brindisi",
+          "name": "Fabriano Basket",
           "shared": 1
         }
       ]
@@ -121422,7 +122179,7 @@
           "player": "Damir Markota",
           "years": "2008",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -126413,17 +127170,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -126874,7 +127631,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Guaiqueríes de Margarita",
           "shared": 2
         }
       ]
@@ -128698,7 +129455,7 @@
           "player": "Gene Tormohlen",
           "years": "1959-1961",
           "status": "retired",
-          "last_team": "St. Louis / Atlanta Hawks",
+          "last_team": "Atlanta Hawks",
           "nationality": "United States"
         },
         {
@@ -128726,7 +129483,7 @@
           "player": "Lee Shaffer",
           "years": "1960-1961",
           "status": "retired",
-          "last_team": "Syracuse Nationals / Philadelphia 76ers",
+          "last_team": "Philadelphia 76ers",
           "nationality": "United States",
           "all_star_count": 1
         }
@@ -129700,6 +130457,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 2
         },
@@ -129732,11 +130494,6 @@
           "type": "club",
           "name": "Philadelphia Sphas",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Pittsburgh Ironmen",
-          "shared": 1
         }
       ]
     },
@@ -129765,7 +130522,7 @@
           "player": "Belus Smawley",
           "years": "1946-1950",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -129842,7 +130599,7 @@
           "player": "Don Martin",
           "years": "1946-1949",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -129991,6 +130748,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 7
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 4
         },
@@ -130022,11 +130784,6 @@
         {
           "type": "club",
           "name": "Pittsburgh Ironmen",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Detroit Falcons",
           "shared": 2
         }
       ]
@@ -130401,6 +131158,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -130417,11 +131179,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -132656,7 +133413,7 @@
           "player": "Nick Jones",
           "years": "1968",
           "status": "retired",
-          "last_team": "Dallas Chaparrals",
+          "last_team": "Golden State Warriors",
           "nationality": "United States"
         },
         {
@@ -132854,6 +133611,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 7
+        },
+        {
+          "type": "club",
           "name": "Trenton Tigers",
           "shared": 7
         },
@@ -132885,11 +133647,6 @@
         {
           "type": "club",
           "name": "Paterson Crescents",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "New York Gothams",
           "shared": 2
         }
       ]
@@ -133909,6 +134666,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Detroit Falcons",
           "shared": 1
         },
@@ -133935,11 +134697,6 @@
         {
           "type": "club",
           "name": "Idaho Stampede",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rockford Lightning",
           "shared": 0
         }
       ]
@@ -134776,17 +135533,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -138085,6 +138842,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Chicago Stags",
           "shared": 1
         },
@@ -138101,11 +138863,6 @@
         {
           "type": "club",
           "name": "New York Jewels",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Troy Celtics",
           "shared": 1
         }
       ]
@@ -139471,6 +140228,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Wilmington Blue Bombers",
           "shared": 3
         },
@@ -139502,11 +140264,6 @@
         {
           "type": "club",
           "name": "Washington Capitols",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Providence Steamrollers",
           "shared": 1
         }
       ]
@@ -139579,6 +140336,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Paterson Crescents",
           "shared": 3
         },
@@ -139610,11 +140372,6 @@
         {
           "type": "club",
           "name": "New York Jewels",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Brooklyn Gothams",
           "shared": 2
         }
       ]
@@ -139651,7 +140408,7 @@
           "player": "Ed Sadowski",
           "years": "1946-1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -139693,7 +140450,7 @@
           "player": "Kenny Sailors",
           "years": "1946-1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -139714,7 +140471,7 @@
           "player": "Leon Brown",
           "years": "1946",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -139756,6 +140513,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 8
+        },
+        {
+          "type": "club",
           "name": "Toronto Huskies",
           "shared": 6
         },
@@ -139787,11 +140549,6 @@
         {
           "type": "club",
           "name": "Paterson Crescents",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "New York Gothams",
           "shared": 2
         }
       ]
@@ -139835,6 +140592,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 2
         },
@@ -139867,11 +140629,6 @@
           "type": "club",
           "name": "Cleveland Rebels",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Hartford Hurricanes",
-          "shared": 1
         }
       ]
     },
@@ -139891,6 +140648,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Providence Steamrollers",
@@ -139924,11 +140686,6 @@
         {
           "type": "club",
           "name": "NBA G League United",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Manchester British-Americans",
           "shared": 0
         }
       ]
@@ -142260,7 +143017,7 @@
           "player": "Gene Tormohlen",
           "years": "1961-1963",
           "status": "retired",
-          "last_team": "St. Louis / Atlanta Hawks",
+          "last_team": "Atlanta Hawks",
           "nationality": "United States"
         },
         {
@@ -142319,6 +143076,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (EPBL)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Grand Rapids Tackers",
           "shared": 1
         },
@@ -142339,12 +143101,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -142728,6 +143485,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Indianapolis Olympians",
           "shared": 2
         },
@@ -142739,11 +143501,6 @@
         {
           "type": "club",
           "name": "Wilkes-Barre Barons",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Wilmington Blue Bombers",
           "shared": 1
         }
       ]
@@ -144737,7 +145494,7 @@
           "player": "Nick Jones",
           "years": "1968, 1972",
           "status": "retired",
-          "last_team": "Dallas Chaparrals",
+          "last_team": "Golden State Warriors",
           "nationality": "United States"
         },
         {
@@ -144858,6 +145615,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "St. Louis Bombers",
           "shared": 3
         },
@@ -144889,11 +145651,6 @@
         {
           "type": "club",
           "name": "Chicago Stags",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Scranton Miners",
           "shared": 1
         }
       ]
@@ -144979,7 +145736,7 @@
           "player": "Guy Sparrow",
           "years": "1960",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (EPBL)",
           "nationality": "United States"
         },
         {
@@ -145144,6 +145901,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Trenton Colonials",
           "shared": 4
         },
@@ -145165,11 +145927,6 @@
         {
           "type": "club",
           "name": "Williamsport Billies",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Hazleton Hawks",
           "shared": 3
         }
       ]
@@ -145253,6 +146010,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "St. Louis Bombers",
           "shared": 1
         },
@@ -145279,11 +146041,6 @@
         {
           "type": "club",
           "name": "Oshkosh All-Stars",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Camden Bullets",
           "shared": 1
         }
       ]
@@ -146307,7 +147064,7 @@
           "player": "Billy Hassett",
           "years": "1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -146328,7 +147085,7 @@
           "player": "Dick Triptow",
           "years": "1944-1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -146378,6 +147135,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 5
+        },
+        {
+          "type": "club",
           "name": "Waterloo Hawks",
           "shared": 2
         },
@@ -146409,11 +147171,6 @@
         {
           "type": "club",
           "name": "Anderson Packers",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Indianapolis Kautskys",
           "shared": 1
         }
       ]
@@ -148299,6 +149056,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 1
         },
@@ -148315,11 +149077,6 @@
         {
           "type": "club",
           "name": "Olympiacos",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Yakima Sun Kings",
           "shared": 1
         }
       ]
@@ -148964,6 +149721,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -148980,11 +149742,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -149102,6 +149859,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -149118,11 +149880,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -149386,6 +150143,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -149397,11 +150159,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -149444,6 +150201,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -149455,11 +150217,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -149589,7 +150346,7 @@
           "player": "Ed Sadowski",
           "years": "1946",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -149692,6 +150449,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 5
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 3
         },
@@ -149718,11 +150480,6 @@
         {
           "type": "club",
           "name": "Sheboygan Red Skins",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Trenton Tigers",
           "shared": 2
         }
       ]
@@ -149951,6 +150708,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -149962,11 +150724,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -150138,6 +150895,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 4
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 4
         },
@@ -150169,11 +150931,6 @@
         {
           "type": "club",
           "name": "Trenton Tigers",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Atlanta Crackers",
           "shared": 2
         }
       ]
@@ -150210,7 +150967,7 @@
           "player": "George Kaftan",
           "years": "1952",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
@@ -150224,6 +150981,11 @@
           "type": "club",
           "name": "Hartford Hurricanes",
           "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
         },
         {
           "type": "club",
@@ -150248,11 +151010,6 @@
         {
           "type": "club",
           "name": "Allentown Aces",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Saratoga Indians",
           "shared": 1
         }
       ]
@@ -151507,6 +152264,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Allentown Jets",
           "shared": 1
         },
@@ -151528,11 +152290,6 @@
         {
           "type": "club",
           "name": "Toronto Huskies",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Philadelphia Sphas",
           "shared": 1
         }
       ]
@@ -151738,17 +152495,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -152181,6 +152938,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Sheboygan Red Skins",
           "shared": 2
         },
@@ -152207,11 +152969,6 @@
         {
           "type": "club",
           "name": "Indianapolis Olympians",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Elmira Colonels",
           "shared": 1
         }
       ]
@@ -152469,7 +153226,7 @@
     },
     "Hemofarm": {
       "club": "Hemofarm",
-      "city": "Beogradski put bb",
+      "city": "Vršac",
       "state": "",
       "country": "Serbia",
       "count": 6,
@@ -153003,7 +153760,7 @@
           "player": "Damir Markota",
           "years": "2019-2020",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -153830,6 +154587,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Washington Capitols",
           "shared": 1
         },
@@ -153852,11 +154614,6 @@
           "type": "club",
           "name": "Toronto Huskies",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Philadelphia Sphas",
-          "shared": 1
         }
       ]
     },
@@ -153878,7 +154635,7 @@
           "player": "Dick Bunt",
           "years": "1952",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -153899,12 +154656,17 @@
           "player": "Ray Felix",
           "years": "1952-1953",
           "status": "retired",
-          "last_team": "Minneapolis/Los Angeles Lakers",
+          "last_team": "Los Angeles Lakers",
           "nationality": "United States",
           "all_star_count": 1
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
         {
           "type": "club",
           "name": "Scranton Miners",
@@ -153938,11 +154700,6 @@
         {
           "type": "club",
           "name": "Perlas",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "TNT Tropang 5G",
           "shared": 0
         }
       ]
@@ -154225,12 +154982,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -155162,6 +155919,11 @@
         },
         {
           "type": "club",
+          "name": "Cedevita",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Kyiv",
           "shared": 2
         },
@@ -155183,11 +155945,6 @@
         {
           "type": "club",
           "name": "Sioux Falls Skyforce",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
           "shared": 1
         }
       ]
@@ -155651,17 +156408,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -158769,6 +159526,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -158785,11 +159547,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -163104,12 +163861,12 @@
         },
         {
           "type": "club",
-          "name": "Baloncesto León",
+          "name": "Cibona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cibona",
+          "name": "Baloncesto León",
           "shared": 1
         },
         {
@@ -163227,12 +163984,12 @@
         },
         {
           "type": "club",
-          "name": "Baloncesto León",
+          "name": "Cibona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cibona",
+          "name": "Baloncesto León",
           "shared": 1
         },
         {
@@ -163285,12 +164042,12 @@
         },
         {
           "type": "club",
-          "name": "Baloncesto León",
+          "name": "Cibona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cibona",
+          "name": "Baloncesto León",
           "shared": 1
         },
         {
@@ -163343,12 +164100,12 @@
         },
         {
           "type": "club",
-          "name": "Baloncesto León",
+          "name": "Cibona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cibona",
+          "name": "Baloncesto León",
           "shared": 1
         },
         {
@@ -164019,7 +164776,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cibona",
           "shared": 1
         },
         {
@@ -164469,12 +165226,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -164540,6 +165297,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Scranton Miners",
           "shared": 2
         },
@@ -164571,11 +165333,6 @@
         {
           "type": "club",
           "name": "Philadelphia Sphas",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Sunbury Mercuries",
           "shared": 1
         }
       ]
@@ -164792,6 +165549,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Indianapolis Olympians",
           "shared": 1
         },
@@ -164808,11 +165570,6 @@
         {
           "type": "club",
           "name": "Hartford Hurricanes",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Trenton Tigers",
           "shared": 1
         }
       ]
@@ -164893,11 +165650,16 @@
           "player": "Buddy Jeannette",
           "years": "1938-1939",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Sheboygan Red Skins",
@@ -164932,11 +165694,6 @@
           "type": "club",
           "name": "Johor Southern Tigers",
           "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Perlas",
-          "shared": 0
         }
       ]
     },
@@ -164951,14 +165708,14 @@
           "player": "Buddy Jeannette",
           "years": "1939-1942",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
           "player": "Ed Sadowski",
           "years": "1940-1941",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -164977,6 +165734,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
         {
           "type": "club",
           "name": "Washington Capitols",
@@ -165011,11 +165773,6 @@
           "type": "club",
           "name": "Trenton Tigers",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Fort Wayne Zollner Pistons",
-          "shared": 1
         }
       ]
     },
@@ -165030,11 +165787,16 @@
           "player": "Buddy Jeannette",
           "years": "1942-1943",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Sheboygan Red Skins",
@@ -165069,11 +165831,6 @@
           "type": "club",
           "name": "Texas Legends",
           "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Idaho Stampede",
-          "shared": 0
         }
       ]
     },
@@ -165088,7 +165845,7 @@
           "player": "Buddy Jeannette",
           "years": "1943-1946",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -165102,7 +165859,7 @@
           "player": "Dick Triptow",
           "years": "1947-1948",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -165144,6 +165901,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Waterloo Hawks",
           "shared": 3
         },
@@ -165175,11 +165937,6 @@
         {
           "type": "club",
           "name": "Akron Goodyear Wingfoots",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Houston Mavericks",
           "shared": 1
         }
       ]
@@ -165313,17 +166070,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -168310,6 +169067,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 1
         },
@@ -168341,11 +169103,6 @@
         {
           "type": "club",
           "name": "Texas Legends",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -171454,17 +172211,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -172555,7 +173312,7 @@
         },
         {
           "type": "club",
-          "name": "Fayetteville Patriots",
+          "name": "Cibona",
           "shared": 1
         }
       ]
@@ -175730,17 +176487,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -177011,7 +177768,7 @@
           "player": "Jake Pelkington",
           "years": "1935-1936",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -177023,6 +177780,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
         {
           "type": "club",
           "name": "Washington Capitols",
@@ -177056,11 +177818,6 @@
         {
           "type": "club",
           "name": "Brooklyn Indians",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Detroit Eagles",
           "shared": 1
         }
       ]
@@ -177146,7 +177903,7 @@
         },
         {
           "type": "club",
-          "name": "Wilkes-Barre Barons",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 1
         }
       ]
@@ -177191,6 +177948,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Wilkes-Barre Barons",
           "shared": 1
         },
@@ -177207,11 +177969,6 @@
         {
           "type": "club",
           "name": "Paterson Crescents",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Kingston Colonials",
           "shared": 1
         }
       ]
@@ -177522,12 +178279,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Springfield Armor",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Springfield Armor",
+          "name": "Trabzonspor",
           "shared": 2
         }
       ]
@@ -177787,12 +178544,12 @@
         },
         {
           "type": "club",
-          "name": "Easton Madisons",
+          "name": "Baltimore Bullets (EPBL)",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Carbondale Celtics / Scranton Miners",
+          "name": "Easton Madisons",
           "shared": 1
         }
       ]
@@ -177829,7 +178586,7 @@
           "player": "Hal Tidrick",
           "years": "1946-1948",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -177856,6 +178613,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
         {
           "type": "club",
           "name": "Waterloo Hawks",
@@ -177890,11 +178652,6 @@
           "type": "club",
           "name": "Hammond Calumet Buccaneers",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 0
         }
       ]
     },
@@ -179371,12 +180128,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Türk Telekom",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Türk Telekom",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -179440,6 +180197,11 @@
         },
         {
           "type": "club",
+          "name": "Cedevita",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Zhejiang Lions",
           "shared": 2
         },
@@ -179466,11 +180228,6 @@
         {
           "type": "club",
           "name": "Erie BayHawks",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Maine Red Claws",
           "shared": 1
         }
       ]
@@ -179508,12 +180265,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Türk Telekom",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Türk Telekom",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -179631,12 +180388,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Türk Telekom",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Türk Telekom",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -180631,12 +181388,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Granada",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Granada",
+          "name": "Cedevita",
           "shared": 1
         }
       ]
@@ -180684,12 +181441,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Granada",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Granada",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -182002,6 +182759,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -182018,11 +182780,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -182890,17 +183647,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -182958,7 +183715,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -183522,7 +184279,7 @@
           "player": "Damir Markota",
           "years": "2017",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -185104,7 +185861,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -185775,6 +186532,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "St. Louis Bombers",
           "shared": 1
         },
@@ -185806,11 +186568,6 @@
         {
           "type": "club",
           "name": "Idaho Stampede",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rockford Lightning",
           "shared": 0
         }
       ]
@@ -186077,7 +186834,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -186949,12 +187706,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Granada",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Granada",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -187007,12 +187764,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Granada",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Granada",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -187166,6 +187923,11 @@
         },
         {
           "type": "club",
+          "name": "Cedevita",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Texas Legends",
           "shared": 2
         },
@@ -187187,11 +187949,6 @@
         {
           "type": "club",
           "name": "Hapoel Holon",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Cedevita Zagreb",
           "shared": 2
         },
         {
@@ -187636,6 +188393,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Washington Capitols",
           "shared": 2
         },
@@ -187657,11 +188419,6 @@
         {
           "type": "club",
           "name": "New York Jewels",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Saratoga Indians",
           "shared": 2
         }
       ]
@@ -189620,6 +190377,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -189636,11 +190398,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -189944,12 +190701,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Ironi Ness Ziona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Ironi Ness Ziona",
+          "name": "JL Bourg",
           "shared": 1
         }
       ]
@@ -190231,6 +190988,11 @@
         },
         {
           "type": "club",
+          "name": "Cedevita",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "San Miguel Beermen",
           "shared": 2
         },
@@ -190247,11 +191009,6 @@
         {
           "type": "club",
           "name": "SIG Strasbourg",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Mahram Tehran",
           "shared": 2
         }
       ]
@@ -190759,11 +191516,6 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "Valladolid",
           "shared": 1
         },
@@ -190774,7 +191526,77 @@
         },
         {
           "type": "club",
-          "name": "Maroussi",
+          "name": "Cedevita",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Cibona",
+          "shared": 1
+        }
+      ]
+    },
+    "Benston Zagreb": {
+      "club": "Benston Zagreb",
+      "city": "Zagreb",
+      "state": "",
+      "country": "Croatia",
+      "count": 2,
+      "roster": [
+        {
+          "player": "Dalibor Bagaric",
+          "years": "1997-1998, 1999-2000",
+          "status": "retired",
+          "last_team": "Brose Bamberg",
+          "nationality": "Croatia"
+        },
+        {
+          "player": "Zoran Planinic",
+          "years": "1999-2000",
+          "status": "retired",
+          "last_team": "Anadolu Efes",
+          "nationality": "Croatia"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Cibona",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Baskonia",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Olympiacos",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Anadolu Efes",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "CSKA Moscow",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Fortitudo Bologna",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Khimki",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Brose Bamberg",
           "shared": 1
         }
       ]
@@ -190802,11 +191624,6 @@
         }
       ],
       "related": [
-        {
-          "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 2
-        },
         {
           "type": "club",
           "name": "Cibona",
@@ -190841,6 +191658,11 @@
           "type": "club",
           "name": "Valladolid",
           "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Al Riyadi Beirut",
+          "shared": 1
         }
       ]
     },
@@ -190862,7 +191684,7 @@
           "player": "Damir Markota",
           "years": "2001-2002, 2020",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         }
       ],
@@ -190874,17 +191696,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 2
         },
         {
           "type": "club",
           "name": "Cibona",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Cedevita",
           "shared": 2
         },
         {
@@ -190905,6 +191722,11 @@
         {
           "type": "club",
           "name": "Fortitudo Bologna",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Tulsa 66ers",
           "shared": 1
         }
       ]
@@ -190964,12 +191786,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Valladolid",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Valladolid",
+          "name": "Al Riyadi Beirut",
           "shared": 1
         }
       ]
@@ -191012,11 +191834,6 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "Valladolid",
           "shared": 1
         },
@@ -191027,7 +191844,12 @@
         },
         {
           "type": "club",
-          "name": "Maroussi",
+          "name": "Cedevita",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Cibona",
           "shared": 1
         }
       ]
@@ -191553,7 +192375,7 @@
           "player": "Damir Markota",
           "years": "2002-2003",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         }
       ],
@@ -191580,12 +192402,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Bilbao Basket",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Bilbao Basket",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -191611,7 +192433,7 @@
           "player": "Damir Markota",
           "years": "2008-2009",
           "status": "retired",
-          "last_team": "Cedevita Zagreb",
+          "last_team": "Dinamo Zagreb",
           "nationality": "Croatia"
         },
         {
@@ -191679,6 +192501,185 @@
         }
       ]
     },
+    "KK Zagreb": {
+      "club": "KK Zagreb",
+      "city": "Zagreb",
+      "state": "",
+      "country": "Croatia",
+      "count": 10,
+      "roster": [
+        {
+          "player": "Damir Markota",
+          "years": "2012",
+          "status": "retired",
+          "last_team": "Dinamo Zagreb",
+          "nationality": "Croatia"
+        },
+        {
+          "player": "Dario Saric",
+          "years": "2009–2012",
+          "status": "overseas_active",
+          "last_team": "Anadolu Efes",
+          "nationality": "Croatia"
+        },
+        {
+          "player": "DeMarcus Nelson",
+          "years": "2009",
+          "status": "retired",
+          "last_team": "Limoges CSP",
+          "nationality": "United States"
+        },
+        {
+          "player": "Diante Garrett",
+          "years": "2011",
+          "status": "retired",
+          "last_team": "CBet Jonava",
+          "nationality": "United States"
+        },
+        {
+          "player": "Erik Daniels",
+          "years": "2010",
+          "status": "retired",
+          "last_team": "Quimsa",
+          "nationality": "United States"
+        },
+        {
+          "player": "Mario Kasun",
+          "years": "2010-2012",
+          "status": "retired",
+          "last_team": "Al Wasl",
+          "nationality": "Croatia"
+        },
+        {
+          "player": "Mike James (1990)",
+          "years": "2012",
+          "status": "overseas_active",
+          "last_team": "Anadolu Efes",
+          "nationality": "United States"
+        },
+        {
+          "player": "Sean May",
+          "years": "2011-2012",
+          "status": "retired",
+          "last_team": "Orléans Loiret Basket",
+          "nationality": "United States"
+        },
+        {
+          "player": "TJ Ford",
+          "years": "2011",
+          "status": "retired",
+          "last_team": "San Antonio Spurs",
+          "nationality": "United States"
+        },
+        {
+          "player": "Trey Gilder",
+          "years": "2010",
+          "status": "retired",
+          "last_team": "Gigantes de Guayana",
+          "nationality": "United States"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Anadolu Efes",
+          "shared": 3
+        },
+        {
+          "type": "club",
+          "name": "Panathinaikos",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Bakersfield Jam",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "AS Monaco",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Cibona",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Halcones de Xalapa",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Zrinjevac",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Sioux Falls Skyforce",
+          "shared": 1
+        }
+      ]
+    },
+    "Dinamo Zagreb": {
+      "club": "Dinamo Zagreb",
+      "city": "Zagreb",
+      "state": "",
+      "country": "Croatia",
+      "count": 1,
+      "roster": [
+        {
+          "player": "Damir Markota",
+          "years": "2022-2023",
+          "status": "retired",
+          "last_team": "Dinamo Zagreb",
+          "nationality": "Croatia"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Žalgiris",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Beşiktaş",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Tulsa 66ers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Brose Bamberg",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Bilbao Basket",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Cedevita",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Union Olimpija",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Cibona",
+          "shared": 1
+        }
+      ]
+    },
     "Zrinjevac": {
       "club": "Zrinjevac",
       "city": "Zagreb",
@@ -191728,7 +192729,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "KK Zagreb",
           "shared": 2
         },
         {
@@ -191814,12 +192815,12 @@
         },
         {
           "type": "club",
-          "name": "Union Olimpija",
+          "name": "Cedevita",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Oostende",
+          "name": "Union Olimpija",
           "shared": 1
         },
         {
@@ -193222,12 +194223,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -193292,7 +194293,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -201190,17 +202191,17 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "Rochester Renegade",
           "shared": 1
         },
         {
           "type": "club",
           "name": "SLUC Nancy",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Cibona",
           "shared": 1
         },
         {
@@ -202093,7 +203094,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -206839,17 +207840,17 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "Tofaş",
           "shared": 1
         },
         {
           "type": "club",
           "name": "Ironi Ness Ziona",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Auxilium Torino",
           "shared": 1
         }
       ]
@@ -206971,11 +207972,6 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "Tofaş",
           "shared": 1
         },
@@ -206987,6 +207983,11 @@
         {
           "type": "club",
           "name": "Auxilium Torino",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Promitheas Patras",
           "shared": 1
         }
       ]
@@ -207215,6 +208216,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Hartford Hurricanes",
           "shared": 3
         },
@@ -207246,11 +208252,6 @@
         {
           "type": "club",
           "name": "Cleveland Rebels",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Brooklyn Gothams",
           "shared": 2
         }
       ]
@@ -207310,12 +208311,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -209054,6 +210055,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Indianapolis Jets",
           "shared": 1
         },
@@ -209086,11 +210092,6 @@
           "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rockford Lightning",
-          "shared": 0
         }
       ]
     },
@@ -209111,6 +210112,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Oakland Bittners",
@@ -209144,11 +210150,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -209209,12 +210210,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -210038,7 +211039,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -210151,17 +211152,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -211263,6 +212264,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Scranton Miners",
           "shared": 1
         },
@@ -211294,11 +212300,6 @@
         {
           "type": "club",
           "name": "Perlas",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "TNT Tropang 5G",
           "shared": 0
         }
       ]
@@ -211351,7 +212352,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cibona",
           "shared": 1
         },
         {
@@ -211480,6 +212481,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -211496,11 +212502,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -211533,11 +212534,6 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 0
-        },
-        {
-          "type": "club",
           "name": "Cedevita",
           "shared": 0
         },
@@ -211549,6 +212545,11 @@
         {
           "type": "club",
           "name": "Zadar",
+          "shared": 0
+        },
+        {
+          "type": "club",
+          "name": "KK Zagreb",
           "shared": 0
         },
         {
@@ -211980,7 +212981,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -212038,7 +213039,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -212096,7 +213097,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -212817,6 +213818,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -212833,11 +213839,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -213634,6 +214635,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -213645,11 +214651,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -214450,12 +215451,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -214947,6 +215948,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Waterloo Hawks",
           "shared": 1
         },
@@ -214979,11 +215985,6 @@
           "type": "club",
           "name": "NBA G League United",
           "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Manchester British-Americans",
-          "shared": 0
         }
       ]
     },
@@ -215003,6 +216004,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Waterloo Hawks",
@@ -215036,11 +216042,6 @@
         {
           "type": "club",
           "name": "Sioux Falls Skyforce",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
           "shared": 0
         }
       ]
@@ -215221,7 +216222,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -216768,11 +217769,6 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "Azovmash Mariupol",
           "shared": 1
         },
@@ -216789,6 +217785,11 @@
         {
           "type": "club",
           "name": "Andrea Costa Imola",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "KK Zagreb",
           "shared": 1
         }
       ]
@@ -216818,11 +217819,6 @@
       "related": [
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 2
-        },
-        {
-          "type": "club",
           "name": "Erie BayHawks",
           "shared": 1
         },
@@ -216839,6 +217835,11 @@
         {
           "type": "club",
           "name": "Valvi Girona",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Cibona",
           "shared": 1
         },
         {
@@ -219465,12 +220466,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -219523,12 +220524,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -219647,6 +220648,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Sheboygan Red Skins",
           "shared": 1
         },
@@ -219668,11 +220674,6 @@
         {
           "type": "club",
           "name": "Atlanta Crackers",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Pittsburgh Raiders",
           "shared": 1
         }
       ]
@@ -219922,17 +220923,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -220252,17 +221253,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -221778,17 +222779,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -222407,17 +223408,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -222577,6 +223578,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Chicago Stags",
           "shared": 1
         },
@@ -222608,11 +223614,6 @@
         {
           "type": "club",
           "name": "Kansas City Hi-Spots",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Louisville Alumnites",
           "shared": 1
         }
       ]
@@ -222965,6 +223966,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -222976,11 +223982,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -223096,7 +224097,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -223144,17 +224145,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -223235,6 +224236,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Wilkes-Barre Barons",
           "shared": 1
         },
@@ -223266,11 +224272,6 @@
         {
           "type": "club",
           "name": "Sioux Falls Skyforce",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
           "shared": 0
         }
       ]
@@ -223329,7 +224330,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -223633,6 +224634,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 1
         },
@@ -223664,11 +224670,6 @@
         {
           "type": "club",
           "name": "Grand Rapids Rangers",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Pittsburgh Raiders",
           "shared": 1
         }
       ]
@@ -223730,17 +224731,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -224206,12 +225207,12 @@
         },
         {
           "type": "club",
-          "name": "Strasbourg IG",
+          "name": "Cibona",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cibona",
+          "name": "Strasbourg IG",
           "shared": 1
         }
       ]
@@ -224449,7 +225450,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -225607,7 +226608,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -225665,7 +226666,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -225723,7 +226724,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -227421,12 +228422,106 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Cibona",
+          "shared": 0
+        }
+      ]
+    },
+    "Baltimore Bullets (EPBL)": {
+      "club": "Baltimore Bullets (EPBL)",
+      "city": "Baltimore",
+      "state": "Maryland",
+      "country": "USA",
+      "count": 6,
+      "roster": [
+        {
+          "player": "Guy Sparrow",
+          "years": "1960-1961",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (EPBL)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Jim Tucker",
+          "years": "1958-1959",
+          "status": "retired",
+          "last_team": "Easton Madisons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Joe Holup",
+          "years": "1960-1961",
+          "status": "retired",
+          "last_team": "Wilkes-Barre Barons",
+          "nationality": "United States"
+        },
+        {
+          "player": "Maury King",
+          "years": "1959-1960",
+          "status": "retired",
+          "last_team": "Baltimore Bullets",
+          "nationality": "United States"
+        },
+        {
+          "player": "Red Morrison",
+          "years": "1958-1959",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (EPBL)",
+          "nationality": "United States"
+        },
+        {
+          "player": "Richie Regan",
+          "years": "1958-1959",
+          "status": "retired",
+          "last_team": "Baltimore Bullets (EPBL)",
+          "nationality": "United States",
+          "all_star_count": 1
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Wilkes-Barre Barons",
+          "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Allentown Jets",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Scranton Miners",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Williamsport Billies",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Kansas City Steers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Hazleton Pros",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Easton Madisons",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Sioux Falls Skyforce",
           "shared": 0
         }
       ]
@@ -227683,17 +228778,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -227741,17 +228836,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -227799,17 +228894,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -228418,6 +229513,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -228434,11 +229534,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -229126,6 +230221,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Wilkes-Barre Barons",
           "shared": 2
         },
@@ -229157,11 +230257,6 @@
         {
           "type": "club",
           "name": "Sioux Falls Skyforce",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
           "shared": 0
         }
       ]
@@ -229267,17 +230362,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -229523,7 +230618,7 @@
     },
     "Vojvodina Srbijagas": {
       "club": "Vojvodina Srbijagas",
-      "city": "Belgrade",
+      "city": "Novi Sad",
       "state": "",
       "country": "Serbia",
       "count": 3,
@@ -229588,7 +230683,7 @@
         },
         {
           "type": "club",
-          "name": "Fort Worth Flyers",
+          "name": "Cedevita",
           "shared": 1
         }
       ]
@@ -230094,12 +231189,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -230157,7 +231252,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -230491,7 +231586,7 @@
           "player": "Herm Fuetsch",
           "years": "1945-1946",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -230548,6 +231643,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Providence Steamrollers",
           "shared": 1
         },
@@ -230564,11 +231664,6 @@
         {
           "type": "club",
           "name": "Youngstown Cubs",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Detroit Gems",
           "shared": 1
         }
       ]
@@ -230765,12 +231860,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -230994,6 +232089,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -231005,11 +232105,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -231647,17 +232742,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -232146,17 +233241,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -232547,6 +233642,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -232563,11 +233663,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -234782,7 +235877,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -234890,6 +235985,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -234901,11 +236001,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -235557,12 +236652,12 @@
         },
         {
           "type": "club",
-          "name": "Dinamo Sassari",
+          "name": "Cedevita",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Enel Brindisi",
+          "name": "Dinamo Sassari",
           "shared": 1
         }
       ]
@@ -235910,11 +237005,16 @@
           "player": "Jake Pelkington",
           "years": "1934-1935",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Akron Goodyear Wingfoots",
@@ -235949,11 +237049,6 @@
           "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rockford Lightning",
-          "shared": 0
         }
       ]
     },
@@ -235968,7 +237063,7 @@
           "player": "Jake Pelkington",
           "years": "1936-1940",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -236033,12 +237128,12 @@
         },
         {
           "type": "club",
-          "name": "Washington Capitols",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Akron Goodyear Wingfoots",
+          "name": "Washington Capitols",
           "shared": 1
         }
       ]
@@ -236820,12 +237915,12 @@
         },
         {
           "type": "club",
-          "name": "NBA G League Ignite",
+          "name": "Cedevita",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "San Miguel Beermen",
+          "name": "NBA G League Ignite",
           "shared": 1
         }
       ]
@@ -238508,12 +239603,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Reggiana",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Reggiana",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -239168,9 +240263,9 @@
     },
     "Vojvodina": {
       "club": "Vojvodina",
-      "city": "",
+      "city": "Novi Sad",
       "state": "",
-      "country": "",
+      "country": "Serbia",
       "count": 1,
       "roster": [
         {
@@ -243042,12 +244137,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -243163,7 +244258,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -243221,7 +244316,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -243513,12 +244608,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -243566,17 +244661,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -244263,7 +245358,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -244626,6 +245721,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -244642,11 +245742,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -245573,6 +246668,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -245584,11 +246684,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -245653,7 +246748,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -246318,6 +247413,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -246329,11 +247429,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -246609,7 +247704,7 @@
           "player": "John Mandic",
           "years": "1946-1947",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         },
         {
@@ -246621,6 +247716,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Washington Capitols",
@@ -246654,11 +247754,6 @@
         {
           "type": "club",
           "name": "Texas Legends",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -246817,6 +247912,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -246828,11 +247928,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -247203,12 +248298,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -247391,12 +248486,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -247449,12 +248544,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -247497,6 +248592,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Chicago Stags",
           "shared": 1
         },
@@ -247524,11 +248624,6 @@
           "type": "club",
           "name": "Rio Grande Valley Vipers",
           "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Texas Legends",
-          "shared": 0
         }
       ]
     },
@@ -247548,6 +248643,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Washington Capitols",
@@ -247581,11 +248681,6 @@
         {
           "type": "club",
           "name": "Al Gharafa",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Donar",
           "shared": 0
         }
       ]
@@ -247628,6 +248723,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -247639,11 +248739,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -248056,7 +249151,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -248229,6 +249324,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -248240,11 +249340,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -249610,12 +250705,12 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Darüşşafaka",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Darüşşafaka",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -249655,11 +250750,6 @@
       "related": [
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 2
-        },
-        {
-          "type": "club",
           "name": "Erie BayHawks",
           "shared": 1
         },
@@ -249691,6 +250781,11 @@
         {
           "type": "club",
           "name": "Lakeland Magic",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Darüşşafaka",
           "shared": 1
         }
       ]
@@ -249972,7 +251067,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -250030,7 +251125,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -250167,7 +251262,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cedevita",
           "shared": 1
         },
         {
@@ -251931,6 +253026,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -251942,11 +253042,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -254890,6 +255985,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -254906,11 +256006,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -256395,12 +257490,12 @@
         },
         {
           "type": "club",
-          "name": "NBA G League Ignite",
+          "name": "Cedevita",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "San Miguel Beermen",
+          "name": "NBA G League Ignite",
           "shared": 1
         }
       ]
@@ -258756,17 +259851,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -258973,17 +260068,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -260477,7 +261572,7 @@
           "player": "Stan Stutz",
           "years": "1943-1944",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
@@ -260486,6 +261581,11 @@
           "type": "club",
           "name": "New York Jewels",
           "shared": 2
+        },
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
         },
         {
           "type": "club",
@@ -260515,11 +261615,6 @@
         {
           "type": "club",
           "name": "Detroit Eagles",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Kingston Colonials",
           "shared": 1
         }
       ]
@@ -260554,6 +261649,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Indianapolis Jets",
           "shared": 1
         },
@@ -260580,11 +261680,6 @@
         {
           "type": "club",
           "name": "Rio Grande Valley Vipers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Texas Legends",
           "shared": 0
         }
       ]
@@ -260911,11 +262006,16 @@
           "player": "Les Pugh",
           "years": "1947-1948",
           "status": "retired",
-          "last_team": "Chicago Packers",
+          "last_team": "Baltimore Bullets (1944–1954)",
           "nationality": "United States"
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Providence Steamrollers",
@@ -260949,11 +262049,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -263648,6 +264743,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -263659,11 +264759,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -268226,6 +269321,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -268237,11 +269337,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -268516,6 +269611,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -268527,11 +269627,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -268690,6 +269785,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -268701,11 +269801,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -268765,12 +269860,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -268823,12 +269918,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -268951,7 +270046,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -269276,6 +270371,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Wilmington Blue Bombers",
           "shared": 1
         },
@@ -269302,11 +270402,6 @@
         {
           "type": "club",
           "name": "Youngstown Bears",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Aberdeen Army Center",
           "shared": 1
         }
       ]
@@ -269757,6 +270852,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Chicago Stags",
           "shared": 1
         },
@@ -269788,11 +270888,6 @@
         {
           "type": "club",
           "name": "Troy Celtics",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Washington Brewers",
           "shared": 1
         }
       ]
@@ -270564,17 +271659,17 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
-          "shared": 1
-        },
-        {
-          "type": "club",
           "name": "AS Monaco",
           "shared": 1
         },
         {
           "type": "club",
           "name": "Hapoel Galil Elyon",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Kolossos Rodou",
           "shared": 1
         }
       ]
@@ -270595,6 +271690,11 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "St. Louis Bombers",
@@ -270629,11 +271729,6 @@
           "type": "club",
           "name": "Bridgeport Roesslers",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 0
         }
       ]
     },
@@ -270685,12 +271780,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -271765,12 +272860,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -272257,6 +273352,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Wilmington Blue Bombers",
           "shared": 1
         },
@@ -272289,11 +273389,6 @@
           "type": "club",
           "name": "Pitt-Altoona Railroaders",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "NBA G League United",
-          "shared": 0
         }
       ]
     },
@@ -272703,17 +273798,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -272779,7 +273874,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -275791,17 +276886,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -278177,6 +279272,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Waterloo Hawks",
           "shared": 1
         },
@@ -278208,11 +279308,6 @@
         {
           "type": "club",
           "name": "Perlas",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "TNT Tropang 5G",
           "shared": 0
         }
       ]
@@ -278434,17 +279529,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -279031,7 +280126,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -279929,6 +281024,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -279940,11 +281040,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -282099,7 +283194,7 @@
         },
         {
           "type": "club",
-          "name": "Cedevita Zagreb",
+          "name": "Cibona",
           "shared": 1
         },
         {
@@ -282162,6 +283257,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -282173,11 +283273,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -282747,17 +283842,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -284163,7 +285258,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -284221,7 +285316,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -284390,12 +285485,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -285028,12 +286123,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -286078,6 +287173,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -286094,11 +287194,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -286330,7 +287425,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -288439,7 +289534,7 @@
         },
         {
           "type": "club",
-          "name": "Iraklis Thessaloniki",
+          "name": "Cibona",
           "shared": 1
         }
       ]
@@ -288497,7 +289592,7 @@
         },
         {
           "type": "club",
-          "name": "Iraklis Thessaloniki",
+          "name": "Cibona",
           "shared": 1
         }
       ]
@@ -288555,7 +289650,7 @@
         },
         {
           "type": "club",
-          "name": "Iraklis Thessaloniki",
+          "name": "Cibona",
           "shared": 1
         }
       ]
@@ -288613,7 +289708,7 @@
         },
         {
           "type": "club",
-          "name": "Iraklis Thessaloniki",
+          "name": "Cibona",
           "shared": 1
         }
       ]
@@ -295977,6 +297072,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -295993,11 +297093,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -296098,6 +297193,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -296109,11 +297209,6 @@
         {
           "type": "club",
           "name": "Rapid City Thrillers",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Santa Cruz Warriors",
           "shared": 0
         }
       ]
@@ -296880,7 +297975,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -297061,9 +298156,9 @@
     },
     "Khimik Engels": {
       "club": "Khimik Engels",
-      "city": "Pivdenne",
+      "city": "Engels",
       "state": "",
-      "country": "Ukraine",
+      "country": "Russia",
       "count": 1,
       "roster": [
         {
@@ -297087,32 +298182,32 @@
         },
         {
           "type": "club",
-          "name": "Azovmash Mariupol",
+          "name": "Lokomotiv Kuban",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Kyiv",
+          "name": "Khimki",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Dnipro",
+          "name": "UNICS",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Budivelnyk",
+          "name": "Zenit Saint Petersburg",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Donetsk",
+          "name": "Dynamo Moscow",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Cherkaski Mavpy",
+          "name": "Enisey",
           "shared": 0
         }
       ]
@@ -297170,7 +298265,7 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         }
       ]
@@ -297788,12 +298883,12 @@
         },
         {
           "type": "club",
-          "name": "Fort Worth Flyers",
+          "name": "Cedevita",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Cedevita",
+          "name": "Fort Worth Flyers",
           "shared": 1
         },
         {
@@ -297962,6 +299057,11 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
@@ -297978,11 +299078,6 @@
         {
           "type": "club",
           "name": "Santa Cruz Warriors",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Austin Spurs",
           "shared": 0
         }
       ]
@@ -298035,12 +299130,12 @@
         },
         {
           "type": "club",
-          "name": "Idaho Stampede",
+          "name": "Baltimore Bullets (1944–1954)",
           "shared": 0
         },
         {
           "type": "club",
-          "name": "Rockford Lightning",
+          "name": "Idaho Stampede",
           "shared": 0
         }
       ]
@@ -298500,17 +299595,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]
@@ -299055,6 +300150,11 @@
       "related": [
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Lancaster Red Roses",
           "shared": 1
         },
@@ -299086,11 +300186,6 @@
         {
           "type": "club",
           "name": "Al Gharafa",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Donar",
           "shared": 0
         }
       ]
@@ -299661,17 +300756,17 @@
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 0
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 0
         },
         {
           "type": "club",
           "name": "Rockford Lightning",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rapid City Thrillers",
           "shared": 0
         }
       ]

@@ -96,7 +96,7 @@ def college_from_article(text: str, nba_birth: str) -> tuple[str, str]:
     nba_year = _year(nba_birth)
     if born and nba_year and abs(born - nba_year) > BIRTH_YEAR_TOLERANCE:
         return "", f"infobox born {born}, NBA birth date {nba_year}"
-    college = wiki_parser._clean_text(fields.get("college", ""))
+    college = wiki_parser._college_text(fields.get("college", ""))
     return college, ("" if college else "the infobox lists no college")
 
 

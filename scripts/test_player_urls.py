@@ -254,8 +254,8 @@ def test_the_override_replaces_the_wrong_career_and_survives_the_write():
 """
         client = FakeClient({"Mike Lynn (basketball)": real})
         parsed = {"career_history": [{"years": "1968-1969",
-                                      "team": "Brooklyn Nets"}],
-                  "current_team": "Brooklyn Nets", "status": "success"}
+                                      "team": "New York Nets"}],
+                  "current_team": "New York Nets", "status": "success"}
         saved_parse = uc.parse_player
         uc.parse_player = lambda wt, name, norm: dict(parsed)
         try:
@@ -266,7 +266,7 @@ def test_the_override_replaces_the_wrong_career_and_survives_the_write():
         assert not is_new, "the repair must land in the existing record"
         assert rec["wikipedia_url"] == WIKI + "Mike_Lynn_(basketball)"
         teams = [s["team"] for s in rec["career_history"]]
-        assert teams == ["Brooklyn Nets"], teams
+        assert teams == ["New York Nets"], teams
         assert list(db.by_name) == ["Mike Lynn"], list(db.by_name)
     print("test_the_override_replaces_the_wrong_career_and_survives_the_write PASS")
 

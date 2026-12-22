@@ -37,7 +37,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from prerender import slug  # noqa: E402
+from prerender import _clubs, slug  # noqa: E402
 
 try:
     from PIL import Image, ImageDraw, ImageFont
@@ -450,7 +450,7 @@ def render_card(player: dict, rings: list, coords: Coords, shots: Headshots):
     d.text((48, H - PANEL_H + 20), name, font=_font("DejaVuSans-Bold.ttf", size),
            fill=INK)
 
-    clubs = len({(s.get("team") or "").strip() for s in hist} - {""})
+    clubs = len(_clubs(hist))   # one franchise is one team, whatever its names
     countries = len({(s.get("country") or "").strip() for s in hist} - {""})
     stats = [(str(clubs), "TEAMS"), (str(countries), "COUNTRIES"),
              (_years(hist), "YEARS"), (str(len(hist)), "STOPS")]
@@ -486,6 +486,10 @@ def card_signature(player: dict, face_file: str | None) -> str:
         [[s.get("years"), s.get("team"), s.get("city"), s.get("state"),
           s.get("country")] for s in hist],
     ]
+    # Only where a franchise appears under two names, so no other card redraws.
+    teams = len(_clubs(hist))
+    if teams != len({(s.get("team") or "").strip() for s in hist} - {""}):
+        payload.append({"teams": teams})
     return hashlib.sha1(json.dumps(payload, ensure_ascii=False,
                                    sort_keys=True).encode()).hexdigest()
 

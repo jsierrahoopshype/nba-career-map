@@ -214,6 +214,15 @@ def _clean_text(val: str) -> str:
     return n
 
 
+def _college_text(val: str) -> str:
+    """The college field. A long school is often wrapped in {{nowrap|...}}, and
+    _clean_text drops a template with its contents: ten players lost the last
+    school they attended that way, and an eleventh his only one."""
+    val = re.sub(r"\{\{\s*(?:nowrap|small|nobr|nobold)\s*\|([^{}]*)\}\}", r"\1",
+                 val or "", flags=re.IGNORECASE)
+    return _clean_text(val)
+
+
 def _clean_years(raw: str) -> str:
     """Clean a career-history year range, guaranteeing the "present" / open-ended
     marker survives to storage.
@@ -385,7 +394,7 @@ def parse_player(text: str, player_name: str, normalizer: TeamNormalizer) -> dic
         "birth_date": _parse_date_template(fields.get("birth_date", "")),
         "birth_place": _clean_text(fields.get("birth_place", "")),
         "high_school": _clean_text(fields.get("high_school", "")),
-        "college": _clean_text(fields.get("college", "")),
+        "college": _college_text(fields.get("college", "")),
         "draft": draft,
         "current_team": current_team,
         "career_history": history,

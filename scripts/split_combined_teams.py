@@ -25,87 +25,21 @@ import json
 import re
 from pathlib import Path
 
+from era_correct_teams import ERA_TABLE
+from sync_era_locations import loc_for
+
 ROOT = Path(__file__).resolve().parent.parent
 CAREERS = ROOT / "data" / "players" / "nba_players_careers.json"
 READY = ROOT / "nba_players_careers_READY.json"
 ALIASES = ROOT / "data" / "teams" / "team_aliases.json"
 CURRENT_YEAR = 2026
 
-# franchise -> [(era_start_year, era_name), ...] ascending (from the era-names fix)
-ERA_TABLE = {
-    "Atlanta Hawks": [(0, "Tri-Cities Blackhawks"), (1951, "Milwaukee Hawks"),
-                      (1955, "St. Louis Hawks"), (1968, "Atlanta Hawks")],
-    "Detroit Pistons": [(0, "Fort Wayne Pistons"), (1957, "Detroit Pistons")],
-    "Sacramento Kings": [(0, "Rochester Royals"), (1957, "Cincinnati Royals"),
-                         (1972, "Kansas City-Omaha Kings"), (1975, "Kansas City Kings"),
-                         (1985, "Sacramento Kings")],
-    "Los Angeles Lakers": [(0, "Minneapolis Lakers"), (1960, "Los Angeles Lakers")],
-    "Golden State Warriors": [(0, "Philadelphia Warriors"), (1962, "San Francisco Warriors"),
-                              (1971, "Golden State Warriors")],
-    "Washington Wizards": [(0, "Chicago Packers"), (1962, "Chicago Zephyrs"),
-                           (1963, "Baltimore Bullets"), (1973, "Capital Bullets"),
-                           (1974, "Washington Bullets"), (1997, "Washington Wizards")],
-    "Philadelphia 76ers": [(0, "Syracuse Nationals"), (1963, "Philadelphia 76ers")],
-    "Houston Rockets": [(0, "San Diego Rockets"), (1971, "Houston Rockets")],
-    "LA Clippers": [(0, "Buffalo Braves"), (1978, "San Diego Clippers"), (1984, "LA Clippers")],
-    "Brooklyn Nets": [(0, "New York Nets"), (1977, "New Jersey Nets"), (2012, "Brooklyn Nets")],
-    "Utah Jazz": [(0, "New Orleans Jazz"), (1979, "Utah Jazz")],
-    "Memphis Grizzlies": [(0, "Vancouver Grizzlies"), (2001, "Memphis Grizzlies")],
-    "Oklahoma City Thunder": [(0, "Seattle SuperSonics"), (2008, "Oklahoma City Thunder")],
-    "New Orleans Pelicans": [(0, "New Orleans Hornets"), (2013, "New Orleans Pelicans")],
-    "Charlotte Hornets": [(0, "Charlotte Hornets"), (2004, "Charlotte Bobcats"), (2014, "Charlotte Hornets")],
-}
-
-LOC = {
-    "New Orleans Jazz": ("New Orleans", "Louisiana", "USA"),
-    "Utah Jazz": ("Salt Lake City", "Utah", "USA"),
-    "Seattle SuperSonics": ("Seattle", "Washington", "USA"),
-    "Oklahoma City Thunder": ("Oklahoma City", "Oklahoma", "USA"),
-    "New York Nets": ("New York", "New York", "USA"),
-    "New Jersey Nets": ("East Rutherford", "New Jersey", "USA"),
-    "Brooklyn Nets": ("Brooklyn", "New York", "USA"),
-    "Vancouver Grizzlies": ("Vancouver", "British Columbia", "Canada"),
-    "Memphis Grizzlies": ("Memphis", "Tennessee", "USA"),
-    "Charlotte Hornets": ("Charlotte", "North Carolina", "USA"),
-    "New Orleans Hornets": ("New Orleans", "Louisiana", "USA"),
-    "New Orleans Pelicans": ("New Orleans", "Louisiana", "USA"),
-    "Charlotte Bobcats": ("Charlotte", "North Carolina", "USA"),
-    "Tri-Cities Blackhawks": ("Moline", "Illinois", "USA"),
-    "Milwaukee Hawks": ("Milwaukee", "Wisconsin", "USA"),
-    "St. Louis Hawks": ("St. Louis", "Missouri", "USA"),
-    "Atlanta Hawks": ("Atlanta", "Georgia", "USA"),
-    "Fort Wayne Pistons": ("Fort Wayne", "Indiana", "USA"),
-    "Detroit Pistons": ("Detroit", "Michigan", "USA"),
-    "Rochester Royals": ("Rochester", "New York", "USA"),
-    "Cincinnati Royals": ("Cincinnati", "Ohio", "USA"),
-    "Kansas City-Omaha Kings": ("Kansas City", "Missouri", "USA"),
-    "Kansas City Kings": ("Kansas City", "Missouri", "USA"),
-    "Sacramento Kings": ("Sacramento", "California", "USA"),
-    "Minneapolis Lakers": ("Minneapolis", "Minnesota", "USA"),
-    "Los Angeles Lakers": ("Los Angeles", "California", "USA"),
-    "Philadelphia Warriors": ("Philadelphia", "Pennsylvania", "USA"),
-    "San Francisco Warriors": ("San Francisco", "California", "USA"),
-    "Golden State Warriors": ("San Francisco", "California", "USA"),
-    "Chicago Packers": ("Chicago", "Illinois", "USA"),
-    "Chicago Zephyrs": ("Chicago", "Illinois", "USA"),
-    "Baltimore Bullets": ("Baltimore", "Maryland", "USA"),
-    "Capital Bullets": ("Landover", "Maryland", "USA"),
-    "Washington Bullets": ("Washington", "D.C.", "USA"),
-    "Washington Wizards": ("Washington", "D.C.", "USA"),
-    "Syracuse Nationals": ("Syracuse", "New York", "USA"),
-    "Philadelphia 76ers": ("Philadelphia", "Pennsylvania", "USA"),
-    "San Diego Rockets": ("San Diego", "California", "USA"),
-    "Houston Rockets": ("Houston", "Texas", "USA"),
-    "Buffalo Braves": ("Buffalo", "New York", "USA"),
-    "San Diego Clippers": ("San Diego", "California", "USA"),
-    "LA Clippers": ("Los Angeles", "California", "USA"),
-}
-
-# era name -> (franchise, index in its ERA_TABLE list)
-_ERA_INDEX: dict[str, tuple[str, int]] = {}
+# era name -> [(franchise, index in its ERA_TABLE list), ...]. A list, because a
+# name can come back (the Hornets left New Orleans for two seasons and returned).
+_ERA_INDEX: dict[str, list[tuple[str, int]]] = {}
 for _fr, _eras in ERA_TABLE.items():
     for _i, (_b, _n) in enumerate(_eras):
-        _ERA_INDEX.setdefault(_n, (_fr, _i))
+        _ERA_INDEX.setdefault(_n, []).append((_fr, _i))
 
 _ALIASES = json.loads(ALIASES.read_text(encoding="utf-8")).get("aliases", {})
 
@@ -154,15 +88,12 @@ def _identify(combined: str, bounds) -> str | None:
     start, end = bounds
     for cand in _era_candidates(combined):
         cand = _ALIASES.get(cand, cand)
-        hit = _ERA_INDEX.get(cand)
-        if not hit:
-            continue
-        franchise, i = hit
-        eras = ERA_TABLE[franchise]
-        era_start = eras[i][0]
-        era_end = eras[i + 1][0] if i + 1 < len(eras) else 10_000
-        if min(end, era_end) - max(start, era_start) > 0:
-            return franchise
+        for franchise, i in _ERA_INDEX.get(cand, []):
+            eras = ERA_TABLE[franchise]
+            era_start = eras[i][0]
+            era_end = eras[i + 1][0] if i + 1 < len(eras) else 10_000
+            if min(end, era_end) - max(start, era_start) > 0:
+                return franchise
     return None
 
 
@@ -197,7 +128,7 @@ def _resolve(players: list, changes: list, skipped: dict) -> int:
     for p in players:
         for s in p.get("career_history", []):
             team = s.get("team", "")
-            if "/" not in team:
+            if "/" not in team or team in _ERA_INDEX:   # one real name has a slash
                 continue
             bounds = _year_bounds(s.get("years", ""))
             fr = _identify(team, bounds) if bounds else None
@@ -208,7 +139,7 @@ def _resolve(players: list, changes: list, skipped: dict) -> int:
             if not era:
                 skipped[team] = skipped.get(team, 0) + 1
                 continue
-            city, state, country = LOC[era]
+            city, state, country = loc_for(era, *bounds)
             if (team, s.get("city"), s.get("state"), s.get("country")) != \
                     (era, city, state, country):
                 changes.append((p["player"], team, s.get("years"), era))
