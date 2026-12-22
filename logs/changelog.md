@@ -1,3 +1,17 @@
+## 2026-12-22 — incremental run
+
+- Players updated: **507** (1 new)
+- New teams discovered: **1**
+- Team moves detected: **1**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+- New teams: Bosna Royal
+  - Reggie Perry: Bosna → Beşiktaş
+
 ## 2026-12-21 — incremental run
 
 - Players updated: **487** (1 new)
