@@ -38,6 +38,7 @@ import og_cards
 import prerender
 import index_keep
 from era_correct_teams import ERA_TABLE  # noqa: E402
+from era_stints import back_at, joined  # noqa: E402
 from rosters import NBA_TEAMS  # noqa: E402
 from sync_era_locations import LOC  # noqa: E402  (era-accurate team locations)
 
@@ -381,8 +382,11 @@ def w_boomerang_players(players: list) -> list[dict]:
         # collapse consecutive runs of the same team; a team appearing in 2+
         # separate runs means the player left and came back (non-contiguous).
         runs = []  # (team, [years...])
-        for s in hist:
-            t = s.get("team", "")
+        been: set = set()
+        for s in joined(hist):   # a franchise changing its name is not a return
+            t = back_at(s, been) or s["team"]
+            if t == "New Orleans/Oklahoma City Hornets":
+                t = "New Orleans Hornets"
             if runs and runs[-1][0] == t:
                 runs[-1][1].append(s.get("years", ""))
             else:
@@ -393,7 +397,8 @@ def w_boomerang_players(players: list) -> list[dict]:
         boomerangs = []
         for t, n in run_counts.items():
             if t and n >= 2:
-                spans = [s.get("years", "") for s in hist if s.get("team") == t]
+                spans = [s["years"] for s in joined(hist) if t in s["teams"] or (t == "New Orleans Hornets" and
+                         "New Orleans/Oklahoma City Hornets" in s["teams"])]
                 boomerangs.append({"team": t, "stints": n, "years": spans})
         if boomerangs:
             out.append({"player": p["player"],
@@ -599,14 +604,14 @@ def w_team_pages(players: list, related: dict | None = None) -> dict:
         # players get their franchise's real country (Toronto -> Canada).
         cur_country = (franchise_country(ct) if status == "nba_active"
                        else cs.get("country", ""))
-        for s in p.get("career_history", []):
-            fr = nba_franchise_of(s.get("team", ""), _yr(s.get("years")))
+        for s in joined(p.get("career_history", [])):
+            fr = nba_franchise_of(s["team"], _yr(s["years"]))
             if fr is None:
                 continue
             teams[fr]["roster"].append({
                 "player": p["player"],
                 "years": s.get("years", ""),
-                "stint_team": s.get("team", ""),
+                "stint_team": " / ".join(s["teams"]),
                 "status": status,
                 "current_team": ct,
                 "current_country": cur_country,

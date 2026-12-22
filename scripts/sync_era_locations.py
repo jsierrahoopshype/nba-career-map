@@ -10,6 +10,7 @@ Run:  python3 scripts/sync_era_locations.py
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,6 +30,7 @@ LOC: dict[str, tuple[str, str, str]] = {
     "Memphis Grizzlies": ("Memphis", "Tennessee", "USA"),
     "Charlotte Hornets": ("Charlotte", "North Carolina", "USA"),
     "New Orleans Hornets": ("New Orleans", "Louisiana", "USA"),
+    "New Orleans/Oklahoma City Hornets": ("Oklahoma City", "Oklahoma", "USA"),
     "New Orleans Pelicans": ("New Orleans", "Louisiana", "USA"),
     "Charlotte Bobcats": ("Charlotte", "North Carolina", "USA"),
     "Tri-Cities Blackhawks": ("Moline", "Illinois", "USA"),
@@ -46,7 +48,7 @@ LOC: dict[str, tuple[str, str, str]] = {
     "Los Angeles Lakers": ("Los Angeles", "California", "USA"),
     "Philadelphia Warriors": ("Philadelphia", "Pennsylvania", "USA"),
     "San Francisco Warriors": ("San Francisco", "California", "USA"),
-    "Golden State Warriors": ("San Francisco", "California", "USA"),
+    "Golden State Warriors": ("San Francisco", "California", "USA"),  # today: see CITY_ERAS
     "Chicago Packers": ("Chicago", "Illinois", "USA"),
     "Chicago Zephyrs": ("Chicago", "Illinois", "USA"),
     "Baltimore Bullets": ("Baltimore", "Maryland", "USA"),
@@ -68,11 +70,30 @@ LOC: dict[str, tuple[str, str, str]] = {
 }
 
 
+# A team that moved city and kept its name: [(from year, place), ...]. LOC above
+# holds today's place.
+CITY_ERAS: dict[str, list] = {
+    "Golden State Warriors": [(0, ("Oakland", "California", "USA")),
+                              (2019, ("San Francisco", "California", "USA"))],
+}
+
+
+def loc_for(team: str, start: int | None = None, end: int | None = None):
+    """Where `team` played in a stint starting `start`. A bare year on a move
+    ("2019") counts as the season that ended that year."""
+    if start is None or team not in CITY_ERAS:
+        return LOC.get(team)
+    year = start - 1 if start == end else start
+    return [place for since, place in CITY_ERAS[team] if since <= year][-1]
+
+
 def _sync(players: list) -> int:
     changed = 0
     for p in players:
         for s in p.get("career_history", []):
-            loc = LOC.get(s.get("team"))
+            y = [int(n) for n in re.findall(r"\d{4}", str(s.get("years") or ""))]
+            bare = len(str(s.get("years") or "").strip()) == 4
+            loc = loc_for(s.get("team"), y[0] if y else None, y[0] if bare and y else None)
             if not loc:
                 continue
             city, state, country = loc

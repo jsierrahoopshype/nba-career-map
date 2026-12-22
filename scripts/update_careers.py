@@ -51,6 +51,7 @@ from pathlib import Path
 
 import signing_guard
 import split_combined_teams
+import era_stints
 import stint_corrections
 import stint_order
 from wikipedia_api import WikipediaClient, RequestBudgetExceeded
@@ -242,7 +243,7 @@ class Database:
         # A slash without surrounding spaces (e.g. "Birmingham/Laketown Squadron")
         # may still be two merged names — flag for verification without discarding
         # the location we found. (Space-padded slashes are handled above.)
-        if "/" in team:
+        if "/" in team and team not in ERA_LOCATIONS:
             self.review.setdefault(team, {
                 "team": team, "reason": "contains '/', verify not two merged teams",
                 "city": stint.get("city", ""), "country": stint.get("country", "")})
@@ -638,6 +639,9 @@ def merge_player(db: Database, name: str, client: WikipediaClient,
     fresh = parse_player(wt, name, db.normalizer)
     fresh.pop("_raw_teams", None)
     fresh["parse_status"] = fresh.pop("status", "success")
+    # Split at franchise renames BEFORE _richer() compares the two histories:
+    # the stored one is split, and an unsplit parse would always look poorer.
+    era_stints.apply([fresh])
     fresh_valid = bool(fresh.get("career_history"))
     curl = canonical_url(canonical_title) if canonical_title else canonical_url(name)
 
@@ -1012,6 +1016,12 @@ def _persist(db: Database, summary: dict) -> None:
     # Orleans stint simply wasn't on his map. Non-NBA combined names (ABA, G
     # League, international) have no authoritative split year and are
     # deliberately left alone; see split_combined_teams.
+    # A stint that spans a rename becomes one stint per name; what is left for
+    # split_combined_teams is combined names with no plain span to cut.
+    era_split = era_stints.apply(players)
+    summary["era_stints_split"] = len(era_split)
+    if era_split:
+        print(f"[eras] split or renamed {len(era_split)} stint(s)")
     split_n, _split_changes, split_skipped = split_combined_teams.resolve_players(players)
     summary["combined_names_split"] = split_n
     summary["combined_names_left"] = sum(split_skipped.values())
@@ -1065,7 +1075,9 @@ def _persist(db: Database, summary: dict) -> None:
         mp = {"player": p["player"], "status": p.get("status", ""),
               "career_history": [{"years": s.get("years", ""), "team": s["team"],
                                   "city": s.get("city", ""), "state": s.get("state", ""),
-                                  "country": s.get("country", "")}
+                                  "country": s.get("country", ""),
+                                  # undivided years of a stint cut at a rename
+                                  **({"span": s["span"]} if s.get("span") else {})}
                                  for s in p.get("career_history", [])]}
         if p.get("last_updated"):
             mp["last_updated"] = p["last_updated"]

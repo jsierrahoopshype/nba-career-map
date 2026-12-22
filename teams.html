@@ -450,7 +450,8 @@
             const names = new Set();
             for (const [fr, t] of Object.entries(TEAMS)){
                 for (const r of t.roster){
-                    eraToFranchise[r.stint_team] = fr;
+                    // a stay across a rename lists every name it covered
+                    for (const n of r.stint_team.split(' / ')) eraToFranchise[n] = fr;
                     (playerFranchises[r.player] ??= new Set()).add(fr);
                     names.add(r.player);
                 }

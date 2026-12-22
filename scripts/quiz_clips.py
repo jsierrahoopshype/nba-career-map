@@ -51,6 +51,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import og_cards as oc  # noqa: E402
 from era_correct_teams import ERA_TABLE  # noqa: E402
 from prerender import slug  # noqa: E402
+from era_stints import joined  # noqa: E402
 from rosters import NBA_TEAMS  # noqa: E402
 
 try:
@@ -197,9 +198,9 @@ def _accent_pill(im, xy, text, *, pad=(26, 12), size=30):
 # --- selection ---------------------------------------------------------------
 def nba_years(player: dict) -> int:
     years = set()
-    for s in player.get("career_history", []) or []:
-        if (s.get("team") or "").strip() in _NBA:
-            yy = [int(y) for y in re.findall(r"\d{4}", s.get("years") or "")]
+    for s in joined(player.get("career_history", [])):
+        if any(t in _NBA for t in s["teams"]):
+            yy = [int(y) for y in re.findall(r"\d{4}", s["years"] or "")]
             if yy:
                 years.update(range(min(yy), max(yy) + 1))
     return len(years)

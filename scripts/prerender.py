@@ -45,6 +45,7 @@ from names import normkey  # noqa: E402
 from player_status import NBA_ACTIVE, OVERSEAS_ACTIVE  # noqa: E402
 import index_keep  # noqa: E402
 from era_correct_teams import ERA_TABLE  # noqa: E402
+from era_stints import back_at, joined  # noqa: E402
 from stint_order import OPEN_END, bounds  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -275,8 +276,16 @@ def _countries(hist: list) -> list[str]:
 
 
 def _clubs(hist: list) -> list[str]:
-    return list(dict.fromkeys((s.get("team") or "").strip()
-                              for s in hist if (s.get("team") or "").strip()))
+    """The teams of a career, in order. One NBA franchise is one entry however
+    many names it had: "Seattle SuperSonics / Oklahoma City Thunder"."""
+    names: dict[str, list] = {}
+    for s in hist:
+        t = (s.get("team") or "").strip()
+        if t:
+            group = names.setdefault(franchise_of(t, s.get("years")) or t, [])
+            if t not in group:
+                group.append(t)
+    return [" / ".join(g) for g in names.values()]
 
 
 def build_description(player: dict) -> str:
@@ -471,9 +480,8 @@ def player_card(name: str) -> tuple[str, str]:
 
 
 # --- era-accurate team names --------------------------------------------------
-# The database stores a stint that crosses a franchise rename under the name
-# the franchise used when the stint ended -- Kevin Durant's 2007-2016 stint reads
-# "Oklahoma City Thunder" although his first season was in Seattle. era_names()
+# The database splits a stint at a franchise rename (scripts/era_stints.py), so
+# this only matters for a record that has not been through it. era_names()
 # reads the same ERA_TABLE scripts/era_correct_teams.py applies to the data and
 # names every era the stint covered, in order. A stint inside one era (nearly
 # all of them) comes back as the single name it already has.
@@ -587,19 +595,22 @@ def career_facts(player: dict) -> dict | None:
     if not hist:
         return None
     first, last = hist[0], hist[-1]
-    spans = [bounds(s.get("years")) for s in hist]
+    # "stops" are places on the map; stays put a stint cut at a rename back
+    # together, so a franchise changing its name is neither a move nor a return.
+    stays = joined(hist)
+    spans = [bounds(s.get("years")) for s in stays]
     starts = [a for a, _ in spans if a != OPEN_END]
     ends = [b for _, b in spans if b != OPEN_END]
     open_ended = any(b == OPEN_END for a, b in spans if a != OPEN_END)
     start = min(starts) if starts else None
     end = None if open_ended else (max(ends) if ends else None)
     teams = _clubs(hist)
-    seen, returns = {}, []
-    for s in hist:
-        t = (s.get("team") or "").strip()
-        if t in seen and t not in [r[0] for r in returns]:
-            returns.append((t, s.get("years"), bounds(s.get("years"))[0]))
-        seen[t] = True
+    been: set = set()
+    returns = []
+    for s in stays:
+        t = back_at(s, been)
+        if t and t not in [r[0] for r in returns]:
+            returns.append((t, s["years"], bounds(s["years"])[0]))
     nba = {franchise_of(s.get("team") or "", s.get("years")) for s in hist}
     nba.discard(None)
     clubs = {(s.get("team") or "").strip() for s in hist
@@ -608,7 +619,7 @@ def career_facts(player: dict) -> dict | None:
     # how long they last is not in the data.
     closed = [(b - a, i) for i, (a, b) in enumerate(spans)
               if a != OPEN_END and b != OPEN_END and b > a]
-    longest = hist[max(closed)[1]] if closed and len(hist) >= 3 else None
+    longest = stays[max(closed)[1]] if closed and len(stays) >= 3 else None
     cities = list(dict.fromkeys((s.get("city") or "").strip()
                                 for s in hist if (s.get("city") or "").strip()))
     try:
@@ -619,7 +630,8 @@ def career_facts(player: dict) -> dict | None:
     ln = era_names(last.get("team") or "", last.get("years"))[-1]
     return {
         "name": player.get("display_name") or player.get("player") or "",
-        "active": is_active(player), "stops": len(hist), "teams": teams,
+        "active": is_active(player), "stops": len(hist),
+        "moves": len(stays) - 1, "teams": teams,
         "countries": _countries(hist), "cities": cities,
         "start": start, "end": end,
         "first": _the(fn, first.get("team") or "", first.get("years")),
@@ -679,7 +691,7 @@ def _opening(f: dict) -> str:
     stops = _plural(f["stops"], "stop")
     end_txt = "the present" if f["end"] is None else str(f["end"])
     cities = _plural(len(f["cities"]), "city", "cities")
-    moves = f["stops"] - 1
+    moves = f["moves"]
     options = [
         f"{n}'s career {'runs' if a else 'ran'} from {f['start']} to {end_txt}: "
         f"{stops} with {teams}, "
@@ -713,6 +725,8 @@ def _opening(f: dict) -> str:
         f"{(str(f['start']) + '–' + ('present' if f['end'] is None else str(f['end']))) if f['start'] else 'every stop on record'}, "
         f"{'now with' if a else 'ending with'} {f['last']}.",
     ]
+    if not moves:   # one team that changed name or city: nothing about moving
+        options = [options[i] for i in (0, 2, 4, 7)]
     return options[_pick(n, "open", len(options))]
 
 
@@ -748,8 +762,8 @@ def _second(f: dict, similar: list | None = None) -> str:
                        f"{_plural(f['clubs'], 'other club')}.")
     if f["longest"]:
         s = f["longest"]
-        t = (s.get("team") or "").strip()
-        nm = _the(" / ".join(era_names(t, s.get("years"))), t, s.get("years"))
+        t = s["team"].strip()
+        nm = _the(" / ".join(s["teams"]), t, s["years"])
         options.append(f"The longest stay was with {nm}, {s.get('years')}.")
     sim = [x[0] if isinstance(x, (list, tuple)) else x for x in (similar or [])]
     if len(sim) >= 2:
@@ -862,10 +876,13 @@ class _SharedIndex:
                     q_max = max(q_max, iv[0] if iv[1] == 9999 else iv[1])
                 if s.get("country") and not self.is_nba(s.get("team")):
                     q_countries.add(s["country"])
-                t = s.get("team")
-                if t in my_teams and t not in shared_seen:
-                    a += 2 if any(_overlaps(mi, iv) for mi in my_teams[t]) else 1
-                    shared_seen.add(t)
+            # by stay: a shared SuperSonics/Thunder spell is one shared team
+            for s in joined(self.data[q]):
+                if shared_seen.isdisjoint(s["teams"]) and \
+                        any(t in my_teams for t in s["teams"]):
+                    a += 2 if any(_overlaps(mi, _interval(x)) for x in s["pieces"]
+                                  for mi in my_teams.get(x.get("team"), ())) else 1
+                    shared_seen.update(s["teams"])
             b = len(q_countries & my_countries)
             if a > 0 or b > 0:
                 c = max(0, min(my_max, q_max) - max(my_min, q_min))
@@ -887,14 +904,14 @@ class _SharedIndex:
         out = []
         for q in self.similar(name):
             notes, seen = [], set()
-            for s in self.data[q]:
-                t = s.get("team")
-                if t not in mine or t in seen:
+            for s in joined(self.data[q]):
+                t = s["team"]
+                if not any(n in mine for n in s["teams"]) or not seen.isdisjoint(s["teams"]):
                     continue
-                seen.add(t)
-                iv = _interval(s)
-                together = any(_overlaps(mi, iv) for mi in mine[t])
-                nm = _the(" / ".join(era_names(t, s.get("years"))), t, s.get("years"))
+                seen.update(s["teams"])
+                together = any(_overlaps(mi, _interval(x)) for x in s["pieces"]
+                               for mi in mine.get(x.get("team"), ()))
+                nm = _the(" / ".join(s["teams"]), t, s["years"])
                 yrs = f" ({s.get('years')})" if s.get("years") else ""
                 notes.append((f"teammates with {nm}" if together
                               else f"also played for {nm}") + yrs)

@@ -36,6 +36,7 @@ ERA_TABLE: dict[str, list[tuple[int, str]]] = {
     "Los Angeles Lakers": [(0, "Minneapolis Lakers"), (1960, "Los Angeles Lakers")],
     "Golden State Warriors": [(0, "Philadelphia Warriors"), (1962, "San Francisco Warriors"),
                               (1971, "Golden State Warriors")],
+    # From 1961. Earlier "Baltimore Bullets" are other clubs: see era_stints.py.
     "Washington Wizards": [(0, "Chicago Packers"), (1962, "Chicago Zephyrs"),
                            (1963, "Baltimore Bullets"), (1973, "Capital Bullets"),
                            (1974, "Washington Bullets"), (1997, "Washington Wizards")],
@@ -54,7 +55,10 @@ ERA_TABLE: dict[str, list[tuple[int, str]]] = {
     "Memphis Grizzlies": [(0, "Vancouver Grizzlies"), (2001, "Memphis Grizzlies")],
     "Oklahoma City Thunder": [(0, "Seattle SuperSonics"), (2008, "Oklahoma City Thunder")],
     # This lineage's history belongs to the Pelicans.
-    "New Orleans Pelicans": [(0, "New Orleans Hornets"), (2013, "New Orleans Pelicans")],
+    "New Orleans Pelicans": [(0, "New Orleans Hornets"),
+                             # two seasons in Oklahoma City after Katrina
+                             (2005, "New Orleans/Oklahoma City Hornets"),
+                             (2007, "New Orleans Hornets"), (2013, "New Orleans Pelicans")],
     # Current Charlotte franchise: original Hornets (1988-2002) display as
     # "Charlotte Hornets", Bobcats era (2004-2014) as "Charlotte Bobcats",
     # reclaimed Hornets (2014-present) as "Charlotte Hornets".

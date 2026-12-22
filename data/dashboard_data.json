@@ -5363,6 +5363,10 @@
       "players": 128
     },
     {
+      "team": "Baltimore Bullets (1944–1954)",
+      "players": 119
+    },
+    {
       "team": "Idaho Stampede",
       "players": 118
     },
@@ -5891,10 +5895,6 @@
       "players": 35
     },
     {
-      "team": "Cedevita Zagreb",
-      "players": 34
-    },
-    {
       "team": "Darüşşafaka",
       "players": 34
     },
@@ -5948,6 +5948,10 @@
     },
     {
       "team": "Bilbao Basket",
+      "players": 31
+    },
+    {
+      "team": "Cedevita",
       "players": 31
     },
     {
@@ -6080,6 +6084,10 @@
     },
     {
       "team": "Breogán",
+      "players": 27
+    },
+    {
+      "team": "Cibona",
       "players": 27
     },
     {
@@ -6355,10 +6363,6 @@
       "players": 19
     },
     {
-      "team": "Cibona",
-      "players": 19
-    },
-    {
       "team": "Fargo-Moorhead Fever",
       "players": 19
     },
@@ -6428,10 +6432,6 @@
     },
     {
       "team": "Basket Brescia",
-      "players": 17
-    },
-    {
-      "team": "Cedevita",
       "players": 17
     },
     {
@@ -7144,6 +7144,10 @@
     },
     {
       "team": "Hsinchu Lioneers",
+      "players": 10
+    },
+    {
+      "team": "KK Zagreb",
       "players": 10
     },
     {
@@ -7956,6 +7960,10 @@
     },
     {
       "team": "Atlanta Trojans",
+      "players": 6
+    },
+    {
+      "team": "Baltimore Bullets (EPBL)",
       "players": 6
     },
     {
@@ -10408,6 +10416,10 @@
     },
     {
       "team": "Bendigo Braves",
+      "players": 2
+    },
+    {
+      "team": "Benston Zagreb",
       "players": 2
     },
     {
@@ -13584,6 +13596,10 @@
     },
     {
       "team": "Dinamo Tbilisi",
+      "players": 1
+    },
+    {
+      "team": "Dinamo Zagreb",
       "players": 1
     },
     {
@@ -20668,7 +20684,7 @@
     },
     {
       "country": "Canada",
-      "players": 536
+      "players": 539
     },
     {
       "country": "Turkey",
@@ -20720,7 +20736,7 @@
     },
     {
       "country": "Serbia",
-      "players": 152
+      "players": 153
     },
     {
       "country": "Poland",
@@ -20752,7 +20768,7 @@
     },
     {
       "country": "Ukraine",
-      "players": 83
+      "players": 82
     },
     {
       "country": "Dominican Republic",
@@ -25679,14 +25695,6 @@
           "years": [
             "2009-2010",
             "2013-2014"
-          ]
-        },
-        {
-          "team": "Cedevita Zagreb",
-          "stints": 2,
-          "years": [
-            "2012",
-            "2022-2023"
           ]
         },
         {
@@ -32460,6 +32468,19 @@
       ]
     },
     {
+      "player": "Bismack Biyombo",
+      "teams": [
+        {
+          "team": "Charlotte Hornets",
+          "stints": 2,
+          "years": [
+            "2011–2015",
+            "2018–2021"
+          ]
+        }
+      ]
+    },
+    {
       "player": "Blake Ahearn",
       "teams": [
         {
@@ -34477,7 +34498,7 @@
       "player": "Connie Simmons",
       "teams": [
         {
-          "team": "Chicago Packers",
+          "team": "Baltimore Bullets (1944–1954)",
           "stints": 2,
           "years": [
             "1948-1949",
@@ -34969,7 +34990,7 @@
       "player": "Dalibor Bagaric",
       "teams": [
         {
-          "team": "Cedevita Zagreb",
+          "team": "Benston Zagreb",
           "stints": 2,
           "years": [
             "1997-1998",
@@ -37586,6 +37607,19 @@
       ]
     },
     {
+      "player": "Elvin Hayes",
+      "teams": [
+        {
+          "team": "Houston Rockets",
+          "stints": 2,
+          "years": [
+            "1968-1972",
+            "1981-1984"
+          ]
+        }
+      ]
+    },
+    {
       "player": "Emanual Davis",
       "teams": [
         {
@@ -38079,6 +38113,19 @@
           "years": [
             "2019–2020",
             "2022"
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Frank Selvy",
+      "teams": [
+        {
+          "team": "Minneapolis Lakers",
+          "stints": 2,
+          "years": [
+            "1958",
+            "1959-1964"
           ]
         }
       ]
@@ -38690,7 +38737,7 @@
       "player": "Gordan Giricek",
       "teams": [
         {
-          "team": "Cedevita Zagreb",
+          "team": "Cibona",
           "stints": 2,
           "years": [
             "1993-2001",
@@ -39114,6 +39161,19 @@
           "years": [
             "2000-2001",
             "2003"
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Harvey Grant",
+      "teams": [
+        {
+          "team": "Washington Bullets",
+          "stints": 2,
+          "years": [
+            "1988-1993",
+            "1996-1998"
           ]
         }
       ]
@@ -40666,6 +40726,19 @@
       ]
     },
     {
+      "player": "Jason Smith",
+      "teams": [
+        {
+          "team": "New Orleans Pelicans",
+          "stints": 2,
+          "years": [
+            "2010-2014",
+            "2019"
+          ]
+        }
+      ]
+    },
+    {
       "player": "Jason Williams",
       "teams": [
         {
@@ -41965,7 +42038,7 @@
       "player": "Johnny Ezersky",
       "teams": [
         {
-          "team": "Chicago Packers",
+          "team": "Baltimore Bullets (1944–1954)",
           "stints": 2,
           "years": [
             "1948-1949",
@@ -43140,7 +43213,7 @@
       "player": "Ken Murray",
       "teams": [
         {
-          "team": "Chicago Packers",
+          "team": "Baltimore Bullets (1944–1954)",
           "stints": 2,
           "years": [
             "1950-1951",
@@ -43877,6 +43950,19 @@
           "years": [
             "1999-2001",
             "2004-2005"
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Larry Costello",
+      "teams": [
+        {
+          "team": "Philadelphia 76ers",
+          "stints": 2,
+          "years": [
+            "1957-1965",
+            "1966-1968"
           ]
         }
       ]
@@ -48073,6 +48159,19 @@
       ]
     },
     {
+      "player": "Randy Smith",
+      "teams": [
+        {
+          "team": "San Diego Clippers",
+          "stints": 2,
+          "years": [
+            "1971-1979",
+            "1982-1983"
+          ]
+        }
+      ]
+    },
+    {
       "player": "Randy Woods",
       "teams": [
         {
@@ -50097,7 +50196,7 @@
       "player": "Stan Stutz",
       "teams": [
         {
-          "team": "Chicago Packers",
+          "team": "Baltimore Bullets (1944–1954)",
           "stints": 2,
           "years": [
             "1944-1946",
