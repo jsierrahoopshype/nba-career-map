@@ -116,7 +116,33 @@ def test_end_to_end():
     print("test_end_to_end PASS (no dup, no churn, map-key stable)")
 
 
+def test_a_son_on_a_roster_is_not_his_namesake():
+    """Kevin Porter Jr. and Jabari Smith Jr. had no record until Dec 2026."""
+    import update_careers as uc
+    db = uc.Database.__new__(uc.Database)
+    db.by_name = {
+        "Kevin Porter": {"player": "Kevin Porter", "status": "retired",
+                         "career_history": [{"team": "Detroit Pistons", "years": "1975-1977"}]},
+        "Gary Payton": {"player": "Gary Payton", "status": "retired",
+                        "career_history": [{"team": "Miami Heat", "years": "2005-2007"}]},
+        "Gary Payton II": {"player": "Gary Payton II", "status": "nba_active",
+                           "career_history": [{"team": "Golden State Warriors", "years": "2023–present"}]},
+        "Michael Porter": {"player": "Michael Porter", "status": "nba_active",
+                           "career_history": [{"team": "Brooklyn Nets", "years": "2025–present"}]}}
+    db.norm_index, db.url_index, db.article_index = {}, {}, {}
+    for r in db.by_name.values():
+        db._index(r)
+    rec = lambda n: uc.roster_record(db, n, 2026)
+    assert rec("Kevin Porter Jr.") is None
+    assert rec("Gary Payton II") == "Gary Payton II"
+    assert rec("Michael Porter Jr.") == "Michael Porter"   # his own record, no suffix
+    q = uc.build_queue(db, "incremental", None, {"Kevin Porter Jr.", "Gary Payton II"})
+    assert q[0] == "Kevin Porter Jr." and "Kevin Porter" not in q, q
+    print("test_a_son_on_a_roster_is_not_his_namesake PASS")
+
+
 if __name__ == "__main__":
+    test_a_son_on_a_roster_is_not_his_namesake()
     test_normkey()
     test_geo()
     test_end_to_end()

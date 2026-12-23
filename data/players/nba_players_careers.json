@@ -353030,5 +353030,120 @@
     "wikipedia_url": "https://en.wikipedia.org/wiki/Jermaine_Samuels_Jr.",
     "status": "overseas_active",
     "last_updated": "2026-12-21"
+  },
+  {
+    "career_history": [
+      {
+        "team": "Cleveland Cavaliers",
+        "team_raw": "Cleveland Cavaliers",
+        "years": "2019–2021",
+        "city": "Cleveland",
+        "state": "Ohio",
+        "country": "USA"
+      },
+      {
+        "team": "Rio Grande Valley Vipers",
+        "team_raw": "Rio Grande Valley Vipers",
+        "years": "2021",
+        "loan": true,
+        "city": "Edinburg",
+        "state": "Texas",
+        "country": "USA"
+      },
+      {
+        "team": "Houston Rockets",
+        "team_raw": "Houston Rockets",
+        "years": "2021–2023",
+        "city": "Houston",
+        "state": "Texas",
+        "country": "USA"
+      },
+      {
+        "team": "PAOK Thessaloniki",
+        "team_raw": "PAOK",
+        "years": "2024",
+        "city": "Thessaloniki",
+        "state": "",
+        "country": "Greece"
+      },
+      {
+        "team": "LA Clippers",
+        "team_raw": "Los Angeles Clippers",
+        "years": "2024–25",
+        "city": "Los Angeles",
+        "state": "California",
+        "country": "USA"
+      },
+      {
+        "team": "Milwaukee Bucks",
+        "team_raw": "Milwaukee Bucks",
+        "years": "2025–2026",
+        "city": "Milwaukee",
+        "state": "Wisconsin",
+        "country": "USA"
+      },
+      {
+        "team": "Orlando Magic",
+        "team_raw": "Orlando Magic",
+        "years": "2026–present",
+        "city": "Orlando",
+        "state": "Florida",
+        "country": "USA"
+      }
+    ],
+    "current_team": "Orlando Magic",
+    "position": "Shooting guard / point guard",
+    "number": [
+      "7"
+    ],
+    "birth_date": "2000-05-04",
+    "birth_place": "Seattle, Washington, U.S.",
+    "high_school": "Rainier Beach",
+    "college": "USC (2018–2019)",
+    "draft": {
+      "year": "2019",
+      "round": "1",
+      "pick": "30",
+      "team": "Milwaukee Bucks"
+    },
+    "parse_status": "success",
+    "player": "Kevin Porter Jr.",
+    "display_name": "Kevin Porter Jr.",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kevin_Porter_Jr.",
+    "status": "nba_active",
+    "last_updated": "2026-12-23"
+  },
+  {
+    "career_history": [
+      {
+        "team": "Houston Rockets",
+        "team_raw": "Houston Rockets",
+        "years": "2022–present",
+        "city": "Houston",
+        "state": "Texas",
+        "country": "USA"
+      }
+    ],
+    "current_team": "Houston Rockets",
+    "position": "Power forward",
+    "number": [
+      "10"
+    ],
+    "birth_date": "2003-05-13",
+    "birth_place": "Fayetteville, Georgia, U.S.",
+    "high_school": "Sandy Creek",
+    "college": "Auburn (2021–2022)",
+    "draft": {
+      "year": "2022",
+      "round": "1",
+      "pick": "3",
+      "team": "Houston Rockets"
+    },
+    "parse_status": "success",
+    "player": "Jabari Smith Jr.",
+    "display_name": "Jabari Smith Jr.",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jabari_Smith_Jr.",
+    "status": "nba_active",
+    "last_updated": "2026-12-23"
   }
 ]
