@@ -9483,7 +9483,7 @@
       "city": "Edinburg",
       "state": "Texas",
       "country": "USA",
-      "count": 151,
+      "count": 152,
       "roster": [
         {
           "player": "Aaron Brooks",
@@ -10077,6 +10077,12 @@
           "status": "overseas_active",
           "last_team": "Erdenet Miners",
           "nationality": "United States"
+        },
+        {
+          "player": "Kevin Porter Jr.",
+          "years": "2021",
+          "status": "nba_active",
+          "last_team": "Orlando Magic"
         },
         {
           "player": "Kevon Harris",
@@ -73116,7 +73122,7 @@
       "city": "Thessaloniki",
       "state": "",
       "country": "Greece",
-      "count": 58,
+      "count": 59,
       "roster": [
         {
           "player": "Aleksandar Radojevic",
@@ -73350,6 +73356,12 @@
           "nationality": "United States"
         },
         {
+          "player": "Kevin Porter Jr.",
+          "years": "2024",
+          "status": "nba_active",
+          "last_team": "Orlando Magic"
+        },
+        {
           "player": "Kyle Alexander",
           "years": "2026–present",
           "status": "overseas_active",
@@ -73559,12 +73571,12 @@
         },
         {
           "type": "club",
-          "name": "Baskonia",
+          "name": "Rio Grande Valley Vipers",
           "shared": 5
         },
         {
           "type": "club",
-          "name": "Virtus Bologna",
+          "name": "Baskonia",
           "shared": 5
         }
       ]

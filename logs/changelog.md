@@ -1,3 +1,15 @@
+## 2026-12-23 — single run
+
+- Players updated: **2** (2 new)
+- New teams discovered: **0**
+- Team moves detected: **0**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 32  ✅ queue complete (2 queued)
+- New players: Kevin Porter Jr., Jabari Smith Jr.
+
 ## 2026-12-23 — incremental run
 
 - Players updated: **546** (1 new)
