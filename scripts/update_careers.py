@@ -832,6 +832,28 @@ def _by_status(db: Database, status: str) -> list[str]:
     return sorted(names, key=lambda n: db.by_name[n].get("last_updated", "0000-00-00"))
 
 
+_SON = re.compile(r"\b(jr|ii|iii|iv)\.?\s*$", re.I)
+
+
+def roster_record(db: Database, candidate: str, current_year: int) -> str | None:
+    """The record a roster name belongs to, or None when he has none yet.
+
+    The name index folds Jr. away, so "Kevin Porter Jr." and "Jabari Smith Jr."
+    found retired men of the same name, were never seen as new, and had no
+    record at all while playing in the NBA. A record under the exact name wins;
+    otherwise a name with a suffix never matches somebody who stopped playing
+    years ago.
+    """
+    if candidate in db.by_name:
+        return candidate
+    name = db.resolve_by_name(candidate)
+    if name and _SON.search(candidate) and not _SON.search(name):
+        last = last_active_year(db.by_name[name].get("career_history") or [])
+        if last and last != PRESENT and last < current_year - 1:
+            return None
+    return name
+
+
 def build_queue(db: Database, mode: str, player: str | None,
                 roster_players: set[str]) -> list[str]:
     if mode == "single":
@@ -851,11 +873,12 @@ def build_queue(db: Database, mode: str, player: str | None,
     # Map roster candidates to existing records by canonical name key, so a
     # roster spelling that differs from the DB spelling (Şengün vs Sengun) is
     # recognized as the same player rather than a newcomer.
-    on_roster = {db.resolve_by_name(c) for c in roster_players}
+    year = dt.datetime.now(dt.timezone.utc).year
+    on_roster = {roster_record(db, c, year) for c in roster_players}
     on_roster.discard(None)
     # roster newcomers not yet tracked (rookies / signings)
     new_players = _dedupe(sorted(c for c in roster_players
-                                 if db.resolve_by_name(c) is None))
+                                 if roster_record(db, c, year) is None))
     # NBA-active players not matched by any roster candidate: re-check whether
     # they moved overseas (-> overseas_active) or retired. Canonical matching
     # stops variant-spelling players (Alperen Sengun) being re-fetched as
