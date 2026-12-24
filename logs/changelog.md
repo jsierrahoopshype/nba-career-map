@@ -1,3 +1,17 @@
+## 2026-12-24 — incremental run
+
+- Players updated: **478** (6 new)
+- New teams discovered: **1**
+- Team moves detected: **1**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Gary Trent Jr., Jaren Jackson Jr., Larry Nance Jr., Ron Harper Jr., Tim Hardaway Jr., Walt Lemon Jr.
+- New teams: Bogor Hornbills
+  - Jordan Adams: Dewa United Banten → Bogor Hornbills
+
 ## 2026-12-23 — single run
 
 - Players updated: **2** (2 new)
