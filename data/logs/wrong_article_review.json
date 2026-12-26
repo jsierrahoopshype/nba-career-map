@@ -209,6 +209,27 @@
         }
       ],
       "date": "2026-12-25"
+    },
+    {
+      "player": "Jermaine Samuels",
+      "resolved": "Jermaine Samuels Jr.",
+      "kind": "wrong-person",
+      "reason": "Jermaine Samuels Jr. already belongs to Jermaine Samuels Jr.",
+      "tried": [
+        {
+          "title": "Jermaine Samuels",
+          "resolved": "Jermaine Samuels Jr."
+        },
+        {
+          "title": "Jermaine Samuels (basketball, born 1998)",
+          "resolved": null
+        },
+        {
+          "title": "Jermaine Samuels (basketball)",
+          "resolved": null
+        }
+      ],
+      "date": "2026-12-26"
     }
   ]
 }
