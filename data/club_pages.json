@@ -14708,7 +14708,7 @@
       "city": "Piraeus",
       "state": "",
       "country": "Greece",
-      "count": 103,
+      "count": 104,
       "roster": [
         {
           "player": "Aaron Harrison",
@@ -15059,6 +15059,13 @@
           "status": "retired",
           "last_team": "Lleida",
           "nationality": "United States"
+        },
+        {
+          "player": "Jordan Loyd",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Olympiacos",
+          "nationality": "American / Polish"
         },
         {
           "player": "Josh Childress",
@@ -15445,12 +15452,17 @@
         },
         {
           "type": "club",
+          "name": "Maccabi Tel Aviv",
+          "shared": 10
+        },
+        {
+          "type": "club",
           "name": "Žalgiris",
           "shared": 10
         },
         {
           "type": "club",
-          "name": "Maccabi Tel Aviv",
+          "name": "Crvena Zvezda",
           "shared": 9
         },
         {
@@ -15460,18 +15472,13 @@
         },
         {
           "type": "club",
-          "name": "Crvena Zvezda",
+          "name": "Valencia",
           "shared": 8
         },
         {
           "type": "club",
           "name": "CSKA Moscow",
           "shared": 8
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
-          "shared": 7
         }
       ]
     },
@@ -20267,7 +20274,7 @@
           "player": "Jordan Loyd",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -20655,6 +20662,11 @@
         },
         {
           "type": "club",
+          "name": "Olympiacos",
+          "shared": 10
+        },
+        {
+          "type": "club",
           "name": "Panathinaikos",
           "shared": 10
         },
@@ -20662,11 +20674,6 @@
           "type": "club",
           "name": "Anadolu Efes",
           "shared": 10
-        },
-        {
-          "type": "club",
-          "name": "Olympiacos",
-          "shared": 9
         },
         {
           "type": "club",
@@ -23476,7 +23483,7 @@
           "player": "Jordan Loyd",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -23811,7 +23818,7 @@
         {
           "type": "club",
           "name": "Olympiacos",
-          "shared": 7
+          "shared": 8
         },
         {
           "type": "club",
@@ -30685,7 +30692,7 @@
           "player": "Jarell Eddie",
           "years": "2014–2015, 2016–2017",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -35719,7 +35726,7 @@
           "player": "Jarell Eddie",
           "years": "2017, 2017–2018",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -36608,7 +36615,7 @@
           "player": "Jarell Eddie",
           "years": "2023–2024",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -37144,7 +37151,7 @@
           "player": "Jordan Loyd",
           "years": "2020–2021",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -37408,13 +37415,13 @@
         },
         {
           "type": "club",
-          "name": "FMP",
+          "name": "Olympiacos",
           "shared": 9
         },
         {
           "type": "club",
-          "name": "Olympiacos",
-          "shared": 8
+          "name": "FMP",
+          "shared": 9
         },
         {
           "type": "club",
@@ -43901,7 +43908,7 @@
           "player": "Jordan Loyd",
           "years": "2016–2017",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -45887,7 +45894,7 @@
           "player": "Jordan Loyd",
           "years": "2022–2024, 2024–2025",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -47137,7 +47144,7 @@
           "player": "Jarell Eddie",
           "years": "2020–2021",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -53142,7 +53149,7 @@
           "player": "Gary Trent Jr.",
           "years": "2019",
           "status": "nba_active",
-          "last_team": "Milwaukee Bucks"
+          "last_team": "Portland Trail Blazers"
         },
         {
           "player": "Gian Clavell",
@@ -54942,7 +54949,7 @@
           "player": "Jordan Loyd",
           "years": "2018–2019",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -57965,7 +57972,7 @@
           "player": "Hamed Haddadi",
           "years": "2018–2019",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -66379,7 +66386,7 @@
           "player": "Hamed Haddadi",
           "years": "2014–2015",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -68476,7 +68483,7 @@
           "player": "Jordan Loyd",
           "years": "2017–2018",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -70839,9 +70846,9 @@
         },
         {
           "player": "Jordan Loyd",
-          "years": "2025–present",
+          "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -75979,7 +75986,7 @@
           "player": "Jarell Eddie",
           "years": "2025",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -76933,7 +76940,7 @@
           "player": "Jarell Eddie",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -82525,7 +82532,7 @@
           "player": "Jordan Loyd",
           "years": "2021–2022",
           "status": "overseas_active",
-          "last_team": "Anadolu Efes",
+          "last_team": "Olympiacos",
           "nationality": "American / Polish"
         },
         {
@@ -87665,7 +87672,7 @@
           "player": "Jarell Eddie",
           "years": "2018–2019, 2021–2022",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -110183,7 +110190,7 @@
           "player": "Jarell Eddie",
           "years": "2024–2025",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -113555,7 +113562,7 @@
           "player": "Hamed Haddadi",
           "years": "2008",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -121482,9 +121489,9 @@
         },
         {
           "player": "Jarell Eddie",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -124550,7 +124557,7 @@
           "player": "Hamed Haddadi",
           "years": "2014, 2015",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -127987,7 +127994,7 @@
           "player": "Hamed Haddadi",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -179858,7 +179865,7 @@
           "player": "Hamed Haddadi",
           "years": "2002–2006",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         }
       ],
@@ -185095,7 +185102,7 @@
           "player": "Hamed Haddadi",
           "years": "2003",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         }
       ],
@@ -188811,7 +188818,7 @@
           "player": "Hamed Haddadi",
           "years": "2013–2014, 2015–2016, 2016–2017, 2017–2018, 2020–2023",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -190992,7 +190999,7 @@
           "player": "Jarell Eddie",
           "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -193787,7 +193794,7 @@
           "player": "Hamed Haddadi",
           "years": "2016, 2017",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -195075,7 +195082,7 @@
           "player": "Hamed Haddadi",
           "years": "2019",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -209090,7 +209097,7 @@
           "player": "Jarell Eddie",
           "years": "2022–2023",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         }
       ],
@@ -214282,7 +214289,7 @@
           "player": "Jarell Eddie",
           "years": "2022",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -222517,7 +222524,7 @@
           "player": "Hamed Haddadi",
           "years": "2007–2008",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         }
       ],
@@ -229313,7 +229320,7 @@
           "player": "Hamed Haddadi",
           "years": "2004",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         }
       ],
@@ -229371,7 +229378,7 @@
           "player": "Hamed Haddadi",
           "years": "2011",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         }
       ],
@@ -229429,7 +229436,7 @@
           "player": "Hamed Haddadi",
           "years": "2013",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -229494,7 +229501,7 @@
           "player": "Hamed Haddadi",
           "years": "2019, 2024–2025",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         },
         {
@@ -229548,18 +229555,18 @@
         }
       ]
     },
-    "Esteghlal BC": {
-      "club": "Esteghlal BC",
-      "city": "",
+    "Esteghlal Tehran BC": {
+      "club": "Esteghlal Tehran BC",
+      "city": "Tehran",
       "state": "",
-      "country": "",
+      "country": "Iran",
       "count": 1,
       "roster": [
         {
           "player": "Hamed Haddadi",
           "years": "2025–present",
           "status": "overseas_active",
-          "last_team": "Esteghlal BC",
+          "last_team": "Esteghlal Tehran BC",
           "nationality": "Iran"
         }
       ],
@@ -235192,7 +235199,7 @@
           "player": "Jarell Eddie",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         },
         {
@@ -240521,7 +240528,65 @@
           "player": "Jarell Eddie",
           "years": "2026",
           "status": "overseas_active",
-          "last_team": "El Calor de Cancún",
+          "last_team": "Al-Karamah SC",
+          "nationality": "United States"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Austin Spurs",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Windy City Bulls",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Fenerbahçe",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Murcia",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Peristeri",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "SIG Strasbourg",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Santeros de Aguada",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "San Pablo Burgos",
+          "shared": 1
+        }
+      ]
+    },
+    "Al-Karamah SC": {
+      "club": "Al-Karamah SC",
+      "city": "",
+      "state": "",
+      "country": "",
+      "count": 1,
+      "roster": [
+        {
+          "player": "Jarell Eddie",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "Al-Karamah SC",
           "nationality": "United States"
         }
       ],

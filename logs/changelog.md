@@ -1,3 +1,19 @@
+## 2026-12-27 — incremental run
+
+- Players updated: **485** (1 new)
+- New teams discovered: **2**
+- Team moves detected: **3**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **1**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+- New teams: Al-Karamah SC, Esteghlal Tehran BC
+  - Jarell Eddie: El Calor de Cancún → Al-Karamah SC
+  - Jordan Loyd: Anadolu Efes → Olympiacos
+  - Gary Trent Jr.: Milwaukee Bucks → Portland Trail Blazers
+
 ## 2026-12-26 — incremental run
 
 - Players updated: **535** (1 new)
