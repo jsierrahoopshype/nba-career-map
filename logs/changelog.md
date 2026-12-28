@@ -1,3 +1,20 @@
+## 2026-12-28 — incremental run
+
+- Players updated: **507** (1 new)
+- New teams discovered: **1**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **2** (0 → overseas, 1 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+- New teams: Hyères-Toulon Var
+  - William Howard: Granada → JL Bourg
+  - Chucky Hepburn: Raptors 905 → Utah Jazz
+  - Chucky Hepburn: [overseas_active → nba_active]
+  - Davis Bertans: [overseas_active → retired]
+
 ## 2026-12-27 — incremental run
 
 - Players updated: **485** (1 new)

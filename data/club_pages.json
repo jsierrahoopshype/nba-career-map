@@ -1338,7 +1338,7 @@
         {
           "player": "Davis Bertans",
           "years": "2009",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         },
@@ -10524,7 +10524,7 @@
           "player": "William Howard",
           "years": "2019–2020",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -24351,7 +24351,7 @@
           "player": "William Howard",
           "years": "2022",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -27127,7 +27127,7 @@
         {
           "player": "Davis Bertans",
           "years": "2014–2016",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         },
@@ -30011,7 +30011,7 @@
         {
           "player": "Davis Bertans",
           "years": "2012–2014",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         },
@@ -30587,7 +30587,7 @@
         {
           "player": "Davis Bertans",
           "years": "2016–2017",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         },
@@ -33891,7 +33891,7 @@
           "player": "William Howard",
           "years": "2017–2019",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -34472,7 +34472,7 @@
           "player": "William Howard",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -35204,7 +35204,7 @@
           "player": "William Howard",
           "years": "2012–2014",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -36217,7 +36217,7 @@
           "player": "William Howard",
           "years": "2025",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         }
       ],
@@ -36244,6 +36244,11 @@
         },
         {
           "type": "club",
+          "name": "JL Bourg",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Rio Grande Valley Vipers",
           "shared": 2
         },
@@ -36255,11 +36260,6 @@
         {
           "type": "club",
           "name": "Baskonia",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Olympiacos",
           "shared": 2
         }
       ]
@@ -36716,7 +36716,7 @@
       "city": "Bourg-en-Bresse",
       "state": "",
       "country": "France",
-      "count": 22,
+      "count": 23,
       "roster": [
         {
           "player": "Adam Mokoka",
@@ -36866,6 +36866,13 @@
           "nationality": "United States"
         },
         {
+          "player": "William Howard",
+          "years": "2026–present",
+          "status": "overseas_active",
+          "last_team": "JL Bourg",
+          "nationality": "France"
+        },
+        {
           "player": "Zaccharie Risacher",
           "years": "2023–2024",
           "status": "nba_active",
@@ -36876,17 +36883,22 @@
       "related": [
         {
           "type": "club",
+          "name": "ASVEL",
+          "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Rio Grande Valley Vipers",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Idaho Stampede",
           "shared": 3
         },
         {
           "type": "club",
           "name": "Austin Spurs",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "ASVEL",
           "shared": 3
         },
         {
@@ -36901,18 +36913,13 @@
         },
         {
           "type": "club",
+          "name": "BCM Gravelines",
+          "shared": 3
+        },
+        {
+          "type": "club",
           "name": "Xinjiang",
           "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "U-BT Cluj-Napoca",
-          "shared": 3
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
-          "shared": 2
         }
       ]
     },
@@ -40699,7 +40706,7 @@
           "player": "William Howard",
           "years": "2020–2022",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -54661,9 +54668,9 @@
         },
         {
           "player": "Chucky Hepburn",
-          "years": "2025–2026, 2026–present",
-          "status": "overseas_active",
-          "last_team": "Raptors 905",
+          "years": "2025–2026",
+          "status": "nba_active",
+          "last_team": "Utah Jazz",
           "nationality": "United States"
         },
         {
@@ -56281,7 +56288,7 @@
         {
           "player": "Davis Bertans",
           "years": "2010",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         },
@@ -60548,7 +60555,7 @@
         },
         {
           "player": "Deonte Burton",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
           "last_team": "NLEX Road Warriors",
           "nationality": "United States"
@@ -69966,7 +69973,7 @@
       "city": "Salt Lake City",
       "state": "Utah",
       "country": "USA",
-      "count": 84,
+      "count": 85,
       "roster": [
         {
           "player": "Alec Burks",
@@ -70022,6 +70029,13 @@
           "years": "2018",
           "status": "retired",
           "last_team": "Sioux Falls Skyforce",
+          "nationality": "United States"
+        },
+        {
+          "player": "Chucky Hepburn",
+          "years": "2026–present",
+          "status": "nba_active",
+          "last_team": "Utah Jazz",
           "nationality": "United States"
         },
         {
@@ -70256,7 +70270,7 @@
         },
         {
           "player": "Kobe Bufkin",
-          "years": "2026–present",
+          "years": "2026",
           "status": "nba_active",
           "last_team": "Utah Jazz",
           "nationality": "United States"
@@ -70523,7 +70537,7 @@
           "player": "William Howard",
           "years": "2019",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -72545,7 +72559,7 @@
         {
           "player": "Davis Bertans",
           "years": "2010–2012",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         },
@@ -74934,7 +74948,7 @@
           "player": "William Howard",
           "years": "2024",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         }
       ],
@@ -87482,7 +87496,7 @@
       "city": "HyèresandToulon",
       "state": "",
       "country": "France",
-      "count": 7,
+      "count": 6,
       "roster": [
         {
           "player": "Alexis Ajinca",
@@ -87525,13 +87539,6 @@
           "status": "overseas_active",
           "last_team": "Anadolu Efes",
           "nationality": "France"
-        },
-        {
-          "player": "William Howard",
-          "years": "2015–2017",
-          "status": "overseas_active",
-          "last_team": "Granada",
-          "nationality": "France"
         }
       ],
       "related": [
@@ -87542,22 +87549,7 @@
         },
         {
           "type": "club",
-          "name": "ASVEL",
-          "shared": 2
-        },
-        {
-          "type": "club",
           "name": "Pau-Orthez",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "BCM Gravelines",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Nanterre 92",
           "shared": 2
         },
         {
@@ -87567,12 +87559,27 @@
         },
         {
           "type": "club",
-          "name": "Rio Grande Valley Vipers",
+          "name": "Baskonia",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Baskonia",
+          "name": "Idaho Stampede",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Rockford Lightning",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Real Madrid",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Yakima Sun Kings",
           "shared": 1
         }
       ]
@@ -98101,9 +98108,9 @@
         },
         {
           "player": "William Howard",
-          "years": "2025–present",
+          "years": "2025–2026",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         },
         {
@@ -155155,7 +155162,7 @@
         },
         {
           "player": "Rondae Hollis-Jefferson",
-          "years": "2026–present",
+          "years": "2026",
           "status": "overseas_active",
           "last_team": "TNT Tropang 5G",
           "nationality": "American / Jordanian"
@@ -163419,7 +163426,7 @@
         {
           "player": "Davis Bertans",
           "years": "2024–present",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         },
@@ -178138,7 +178145,7 @@
           "player": "William Howard",
           "years": "2014–2015",
           "status": "overseas_active",
-          "last_team": "Granada",
+          "last_team": "JL Bourg",
           "nationality": "France"
         }
       ],
@@ -200500,7 +200507,7 @@
         {
           "player": "Davis Bertans",
           "years": "2007–2008",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         }
@@ -200558,7 +200565,7 @@
         {
           "player": "Davis Bertans",
           "years": "2008–2010",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         }
@@ -200616,7 +200623,7 @@
         {
           "player": "Davis Bertans",
           "years": "2009",
-          "status": "overseas_active",
+          "status": "retired",
           "last_team": "Dubai Basketball",
           "nationality": "Latvia"
         }
@@ -300493,6 +300500,64 @@
         {
           "type": "club",
           "name": "Azovmash Mariupol",
+          "shared": 1
+        }
+      ]
+    },
+    "Hyères-Toulon Var": {
+      "club": "Hyères-Toulon Var",
+      "city": "",
+      "state": "",
+      "country": "",
+      "count": 1,
+      "roster": [
+        {
+          "player": "William Howard",
+          "years": "2015–2017",
+          "status": "overseas_active",
+          "last_team": "JL Bourg",
+          "nationality": "France"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Rio Grande Valley Vipers",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Salt Lake City Stars",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Joventut Badalona",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "ASVEL",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Limoges CSP",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "BCM Gravelines",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Le Mans Sarthe",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Valvi Girona",
           "shared": 1
         }
       ]
