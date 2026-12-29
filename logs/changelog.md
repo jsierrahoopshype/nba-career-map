@@ -1,3 +1,18 @@
+## 2026-12-29 — incremental run
+
+- Players updated: **544** (1 new)
+- New teams discovered: **1**
+- Team moves detected: **1**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **1** (1 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+- New teams: South Bay Lakers / Coachella Valley Lakers
+  - Drew Peterson: Chicago Bulls → Windy City Bulls
+  - Drew Peterson: [nba_active → overseas_active]
+
 ## 2026-12-28 — incremental run
 
 - Players updated: **507** (1 new)
