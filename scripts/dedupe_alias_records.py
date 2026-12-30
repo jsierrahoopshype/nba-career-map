@@ -111,7 +111,7 @@ def compatible(a: dict, b: dict) -> tuple[bool, str]:
     """
     if not same_person(a["player"], b["player"])[0]:
         # Both may answer to one article and still be two people: the two
-        # Freddie Lewises, born twenty-two years apart, have the same career in
+        # Freddie Lewises, born twenty-two years apart, had the same career in
         # both rows because one of them was copied from the other.
         return False, f"{a['player']} is not {b['player']}"
     sa, sb = _stints(a), _stints(b)

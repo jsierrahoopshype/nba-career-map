@@ -1,3 +1,15 @@
+## 2026-12-30 — single run
+
+- Players updated: **2** (0 new)
+- New teams discovered: **1**
+- Team moves detected: **0**
+- Detected-but-not-new stints held back: **1**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 34  ✅ queue complete (2 queued)
+- New teams: Meriden
+
 ## 2026-12-30 — alias-dedupe run
 
 - Players updated: **7** (0 new)

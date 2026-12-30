@@ -1,7 +1,7 @@
 {
   "note": "Curated Wikipedia articles for players whose name resolves to a namesake. `overrides` is what the pipeline uses and is written only by scripts/resolve_player_urls.py: either after Wikidata confirmed the article (P106 = Q3665646 and a birth year within 1 of the NBA birth date), or, for an entry staged under `human_verified`, after Wikipedia confirmed the article exists and is not a disambiguation page. `human_verified` entries are a person's decision (`verified_by` names who) and skip the Wikidata test; the pipeline ignores them until they are written through. `candidates` are un-verified guesses from Wikipedia's naming conventions: the resolver tries them first, the pipeline ignores them. See scripts/player_urls.py.",
   "verified_by": "scripts/resolve_player_urls.py",
-  "generated": "2026-11-25",
+  "generated": "2026-12-30",
   "overrides": {
     "AJ Green": {
       "wikipedia_url": "https://en.wikipedia.org/wiki/A._J._Green_(basketball)",
@@ -1059,6 +1059,23 @@
       "verified": "2026-09-25",
       "verified_by": "P106 = Q3665646 and a birth year within 1 of the NBA birth date",
       "rechecked": "2026-11-25"
+    },
+    "Freddie Lewis (1921)": {
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fred_Lewis_(basketball,_born_1921)",
+      "wikidata_id": "Q3564981",
+      "wikidata_label": "Fred Lewis",
+      "wikidata_description": "American basketball player-coach (1921-1994)",
+      "wikidata_birth_date": "1921-01-06",
+      "nba_birth_date": "",
+      "replaces": "https://en.wikipedia.org/wiki/Freddie_Lewis",
+      "replaces_wikidata_id": "",
+      "requested_url": "https://en.wikipedia.org/wiki/Fred_Lewis_(basketball,_born_1921)",
+      "verified": "2026-12-30",
+      "verified_by": "jorge",
+      "human_verified": true,
+      "warnings": [
+        "no NBA birth date to check the item against"
+      ]
     },
     "Gary Clark": {
       "wikipedia_url": "https://en.wikipedia.org/wiki/Gary_Clark_(basketball)",
