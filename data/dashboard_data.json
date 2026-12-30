@@ -1,6 +1,6 @@
 {
   "generated_from": "data/players/nba_players_careers.json",
-  "player_count": 5205,
+  "player_count": 5198,
   "where_are_they_now": [
     {
       "player": "AJ Lawson",
@@ -2068,12 +2068,6 @@
     },
     {
       "player": "Jermaine Samuels",
-      "current_team": "Scaligera Verona",
-      "country": "Italy",
-      "last_updated": "2026-12-16"
-    },
-    {
-      "player": "Jermaine Samuels Jr.",
       "current_team": "Scaligera Verona",
       "country": "Italy",
       "last_updated": "2026-12-30"
@@ -5221,26 +5215,6 @@
       "status": "retired"
     },
     {
-      "player": "Walt Lemon Jr.",
-      "country_count": 12,
-      "stint_count": 20,
-      "countries": [
-        "Hungary",
-        "Germany",
-        "USA",
-        "Turkey",
-        "Greece",
-        "Israel",
-        "Tunisia",
-        "Canada",
-        "Dominican Republic",
-        "Mexico",
-        "Qatar",
-        "China"
-      ],
-      "status": "overseas_active"
-    },
-    {
       "player": "Walter Lemon Jr",
       "country_count": 12,
       "stint_count": 20,
@@ -5338,6 +5312,25 @@
         "Taiwan"
       ],
       "status": "overseas_active"
+    },
+    {
+      "player": "Luis Flores",
+      "country_count": 11,
+      "stint_count": 28,
+      "countries": [
+        "USA",
+        "Italy",
+        "Dominican Republic",
+        "Greece",
+        "Israel",
+        "Venezuela",
+        "Russia",
+        "Ukraine",
+        "Spain",
+        "Finland",
+        "Mexico"
+      ],
+      "status": "retired"
     }
   ],
   "teams_by_alltime_nba_alumni": [
@@ -5347,11 +5340,11 @@
     },
     {
       "team": "Rio Grande Valley Vipers",
-      "players": 152
+      "players": 151
     },
     {
       "team": "Texas Legends",
-      "players": 132
+      "players": 131
     },
     {
       "team": "Baskonia",
@@ -5378,12 +5371,12 @@
       "players": 111
     },
     {
-      "team": "Raptors 905",
+      "team": "Santa Cruz Warriors",
       "players": 107
     },
     {
-      "team": "Santa Cruz Warriors",
-      "players": 107
+      "team": "Raptors 905",
+      "players": 106
     },
     {
       "team": "Olympiacos",
@@ -5391,15 +5384,11 @@
     },
     {
       "team": "Austin Spurs",
-      "players": 101
+      "players": 100
     },
     {
       "team": "Maccabi Tel Aviv",
       "players": 100
-    },
-    {
-      "team": "Fort Wayne Mad Ants",
-      "players": 99
     },
     {
       "team": "Quad City Thunder",
@@ -5408,6 +5397,10 @@
     {
       "team": "FC Barcelona",
       "players": 98
+    },
+    {
+      "team": "Fort Wayne Mad Ants",
+      "players": 97
     },
     {
       "team": "Real Madrid",
@@ -5438,15 +5431,15 @@
       "players": 89
     },
     {
-      "team": "Windy City Bulls",
-      "players": 87
-    },
-    {
       "team": "Fenerbahçe",
       "players": 86
     },
     {
       "team": "Memphis Hustle",
+      "players": 86
+    },
+    {
+      "team": "Windy City Bulls",
       "players": 86
     },
     {
@@ -5470,12 +5463,12 @@
       "players": 81
     },
     {
-      "team": "Maine Red Claws",
+      "team": "Virtus Bologna",
       "players": 81
     },
     {
-      "team": "Virtus Bologna",
-      "players": 81
+      "team": "Maine Red Claws",
+      "players": 80
     },
     {
       "team": "Virtus Roma",
@@ -5518,12 +5511,12 @@
       "players": 72
     },
     {
-      "team": "Canton Charge",
+      "team": "Grand Rapids Hoops",
       "players": 72
     },
     {
-      "team": "Grand Rapids Hoops",
-      "players": 72
+      "team": "Canton Charge",
+      "players": 71
     },
     {
       "team": "South Bay Lakers",
@@ -5590,10 +5583,6 @@
       "players": 60
     },
     {
-      "team": "Maine Celtics",
-      "players": 60
-    },
-    {
       "team": "PAOK Thessaloniki",
       "players": 60
     },
@@ -5610,6 +5599,10 @@
       "players": 59
     },
     {
+      "team": "Maine Celtics",
+      "players": 59
+    },
+    {
       "team": "Cleveland Charge",
       "players": 58
     },
@@ -5622,15 +5615,15 @@
       "players": 57
     },
     {
-      "team": "Hapoel Tel Aviv",
-      "players": 56
-    },
-    {
       "team": "Pallacanestro Cantù",
       "players": 56
     },
     {
       "team": "Austin Toros",
+      "players": 55
+    },
+    {
+      "team": "Hapoel Tel Aviv",
       "players": 55
     },
     {
@@ -5710,15 +5703,15 @@
       "players": 47
     },
     {
-      "team": "Motor City Cruise",
-      "players": 47
-    },
-    {
       "team": "UNICS",
       "players": 47
     },
     {
       "team": "Mets de Guaynabo",
+      "players": 46
+    },
+    {
+      "team": "Motor City Cruise",
       "players": 46
     },
     {
@@ -5794,15 +5787,15 @@
       "players": 40
     },
     {
-      "team": "Scaligera Verona",
-      "players": 40
-    },
-    {
       "team": "Brose Bamberg",
       "players": 39
     },
     {
       "team": "Panionios",
+      "players": 39
+    },
+    {
+      "team": "Scaligera Verona",
       "players": 39
     },
     {
@@ -6146,10 +6139,6 @@
       "players": 25
     },
     {
-      "team": "Shanxi Loongs",
-      "players": 25
-    },
-    {
       "team": "Sichuan Blue Whales",
       "players": 25
     },
@@ -6179,6 +6168,10 @@
     },
     {
       "team": "Pensacola Tornados",
+      "players": 24
+    },
+    {
+      "team": "Shanxi Loongs",
       "players": 24
     },
     {
@@ -6866,10 +6859,6 @@
       "players": 13
     },
     {
-      "team": "San Pablo Burgos",
-      "players": 13
-    },
-    {
       "team": "SeaHorses Mikawa",
       "players": 13
     },
@@ -6931,6 +6920,10 @@
     },
     {
       "team": "Pennsylvania ValleyDawgs",
+      "players": 12
+    },
+    {
+      "team": "San Pablo Burgos",
       "players": 12
     },
     {
@@ -7064,10 +7057,6 @@
     {
       "team": "Zadar",
       "players": 11
-    },
-    {
-      "team": "Al Arabi",
-      "players": 10
     },
     {
       "team": "Al-Ahli",
@@ -7228,6 +7217,10 @@
     {
       "team": "Taoyuan Taiwan Beer Leopards",
       "players": 10
+    },
+    {
+      "team": "Al Arabi",
+      "players": 9
     },
     {
       "team": "Al-Ittihad Jeddah",
@@ -7566,10 +7559,6 @@
       "players": 8
     },
     {
-      "team": "Ottawa BlackJacks",
-      "players": 8
-    },
-    {
       "team": "Petkim Spor",
       "players": 8
     },
@@ -7842,10 +7831,6 @@
       "players": 7
     },
     {
-      "team": "Mineros de Zacatecas",
-      "players": 7
-    },
-    {
       "team": "Mitteldeutscher BC",
       "players": 7
     },
@@ -7855,6 +7840,10 @@
     },
     {
       "team": "Olimpia de Venado Tuerto",
+      "players": 7
+    },
+    {
+      "team": "Ottawa BlackJacks",
       "players": 7
     },
     {
@@ -8142,6 +8131,10 @@
       "players": 6
     },
     {
+      "team": "Mineros de Zacatecas",
+      "players": 6
+    },
+    {
       "team": "New Jersey Shorecats",
       "players": 6
     },
@@ -8195,10 +8188,6 @@
     },
     {
       "team": "Real Estelí",
-      "players": 6
-    },
-    {
-      "team": "Rethymno Cretan Kings",
       "players": 6
     },
     {
@@ -8570,6 +8559,10 @@
       "players": 5
     },
     {
+      "team": "Rethymno Cretan Kings",
+      "players": 5
+    },
+    {
       "team": "Saga Ballooners",
       "players": 5
     },
@@ -8879,14 +8872,6 @@
     },
     {
       "team": "Club Rafael Barias",
-      "players": 4
-    },
-    {
-      "team": "Club San Carlos",
-      "players": 4
-    },
-    {
-      "team": "Crailsheim Merlins",
       "players": 4
     },
     {
@@ -9586,11 +9571,11 @@
       "players": 3
     },
     {
-      "team": "Club Africain",
+      "team": "Club Atlético Cordón",
       "players": 3
     },
     {
-      "team": "Club Atlético Cordón",
+      "team": "Club San Carlos",
       "players": 3
     },
     {
@@ -9611,6 +9596,10 @@
     },
     {
       "team": "Correbasket UAT",
+      "players": 3
+    },
+    {
+      "team": "Crailsheim Merlins",
       "players": 3
     },
     {
@@ -9654,10 +9643,6 @@
       "players": 3
     },
     {
-      "team": "EGIS Körmend",
-      "players": 3
-    },
-    {
       "team": "Edmonton Stingers",
       "players": 3
     },
@@ -9667,10 +9652,6 @@
     },
     {
       "team": "Entente Orléanaise",
-      "players": 3
-    },
-    {
-      "team": "Ezzahra Sports",
       "players": 3
     },
     {
@@ -10594,6 +10575,10 @@
       "players": 2
     },
     {
+      "team": "Club Africain",
+      "players": 2
+    },
+    {
       "team": "Club Atlético Olimpia",
       "players": 2
     },
@@ -10714,6 +10699,10 @@
       "players": 2
     },
     {
+      "team": "EGIS Körmend",
+      "players": 2
+    },
+    {
       "team": "ETHA Engomis",
       "players": 2
     },
@@ -10751,6 +10740,10 @@
     },
     {
       "team": "Espé Basket Châlons-en-Champagne",
+      "players": 2
+    },
+    {
+      "team": "Ezzahra Sports",
       "players": 2
     },
     {
@@ -10995,10 +10988,6 @@
     },
     {
       "team": "Israel Sabras",
-      "players": 2
-    },
-    {
-      "team": "Istanbulspor Beylikduzu",
       "players": 2
     },
     {
@@ -14503,6 +14492,10 @@
     },
     {
       "team": "Ironi Nahariyah",
+      "players": 1
+    },
+    {
+      "team": "Istanbulspor Beylikduzu",
       "players": 1
     },
     {
@@ -18197,17 +18190,6 @@
       ]
     },
     {
-      "team": "Shanxi Loongs",
-      "count": 5,
-      "players": [
-        "Hamidou Diallo",
-        "Lindell Wigginton",
-        "Petr Cornelie",
-        "Walt Lemon Jr.",
-        "Walter Lemon Jr"
-      ]
-    },
-    {
       "team": "Wisconsin Herd",
       "count": 5,
       "players": [
@@ -18386,6 +18368,16 @@
         "Grant Jerrett",
         "Jack Cooley",
         "Kevin Jones"
+      ]
+    },
+    {
+      "team": "Shanxi Loongs",
+      "count": 4,
+      "players": [
+        "Hamidou Diallo",
+        "Lindell Wigginton",
+        "Petr Cornelie",
+        "Walter Lemon Jr"
       ]
     },
     {
@@ -18640,15 +18632,6 @@
         "Alex Fudge",
         "Tyler Smith",
         "Vernon Carey"
-      ]
-    },
-    {
-      "team": "Scaligera Verona",
-      "count": 3,
-      "players": [
-        "Izaiah Brockington",
-        "Jermaine Samuels",
-        "Jermaine Samuels Jr."
       ]
     },
     {
@@ -19202,6 +19185,14 @@
       "players": [
         "Earl Clark",
         "Jalen Jones"
+      ]
+    },
+    {
+      "team": "Scaligera Verona",
+      "count": 2,
+      "players": [
+        "Izaiah Brockington",
+        "Jermaine Samuels"
       ]
     },
     {
@@ -20480,7 +20471,7 @@
     },
     {
       "country": "Italy",
-      "count": 50
+      "count": 49
     },
     {
       "country": "Japan",
@@ -20686,15 +20677,15 @@
   "countries_alltime_alumni": [
     {
       "country": "USA",
-      "players": 5130
+      "players": 5123
     },
     {
       "country": "Italy",
-      "players": 953
+      "players": 952
     },
     {
       "country": "Spain",
-      "players": 835
+      "players": 834
     },
     {
       "country": "France",
@@ -20702,23 +20693,23 @@
     },
     {
       "country": "Greece",
-      "players": 544
+      "players": 543
     },
     {
       "country": "Canada",
-      "players": 541
+      "players": 538
     },
     {
       "country": "Turkey",
-      "players": 531
+      "players": 530
     },
     {
       "country": "Israel",
-      "players": 471
+      "players": 470
     },
     {
       "country": "China",
-      "players": 448
+      "players": 447
     },
     {
       "country": "Puerto Rico",
@@ -20730,7 +20721,7 @@
     },
     {
       "country": "Germany",
-      "players": 302
+      "players": 301
     },
     {
       "country": "Australia",
@@ -20746,7 +20737,7 @@
     },
     {
       "country": "Mexico",
-      "players": 180
+      "players": 179
     },
     {
       "country": "Philippines",
@@ -20794,7 +20785,7 @@
     },
     {
       "country": "Dominican Republic",
-      "players": 65
+      "players": 64
     },
     {
       "country": "Iran",
@@ -20857,11 +20848,11 @@
       "players": 29
     },
     {
-      "country": "Qatar",
-      "players": 28
+      "country": "Latvia",
+      "players": 27
     },
     {
-      "country": "Latvia",
+      "country": "Qatar",
       "players": 27
     },
     {
@@ -20906,7 +20897,7 @@
     },
     {
       "country": "Hungary",
-      "players": 17
+      "players": 16
     },
     {
       "country": "Chile",
@@ -20937,15 +20928,15 @@
       "players": 9
     },
     {
-      "country": "Tunisia",
-      "players": 9
-    },
-    {
       "country": "Hong Kong",
       "players": 8
     },
     {
       "country": "Kazakhstan",
+      "players": 8
+    },
+    {
+      "country": "Tunisia",
       "players": 8
     },
     {
@@ -24166,6 +24157,17 @@
       "latest_stint_year": 2026
     },
     {
+      "team": "Shanxi Loongs",
+      "players": [
+        "Hamidou Diallo",
+        "Lindell Wigginton",
+        "Petr Cornelie",
+        "Walter Lemon Jr"
+      ],
+      "shared_franchise_pairs": [],
+      "latest_stint_year": 2026
+    },
+    {
       "team": "Sioux Falls Skyforce",
       "players": [
         "Dennis Smith",
@@ -24533,27 +24535,6 @@
           ],
           "shared_nba_franchises": [
             "Dallas Mavericks"
-          ],
-          "latest_stint_year": 2026
-        }
-      ],
-      "latest_stint_year": 2026
-    },
-    {
-      "team": "Scaligera Verona",
-      "players": [
-        "Izaiah Brockington",
-        "Jermaine Samuels",
-        "Jermaine Samuels Jr."
-      ],
-      "shared_franchise_pairs": [
-        {
-          "players": [
-            "Jermaine Samuels",
-            "Jermaine Samuels Jr."
-          ],
-          "shared_nba_franchises": [
-            "Houston Rockets"
           ],
           "latest_stint_year": 2026
         }
@@ -25267,6 +25248,15 @@
       "latest_stint_year": 2026
     },
     {
+      "team": "Scaligera Verona",
+      "players": [
+        "Izaiah Brockington",
+        "Jermaine Samuels"
+      ],
+      "shared_franchise_pairs": [],
+      "latest_stint_year": 2026
+    },
+    {
       "team": "Scarborough Shooting Stars",
       "players": [
         "Anthony Barber",
@@ -25624,30 +25614,6 @@
       ],
       "shared_franchise_pairs": [],
       "latest_stint_year": 2025
-    },
-    {
-      "team": "Shanxi Loongs",
-      "players": [
-        "Hamidou Diallo",
-        "Lindell Wigginton",
-        "Petr Cornelie",
-        "Walt Lemon Jr.",
-        "Walter Lemon Jr"
-      ],
-      "shared_franchise_pairs": [
-        {
-          "players": [
-            "Walter Lemon Jr",
-            "Walt Lemon Jr."
-          ],
-          "shared_nba_franchises": [
-            "Chicago Bulls",
-            "New Orleans Pelicans"
-          ],
-          "latest_stint_year": 2024
-        }
-      ],
-      "latest_stint_year": 2024
     },
     {
       "team": "Budućnost",
@@ -26623,21 +26589,6 @@
             "2002-2003",
             "2004-2005",
             "2013-2014"
-          ]
-        }
-      ]
-    },
-    {
-      "player": "Walt Lemon Jr.",
-      "teams": [
-        {
-          "team": "Fort Wayne Mad Ants",
-          "stints": 4,
-          "years": [
-            "2015–2016",
-            "2017–2018",
-            "2019–2020",
-            "2021–2022"
           ]
         }
       ]
@@ -38440,19 +38391,6 @@
       ]
     },
     {
-      "player": "Gary Trent Jr.",
-      "teams": [
-        {
-          "team": "Portland Trail Blazers",
-          "stints": 2,
-          "years": [
-            "2018–2021",
-            "2026–present"
-          ]
-        }
-      ]
-    },
-    {
       "player": "Geff Crompton",
       "teams": [
         {
@@ -44077,19 +44015,6 @@
       ]
     },
     {
-      "player": "Larry Nance Jr.",
-      "teams": [
-        {
-          "team": "Cleveland Cavaliers",
-          "stints": 2,
-          "years": [
-            "2018–2021",
-            "2025–26"
-          ]
-        }
-      ]
-    },
-    {
       "player": "Larry Owens",
       "teams": [
         {
@@ -49087,19 +49012,6 @@
       ]
     },
     {
-      "player": "Ron Harper Jr.",
-      "teams": [
-        {
-          "team": "Maine Celtics",
-          "stints": 2,
-          "years": [
-            "2024–2025",
-            "2025–2026"
-          ]
-        }
-      ]
-    },
-    {
       "player": "Ron Rowan",
       "teams": [
         {
@@ -51123,19 +51035,6 @@
     },
     {
       "player": "Tim Hardaway Jr",
-      "teams": [
-        {
-          "team": "New York Knicks",
-          "stints": 2,
-          "years": [
-            "2013–2015",
-            "2017–2019"
-          ]
-        }
-      ]
-    },
-    {
-      "player": "Tim Hardaway Jr.",
       "teams": [
         {
           "team": "New York Knicks",
@@ -55943,7 +55842,7 @@
         "state": "",
         "country": "Italy",
         "in_coords": true,
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-30"
       },
       {
         "player": "Jerome Robinson",
@@ -59526,20 +59425,11 @@
         "country": "USA",
         "in_coords": true,
         "last_updated": "2026-12-28"
-      },
-      {
-        "player": "Jermaine Samuels Jr.",
-        "current_team": "Scaligera Verona",
-        "city": "Verona",
-        "state": "",
-        "country": "Italy",
-        "in_coords": true,
-        "last_updated": "2026-12-30"
       }
     ],
     "coverage": {
-      "total": 711,
-      "in_coords": 637,
+      "total": 710,
+      "in_coords": 636,
       "missing_from_coords": 74,
       "missing_no_city": 31,
       "missing_city_absent_from_coords": 43,
@@ -59576,12 +59466,6 @@
       "from_team": "Granada",
       "to_team": "JL Bourg",
       "date": "2026-12-28"
-    },
-    {
-      "player": "Gary Trent Jr.",
-      "from_team": "Milwaukee Bucks",
-      "to_team": "Portland Trail Blazers",
-      "date": "2026-12-27"
     },
     {
       "player": "Jordan Loyd",
@@ -59845,6 +59729,12 @@
       "player": "Myles Powell",
       "from_team": "Scarborough Shooting Stars",
       "to_team": "Fujian Sturgeons",
+      "date": "2026-12-11"
+    },
+    {
+      "player": "Kevin Jones",
+      "from_team": "Sun Rockers Shibuya",
+      "to_team": "Ryukyu Golden Kings",
       "date": "2026-12-11"
     }
   ]
