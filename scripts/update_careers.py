@@ -118,6 +118,10 @@ def _is_slash_joined(team: str) -> bool:
     return bool(re.search(r"\S\s+/\s+\S", team or ""))
 
 
+# a name that ends in a son's suffix
+_SON = re.compile(r"\b(jr|ii|iii|iv)\.?\s*$", re.I)
+
+
 class Database:
     def __init__(self):
         players = load_json(CAREERS, [])
@@ -132,6 +136,8 @@ class Database:
         self.url_index: dict[str, str] = {}
         # exact article titles, suffix and all -- see owner_of_article
         self.article_index: dict[str, str] = {}
+        # names with the suffix kept: "Gary Trent Jr." is not "Gary Trent"
+        self.exact_index: dict[str, str] = {}
         for p in players:
             self._index(p)
 
@@ -169,6 +175,9 @@ class Database:
             k = normkey(key)
             if k:
                 self.norm_index.setdefault(k, name)
+            x = exact_article_key(key)
+            if x and _SON.search(key):
+                self.exact_index.setdefault(x, name)
         u = url_key(rec.get("wikipedia_url", ""))
         if u:
             self.url_index.setdefault(u, name)
@@ -187,14 +196,21 @@ class Database:
         return self.article_index.get(exact_article_key(title))
 
     def resolve_by_name(self, candidate: str) -> str | None:
-        """Existing player matching a candidate by normalized name, else None."""
-        return self.norm_index.get(normkey(candidate))
+        """Existing player matching a candidate by normalized name, else None.
+
+        A name with a suffix is looked up suffix and all first. normkey folds
+        Jr. away, so "Ron Harper Jr." answered with his father, the son looked
+        new, and he got a second record next to "Ron Harper Jr" (Dec 2026).
+        """
+        return (self.exact_index.get(exact_article_key(candidate))
+                or self.norm_index.get(normkey(candidate)))
 
     def resolve_canonical(self, canonical_title: str) -> str | None:
         """Existing player matching a resolved Wikipedia article (URL or name)."""
         if not canonical_title:
             return None
-        return (self.url_index.get(url_key(canonical_url(canonical_title)))
+        return (self.exact_index.get(exact_article_key(canonical_title))
+                or self.url_index.get(url_key(canonical_url(canonical_title)))
                 or self.norm_index.get(normkey(canonical_title)))
 
     # -- team locations -----------------------------------------------------
@@ -574,6 +590,11 @@ def right_article(db: "Database", name: str,
                          "reason": why, "tried": tried, "date": today()}
 
 
+def _same_birth_date(a: dict, b: dict) -> bool:
+    """Both records give a birth date, and it is the same one."""
+    return bool(a.get("birth_date")) and a.get("birth_date") == b.get("birth_date")
+
+
 def _is_open_stint(years: str) -> bool:
     y = str(years or "")
     return "present" in y.lower() or bool(re.search(r"[–\-]\s*$", y))
@@ -657,7 +678,10 @@ def merge_player(db: Database, name: str, client: WikipediaClient,
     if existing_name and canonical_title:
         held = db.by_name.get(existing_name, {})
         prev_title = title_from_url(held.get("wikipedia_url", "")) or existing_name
-        if not same_person(prev_title, canonical_title, strict_suffix=True)[0]:
+        # An article can also be renamed under the same man ("Jermaine Samuels"
+        # became "Jermaine Samuels Jr."): same birth date, same person.
+        if (not same_person(prev_title, canonical_title, strict_suffix=True)[0]
+                and not _same_birth_date(held, fresh)):
             existing_name = None
     if override_url and name in db.by_name:
         # The override says THIS record's article is that one, so the identity
@@ -832,7 +856,6 @@ def _by_status(db: Database, status: str) -> list[str]:
     return sorted(names, key=lambda n: db.by_name[n].get("last_updated", "0000-00-00"))
 
 
-_SON = re.compile(r"\b(jr|ii|iii|iv)\.?\s*$", re.I)
 
 
 def roster_record(db: Database, candidate: str, current_year: int) -> str | None:

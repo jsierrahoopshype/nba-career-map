@@ -1159,9 +1159,15 @@ def write_all_countries(players: list, out_dir: Path = COUNTRY_DIR) -> dict:
 #   "Herbert Jones", under the roster's spelling (scripts/merge_herb_jones.py).
 #   The record was folded into "Herbert Jones", which keeps "Herb Jones" as an
 #   alias.
+#
+#   player/jermaine-samuels-jr.html and player/walt-lemon-jr.html: each player
+#   had two records, one under the old name of his Wikipedia article and one
+#   under the new. They were folded into the older one (December 2026).
 REDIRECTS: dict[str, dict[str, str]] = {
     "country": {"england": "united-kingdom"},
-    "player": {"herb-jones": "herbert-jones"},
+    "player": {"herb-jones": "herbert-jones",
+               "jermaine-samuels-jr": "jermaine-samuels",
+               "walt-lemon-jr": "walter-lemon-jr"},
 }
 
 

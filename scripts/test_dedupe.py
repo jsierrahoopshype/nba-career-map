@@ -129,7 +129,7 @@ def test_a_son_on_a_roster_is_not_his_namesake():
                            "career_history": [{"team": "Golden State Warriors", "years": "2023–present"}]},
         "Michael Porter": {"player": "Michael Porter", "status": "nba_active",
                            "career_history": [{"team": "Brooklyn Nets", "years": "2025–present"}]}}
-    db.norm_index, db.url_index, db.article_index = {}, {}, {}
+    db.norm_index, db.url_index, db.article_index, db.exact_index = {}, {}, {}, {}
     for r in db.by_name.values():
         db._index(r)
     rec = lambda n: uc.roster_record(db, n, 2026)
@@ -141,8 +141,49 @@ def test_a_son_on_a_roster_is_not_his_namesake():
     print("test_a_son_on_a_roster_is_not_his_namesake PASS")
 
 
+def test_a_son_with_a_record_is_not_added_again():
+    """"Ron Harper Jr." on the Celtics roster got a second record next to
+    "Ron Harper Jr", because the name index answered with his father."""
+    import update_careers as uc
+    db = uc.Database.__new__(uc.Database)
+    db.by_name = {
+        "Ron Harper": {"player": "Ron Harper", "status": "retired",
+                       "wikipedia_url": "https://en.wikipedia.org/wiki/Ron_Harper",
+                       "career_history": [{"team": "Chicago Bulls", "years": "1994-1999"}]},
+        "Ron Harper Jr": {"player": "Ron Harper Jr", "status": "nba_active",
+                          "wikipedia_url": "https://en.wikipedia.org/wiki/Ron_Harper_Jr.",
+                          "career_history": [{"team": "Boston Celtics", "years": "2025–present"}]}}
+    db.norm_index, db.url_index, db.article_index, db.exact_index = {}, {}, {}, {}
+    for r in db.by_name.values():
+        db._index(r)
+    assert uc.roster_record(db, "Ron Harper Jr.", 2026) == "Ron Harper Jr"
+    assert db.resolve_canonical("Ron Harper Jr.") == "Ron Harper Jr"
+    assert db.resolve_by_name("Ron Harper") == "Ron Harper"
+    assert db.resolve_canonical("Ron Harper") == "Ron Harper"
+    assert uc.build_queue(db, "incremental", None, {"Ron Harper Jr."}) == ["Ron Harper Jr"]
+    # an article renamed under the same man; never a father and his son
+    assert uc._same_birth_date({"birth_date": "1998-11-13"}, {"birth_date": "1998-11-13"})
+    assert not uc._same_birth_date({"birth_date": "1964-01-20"}, {"birth_date": "2000-04-12"})
+    assert not uc._same_birth_date({}, {})
+    print("test_a_son_with_a_record_is_not_added_again PASS")
+
+
+def test_no_player_has_two_records():
+    """Names equal but for a dot, or one Jr. twice, are one man."""
+    from names import exact_article_key
+    path = Path(__file__).resolve().parent.parent / "data" / "players" / "nba_players_careers.json"
+    seen = {}
+    for p in json.loads(path.read_text(encoding="utf-8")):
+        k = exact_article_key(p["player"])
+        assert k not in seen, f"{p['player']!r} and {seen[k]!r}"
+        seen[k] = p["player"]
+    print("test_no_player_has_two_records PASS")
+
+
 if __name__ == "__main__":
     test_a_son_on_a_roster_is_not_his_namesake()
+    test_a_son_with_a_record_is_not_added_again()
+    test_no_player_has_two_records()
     test_normkey()
     test_geo()
     test_end_to_end()

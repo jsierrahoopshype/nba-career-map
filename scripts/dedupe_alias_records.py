@@ -49,6 +49,20 @@ FORCE_MERGE = (
     ("Walker Russell", "Walker Russell Sr"),
 )
 
+# One man with two rows since December 2026: the daily run took the Jr. on a
+# roster, or on a renamed article, for somebody new (fixed in update_careers).
+# The older key stays, because the quiz lists in index.html, the ledger and the
+# page address use it; the article is the newer row's.
+RENAMED = (
+    ("Gary Trent Jr", "Gary Trent Jr."),
+    ("Jaren Jackson Jr", "Jaren Jackson Jr."),
+    ("Larry Nance Jr", "Larry Nance Jr."),
+    ("Ron Harper Jr", "Ron Harper Jr."),
+    ("Tim Hardaway Jr", "Tim Hardaway Jr."),
+    ("Jermaine Samuels", "Jermaine Samuels Jr."),
+    ("Walter Lemon Jr", "Walt Lemon Jr."),
+)
+
 # Derrick Alston Sr has no bare record to merge into: he IS the only Derrick
 # Alston here, keyed with a suffix his article does not carry. The equivalent
 # of merging him is keying him the way every other single-record player is.
@@ -208,8 +222,8 @@ def _survivor(keys: list, article: str) -> str:
     return sorted(keys, key=lambda k: (-len(k.split()), len(k), k))[0]
 
 
-def _merge(db, article: str, keys: list) -> dict:
-    keep = _survivor(keys, article)
+def _merge(db, article: str, keys: list, keep: str | None = None) -> dict:
+    keep = keep or _survivor(keys, article)
     rec = db.by_name[keep]
     dropped = [k for k in keys if k != keep]
 
@@ -267,6 +281,11 @@ def forced(db) -> list:
         if keep in db.by_name and drop in db.by_name:
             out.append({"article": keep, "players": sorted([keep, drop]),
                         "why": "decided by hand", "keep": keep})
+    for keep, drop in RENAMED:
+        if keep in db.by_name and drop in db.by_name:
+            out.append({"article": title_from_url(db.by_name[drop]["wikipedia_url"]),
+                        "players": sorted([keep, drop]),
+                        "why": "one man, two rows", "keep": keep})
     return out
 
 
@@ -304,15 +323,16 @@ def main() -> int:
         if args.apply:
             return 2
     ready, blocked = groups(players, report)
-    ready = forced(db) + ready
+    by_hand = forced(db)
+    taken = {k for g in by_hand for k in g["players"]}
+    ready = by_hand + [g for g in ready if not taken & set(g["players"])]
 
     merged = []
     for g in ready:
-        merged.append(_merge(db, g["article"], g["players"]) if args.apply
-                      else {"article": g["article"], "kept":
-                            _survivor(g["players"], g["article"]),
-                            "dropped": [k for k in g["players"]
-                                        if k != _survivor(g["players"], g["article"])]})
+        keep = g.get("keep") or _survivor(g["players"], g["article"])
+        merged.append(_merge(db, g["article"], g["players"], keep) if args.apply
+                      else {"article": g["article"], "kept": keep,
+                            "dropped": [k for k in g["players"] if k != keep]})
     for g, row in zip(ready, merged):
         print(f"{row['kept']!r} <- {', '.join(repr(d) for d in row['dropped'])}"
               f"   [{g['article']}: {g['why']}]"
