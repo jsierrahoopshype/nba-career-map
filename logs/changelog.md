@@ -1,3 +1,17 @@
+## 2026-12-30 — incremental run
+
+- Players updated: **483** (1 new)
+- New teams discovered: **0**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **0** (0 → overseas, 0 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New players: Walt Lemon Jr.
+  - Omer Yurtseven: Rio Grande Valley Vipers → PAOK Thessaloniki
+  - Colby Jones: Memphis Hustle → Altiri Chiba
+
 ## 2026-12-29 — incremental run
 
 - Players updated: **544** (1 new)
