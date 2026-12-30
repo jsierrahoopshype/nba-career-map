@@ -49177,12 +49177,12 @@
         },
         {
           "type": "club",
-          "name": "Oshkosh All-Stars",
+          "name": "Indianapolis Kautskys",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Indianapolis Kautskys",
+          "name": "Oshkosh All-Stars",
           "shared": 1
         },
         {
@@ -55828,12 +55828,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 1
         },
         {
@@ -58148,7 +58148,7 @@
       "city": "Sheboygan",
       "state": "Wisconsin",
       "country": "USA",
-      "count": 26,
+      "count": 27,
       "roster": [
         {
           "player": "Al Lucas",
@@ -58211,6 +58211,13 @@
           "years": "1943-1944",
           "status": "retired",
           "last_team": "Waterloo Hawks",
+          "nationality": "United States"
+        },
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1946–1948, 1947–1948",
+          "status": "retired",
+          "last_team": "Washington Capitols",
           "nationality": "United States"
         },
         {
@@ -58337,12 +58344,17 @@
         {
           "type": "club",
           "name": "Baltimore Bullets (1944–1954)",
-          "shared": 6
+          "shared": 7
         },
         {
           "type": "club",
           "name": "Waterloo Hawks",
           "shared": 4
+        },
+        {
+          "type": "club",
+          "name": "Washington Capitols",
+          "shared": 3
         },
         {
           "type": "club",
@@ -58356,22 +58368,17 @@
         },
         {
           "type": "club",
-          "name": "Washington Capitols",
-          "shared": 2
-        },
-        {
-          "type": "club",
           "name": "Chicago Stags",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Toronto Huskies",
+          "name": "Indianapolis Jets",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Chicago American Gears",
+          "name": "Toronto Huskies",
           "shared": 2
         }
       ]
@@ -58381,7 +58388,7 @@
       "city": "Washington",
       "state": "D.C.",
       "country": "USA",
-      "count": 46,
+      "count": 47,
       "roster": [
         {
           "player": "Al Lujack",
@@ -58539,6 +58546,13 @@
           "last_team": "Boston Celtics",
           "nationality": "United States",
           "all_star_count": 2
+        },
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1951–1952",
+          "status": "retired",
+          "last_team": "Washington Capitols",
+          "nationality": "United States"
         },
         {
           "player": "Gene Gillette",
@@ -58713,7 +58727,7 @@
         {
           "type": "club",
           "name": "Baltimore Bullets (1944–1954)",
-          "shared": 17
+          "shared": 18
         },
         {
           "type": "club",
@@ -58728,7 +58742,7 @@
         {
           "type": "club",
           "name": "Indianapolis Jets",
-          "shared": 4
+          "shared": 5
         },
         {
           "type": "club",
@@ -58742,12 +58756,12 @@
         },
         {
           "type": "club",
-          "name": "Philadelphia Sphas",
+          "name": "Sheboygan Red Skins",
           "shared": 3
         },
         {
           "type": "club",
-          "name": "Cleveland Rebels",
+          "name": "Philadelphia Sphas",
           "shared": 3
         }
       ]
@@ -59013,7 +59027,7 @@
       "city": "Baltimore",
       "state": "Maryland",
       "country": "USA",
-      "count": 119,
+      "count": 120,
       "roster": [
         {
           "player": "Al McGuire",
@@ -59346,6 +59360,13 @@
           "last_team": "Boston Celtics",
           "nationality": "United States",
           "all_star_count": 2
+        },
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1948–1949",
+          "status": "retired",
+          "last_team": "Washington Capitols",
+          "nationality": "United States"
         },
         {
           "player": "Gene James",
@@ -59861,7 +59882,7 @@
         {
           "type": "club",
           "name": "Washington Capitols",
-          "shared": 17
+          "shared": 18
         },
         {
           "type": "club",
@@ -59870,12 +59891,12 @@
         },
         {
           "type": "club",
-          "name": "Providence Steamrollers",
-          "shared": 8
+          "name": "Indianapolis Jets",
+          "shared": 9
         },
         {
           "type": "club",
-          "name": "Indianapolis Jets",
+          "name": "Providence Steamrollers",
           "shared": 8
         },
         {
@@ -59890,12 +59911,12 @@
         },
         {
           "type": "club",
-          "name": "Philadelphia Sphas",
+          "name": "Sheboygan Red Skins",
           "shared": 7
         },
         {
           "type": "club",
-          "name": "Trenton Tigers",
+          "name": "Philadelphia Sphas",
           "shared": 7
         }
       ]
@@ -115875,7 +115896,7 @@
       "city": "Indianapolis",
       "state": "Indiana",
       "country": "USA",
-      "count": 22,
+      "count": 23,
       "roster": [
         {
           "player": "Andy Kostecka",
@@ -115903,6 +115924,13 @@
           "years": "1948",
           "status": "retired",
           "last_team": "Indianapolis Jets",
+          "nationality": "United States"
+        },
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1948",
+          "status": "retired",
+          "last_team": "Washington Capitols",
           "nationality": "United States"
         },
         {
@@ -116036,17 +116064,17 @@
         {
           "type": "club",
           "name": "Baltimore Bullets (1944–1954)",
-          "shared": 8
+          "shared": 9
         },
         {
           "type": "club",
           "name": "Washington Capitols",
-          "shared": 4
+          "shared": 5
         },
         {
           "type": "club",
           "name": "Indianapolis Kautskys",
-          "shared": 4
+          "shared": 5
         },
         {
           "type": "club",
@@ -116060,17 +116088,17 @@
         },
         {
           "type": "club",
+          "name": "Sheboygan Red Skins",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Chicago American Gears",
           "shared": 2
         },
         {
           "type": "club",
           "name": "Kansas City Hi-Spots",
-          "shared": 2
-        },
-        {
-          "type": "club",
-          "name": "Hammond Calumet Buccaneers",
           "shared": 2
         }
       ]
@@ -132177,7 +132205,7 @@
       "city": "Indianapolis",
       "state": "Indiana",
       "country": "USA",
-      "count": 13,
+      "count": 14,
       "roster": [
         {
           "player": "Arnie Risen",
@@ -132213,6 +132241,13 @@
           "years": "1947",
           "status": "retired",
           "last_team": "Minneapolis Lakers",
+          "nationality": "United States"
+        },
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1948",
+          "status": "retired",
+          "last_team": "Washington Capitols",
           "nationality": "United States"
         },
         {
@@ -132276,7 +132311,7 @@
         {
           "type": "club",
           "name": "Indianapolis Jets",
-          "shared": 4
+          "shared": 5
         },
         {
           "type": "club",
@@ -132290,27 +132325,27 @@
         },
         {
           "type": "club",
+          "name": "Sheboygan Red Skins",
+          "shared": 2
+        },
+        {
+          "type": "club",
           "name": "Hammond Calumet Buccaneers",
           "shared": 2
         },
         {
           "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Washington Capitols",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Indianapolis Olympians",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Sheboygan Red Skins",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Toronto Huskies",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Oshkosh All-Stars",
           "shared": 1
         }
       ]
@@ -142755,7 +142790,7 @@
       "city": "St. Louis",
       "state": "Missouri",
       "country": "USA",
-      "count": 24,
+      "count": 23,
       "roster": [
         {
           "player": "Bernie Fryer",
@@ -142783,13 +142818,6 @@
           "years": "1975-1976",
           "status": "retired",
           "last_team": "Boston Celtics",
-          "nationality": "United States"
-        },
-        {
-          "player": "Freddie Lewis (1921)",
-          "years": "1974-1976",
-          "status": "retired",
-          "last_team": "Indiana Pacers",
           "nationality": "United States"
         },
         {
@@ -142947,7 +142975,7 @@
         {
           "type": "club",
           "name": "Memphis Sounds",
-          "shared": 3
+          "shared": 2
         },
         {
           "type": "club",
@@ -147107,12 +147135,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 2
         },
         {
@@ -149930,12 +149958,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 2
         },
         {
@@ -150758,7 +150786,7 @@
       "city": "Hartford",
       "state": "Connecticut",
       "country": "USA",
-      "count": 14,
+      "count": 15,
       "roster": [
         {
           "player": "Bob Hubbard",
@@ -150793,6 +150821,13 @@
           "years": "1949-1950",
           "status": "retired",
           "last_team": "Hartford Hurricanes",
+          "nationality": "United States"
+        },
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1950",
+          "status": "retired",
+          "last_team": "Washington Capitols",
           "nationality": "United States"
         },
         {
@@ -150863,7 +150898,7 @@
         {
           "type": "club",
           "name": "Baltimore Bullets (1944–1954)",
-          "shared": 4
+          "shared": 5
         },
         {
           "type": "club",
@@ -165893,12 +165928,12 @@
         },
         {
           "type": "club",
-          "name": "Oshkosh All-Stars",
+          "name": "Indianapolis Kautskys",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Indianapolis Kautskys",
+          "name": "Oshkosh All-Stars",
           "shared": 1
         },
         {
@@ -178587,12 +178622,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 2
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 2
         },
         {
@@ -183686,20 +183721,13 @@
       "city": "Memphis",
       "state": "Tennessee",
       "country": "USA",
-      "count": 7,
+      "count": 6,
       "roster": [
         {
           "player": "Chuck Williams",
           "years": "1974-1975",
           "status": "retired",
           "last_team": "Buffalo Braves",
-          "nationality": "United States"
-        },
-        {
-          "player": "Freddie Lewis (1921)",
-          "years": "1974",
-          "status": "retired",
-          "last_team": "Indiana Pacers",
           "nationality": "United States"
         },
         {
@@ -183741,12 +183769,12 @@
       "related": [
         {
           "type": "club",
-          "name": "Spirits of St. Louis",
-          "shared": 3
+          "name": "Kentucky Colonels",
+          "shared": 2
         },
         {
           "type": "club",
-          "name": "Kentucky Colonels",
+          "name": "Spirits of St. Louis",
           "shared": 2
         },
         {
@@ -186703,12 +186731,12 @@
         },
         {
           "type": "club",
-          "name": "Spirits of St. Louis",
+          "name": "Fabriano Basket",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Fabriano Basket",
+          "name": "Spirits of St. Louis",
           "shared": 1
         },
         {
@@ -188576,12 +188604,12 @@
         },
         {
           "type": "club",
-          "name": "Elmira Colonels",
+          "name": "Hartford Hurricanes",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Hartford Hurricanes",
+          "name": "Elmira Colonels",
           "shared": 1
         }
       ]
@@ -216032,12 +216060,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 1
         },
         {
@@ -216090,12 +216118,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 1
         },
         {
@@ -216130,13 +216158,20 @@
       "city": "Birmingham",
       "state": "Alabama",
       "country": "USA",
-      "count": 2,
+      "count": 3,
       "roster": [
         {
           "player": "Elmore Morgenthaler",
           "years": "1947",
           "status": "retired",
           "last_team": "Scranton Miners",
+          "nationality": "United States"
+        },
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1947",
+          "status": "retired",
+          "last_team": "Washington Capitols",
           "nationality": "United States"
         },
         {
@@ -216148,6 +216183,16 @@
         }
       ],
       "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Washington Capitols",
+          "shared": 1
+        },
         {
           "type": "club",
           "name": "Providence Steamrollers",
@@ -216165,28 +216210,18 @@
         },
         {
           "type": "club",
+          "name": "Sheboygan Red Skins",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Indianapolis Jets",
+          "shared": 1
+        },
+        {
+          "type": "club",
           "name": "Philadelphia Sphas",
           "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Mexico Aztecas",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Waterloo Hawks/Grand Rapids Hornets",
-          "shared": 1
-        },
-        {
-          "type": "club",
-          "name": "Sioux Falls Skyforce",
-          "shared": 0
-        },
-        {
-          "type": "club",
-          "name": "Rio Grande Valley Vipers",
-          "shared": 0
         }
       ]
     },
@@ -221289,6 +221324,64 @@
         }
       ]
     },
+    "Meriden": {
+      "club": "Meriden",
+      "city": "Meriden",
+      "state": "Connecticut",
+      "country": "USA",
+      "count": 1,
+      "roster": [
+        {
+          "player": "Freddie Lewis (1921)",
+          "years": "1950–1951",
+          "status": "retired",
+          "last_team": "Washington Capitols",
+          "nationality": "United States"
+        }
+      ],
+      "related": [
+        {
+          "type": "club",
+          "name": "Baltimore Bullets (1944–1954)",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Washington Capitols",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Sheboygan Red Skins",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Indianapolis Jets",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Hartford Hurricanes",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Indianapolis Kautskys",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Birmingham Skyhawks",
+          "shared": 1
+        },
+        {
+          "type": "club",
+          "name": "Sioux Falls Skyforce",
+          "shared": 0
+        }
+      ]
+    },
     "Indianapolis Kautskys / Jets": {
       "club": "Indianapolis Kautskys / Jets",
       "city": "Indianapolis",
@@ -223667,12 +223760,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 1
         },
         {
@@ -279344,12 +279437,12 @@
         },
         {
           "type": "club",
-          "name": "Waterloo Hawks",
+          "name": "Sheboygan Red Skins",
           "shared": 1
         },
         {
           "type": "club",
-          "name": "Sheboygan Red Skins",
+          "name": "Waterloo Hawks",
           "shared": 1
         },
         {

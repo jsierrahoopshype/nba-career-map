@@ -230,7 +230,7 @@ def test_one_article_does_not_make_two_players_one():
     """Cliff Robinson and Clifford Robinson resolve to the same title.
 
     They are two different players, and so are the two Freddie Lewises, whose
-    rows hold the same career only because one was copied from the other. A
+    rows held the same career until December 2026 because one was copied from the other. A
     shared article is a question, not an answer; the careers answer it.
     """
     records = [
