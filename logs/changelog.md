@@ -1,3 +1,41 @@
+## 2027-01-01 — full_overseas run
+
+- Players updated: **495** (0 new)
+- New teams discovered: **0**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **41** (0 → overseas, 41 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+  - Jules Bernard: Iowa Wolves → Wisconsin Herd
+  - Patrick Baldwin: Crvena Zvezda → ASVEL
+  - Isaiah Thomas: [overseas_active → retired]
+  - James Anderson: [overseas_active → retired]
+  - James Young: [overseas_active → retired]
+  - Jeff Ayres: [overseas_active → retired]
+  - Jeremy Evans: [overseas_active → retired]
+  - Jeremy Tyler: [overseas_active → retired]
+  - Jordan Sibert: [overseas_active → retired]
+  - Justin Harper: [overseas_active → retired]
+  - Justise Winslow: [overseas_active → retired]
+  - Keita Bates-Diop: [overseas_active → retired]
+  - Kent Bazemore: [overseas_active → retired]
+  - Lance Stephenson: [overseas_active → retired]
+  - Luis Montero: [overseas_active → retired]
+  - Malachi Richardson: [overseas_active → retired]
+  - Malcolm Thomas: [overseas_active → retired]
+  - Marcus Derrickson: [overseas_active → retired]
+  - Marcus Vinicius: [overseas_active → retired]
+  - Matt Mooney: [overseas_active → retired]
+  - Miroslav Raduljica: [overseas_active → retired]
+  - Noah Vonleh: [overseas_active → retired]
+  - Norvel Pelle: [overseas_active → retired]
+  - Ognjen Kuzmic: [overseas_active → retired]
+  - Okaro White: [overseas_active → retired]
+  - Walter Lemon Jr: [overseas_active → retired]
+  - Aaron Harrison: [overseas_active → retired]
+
 ## 2027-01-01 — incremental run
 
 - Players updated: **540** (0 new)
