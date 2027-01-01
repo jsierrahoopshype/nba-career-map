@@ -1,3 +1,37 @@
+## 2027-01-01 — incremental run
+
+- Players updated: **540** (0 new)
+- New teams discovered: **1**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **0**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **20** (0 → overseas, 20 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New teams: South Bay Lakers / Coachella Valley Lakers
+  - Kristaps Porzingis: Golden State Warriors → Washington Wizards
+  - Moses Moody: Golden State Warriors → Washington Wizards
+  - Bruce Brown: [nba_active → retired]
+  - Chris Boucher: [nba_active → retired]
+  - Christian Wood: [nba_active → retired]
+  - Delon Wright: [nba_active → retired]
+  - Emoni Bates: [nba_active → retired]
+  - Jalen Hood-Schifino: [nba_active → retired]
+  - James Johnson: [nba_active → retired]
+  - Kevin Love: [nba_active → retired]
+  - Lonzo Ball: [nba_active → retired]
+  - Markieff Morris: [nba_active → retired]
+  - Pat Connaughton: [nba_active → retired]
+  - Seth Curry: [nba_active → retired]
+  - Tristan Thompson: [nba_active → retired]
+  - Christian Eyenga: [overseas_active → retired]
+  - CJ Williams: [overseas_active → retired]
+  - Cliff Alexander: [overseas_active → retired]
+  - Cristiano Felicio: [overseas_active → retired]
+  - DaJuan Summers: [overseas_active → retired]
+  - Devyn Marble: [overseas_active → retired]
+  - Frank Kaminsky: [overseas_active → retired]
+
 ## 2026-12-31 — incremental run
 
 - Players updated: **517** (0 new)
