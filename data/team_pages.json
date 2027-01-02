@@ -32628,7 +32628,7 @@
           "years": "2025–2026",
           "stint_team": "Dallas Mavericks",
           "status": "nba_active",
-          "current_team": "Washington Wizards",
+          "current_team": "Golden State Warriors",
           "current_country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -36435,7 +36435,7 @@
         {
           "player": "Anthony Davis",
           "status": "nba_active",
-          "current_team": "Washington Wizards",
+          "current_team": "Golden State Warriors",
           "country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -47180,7 +47180,7 @@
           "player": "Vyacheslav Kravtsov",
           "years": "2012–13",
           "stint_team": "Detroit Pistons",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Borneo Hornbills",
           "current_country": "Indonesia",
           "nationality": "Ukrainian"
@@ -47272,8 +47272,8 @@
           "player": "Walter Sharpe",
           "years": "2008–09",
           "stint_team": "Detroit Pistons",
-          "status": "overseas_active",
-          "current_team": "Yulon Luxgen DinosYulon",
+          "status": "retired",
+          "current_team": "San José",
           "current_country": "",
           "nationality": "United States"
         },
@@ -48050,20 +48050,6 @@
           "nationality": "United States"
         },
         {
-          "player": "Vyacheslav Kravtsov",
-          "status": "overseas_active",
-          "current_team": "Borneo Hornbills",
-          "country": "Indonesia",
-          "nationality": "Ukrainian"
-        },
-        {
-          "player": "Walter Sharpe",
-          "status": "overseas_active",
-          "current_team": "Yulon Luxgen DinosYulon",
-          "country": "",
-          "nationality": "United States"
-        },
-        {
           "player": "Wendell Moore",
           "status": "overseas_active",
           "current_team": "Virtus Bologna",
@@ -48422,6 +48408,17 @@
           "current_country": "USA",
           "nationality": "United States",
           "all_star_count": 2
+        },
+        {
+          "player": "Anthony Davis",
+          "years": "2026–present",
+          "stint_team": "Golden State Warriors",
+          "status": "nba_active",
+          "current_team": "Golden State Warriors",
+          "current_country": "USA",
+          "nationality": "United States",
+          "all_star": true,
+          "all_star_count": 10
         },
         {
           "player": "Anthony Lamb",
@@ -49851,10 +49848,10 @@
         },
         {
           "player": "Draymond Green",
-          "years": "2012–present",
+          "years": "2012–2026",
           "stint_team": "Golden State Warriors",
           "status": "nba_active",
-          "current_team": "Golden State Warriors",
+          "current_team": "Washington Wizards",
           "current_country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -53353,7 +53350,7 @@
           "player": "Toney Douglas",
           "years": "2013–14",
           "stint_team": "Golden State Warriors",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Hapoel Galil Elyon",
           "current_country": "Israel",
           "nationality": "United States"
@@ -53846,6 +53843,15 @@
           "nationality": "American"
         },
         {
+          "player": "Draymond Green",
+          "status": "nba_active",
+          "current_team": "Washington Wizards",
+          "country": "USA",
+          "nationality": "United States",
+          "all_star": true,
+          "all_star_count": 4
+        },
+        {
           "player": "Eric Paschall",
           "status": "overseas_active",
           "current_team": "Bambitious Nara",
@@ -54156,13 +54162,6 @@
           "nationality": "Brazilian / American"
         },
         {
-          "player": "Toney Douglas",
-          "status": "overseas_active",
-          "current_team": "Hapoel Galil Elyon",
-          "country": "Israel",
-          "nationality": "United States"
-        },
-        {
           "player": "Trayce Jackson-Davis",
           "status": "nba_active",
           "current_team": "Toronto Raptors",
@@ -54191,8 +54190,8 @@
           "nationality": "United States"
         }
       ],
-      "roster_count": 609,
-      "alumni_count": 577,
+      "roster_count": 610,
+      "alumni_count": 578,
       "related": [
         {
           "type": "club",
@@ -58379,7 +58378,7 @@
           "player": "Toney Douglas",
           "years": "2012–13",
           "stint_team": "Houston Rockets",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Hapoel Galil Elyon",
           "current_country": "Israel",
           "nationality": "United States"
@@ -59262,13 +59261,6 @@
           "current_team": "Leones de Ponce",
           "country": "Puerto Rico",
           "nationality": "American / Lebanese"
-        },
-        {
-          "player": "Toney Douglas",
-          "status": "overseas_active",
-          "current_team": "Hapoel Galil Elyon",
-          "country": "Israel",
-          "nationality": "United States"
         },
         {
           "player": "Trevelin Queen",
@@ -68228,7 +68220,7 @@
           "player": "Travis Leslie",
           "years": "2011–12",
           "stint_team": "LA Clippers",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "CS Maristes",
           "current_country": "Lebanon",
           "nationality": "United States"
@@ -69077,13 +69069,6 @@
           "nationality": "United States"
         },
         {
-          "player": "Travis Leslie",
-          "status": "overseas_active",
-          "current_team": "CS Maristes",
-          "country": "Lebanon",
-          "nationality": "United States"
-        },
-        {
           "player": "Trentyn Flowers",
           "status": "overseas_active",
           "current_team": "BC Roma",
@@ -69420,7 +69405,7 @@
           "years": "2019–2025",
           "stint_team": "Los Angeles Lakers",
           "status": "nba_active",
-          "current_team": "Washington Wizards",
+          "current_team": "Golden State Warriors",
           "current_country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -74424,7 +74409,7 @@
         {
           "player": "Anthony Davis",
           "status": "nba_active",
-          "current_team": "Washington Wizards",
+          "current_team": "Golden State Warriors",
           "country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -77783,7 +77768,7 @@
           "player": "Toney Douglas",
           "years": "2016–17",
           "stint_team": "Memphis Grizzlies",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Hapoel Galil Elyon",
           "current_country": "Israel",
           "nationality": "United States"
@@ -78699,13 +78684,6 @@
           "nationality": "United States"
         },
         {
-          "player": "Toney Douglas",
-          "status": "overseas_active",
-          "current_team": "Hapoel Galil Elyon",
-          "country": "Israel",
-          "nationality": "United States"
-        },
-        {
           "player": "Tosan Evbuomwan",
           "status": "overseas_active",
           "current_team": "FC Barcelona",
@@ -78852,7 +78830,7 @@
         {
           "type": "club",
           "name": "Memphis Hustle",
-          "shared": 60
+          "shared": 59
         },
         {
           "type": "club",
@@ -81694,7 +81672,7 @@
           "player": "Toney Douglas",
           "years": "2014",
           "stint_team": "Miami Heat",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Hapoel Galil Elyon",
           "current_country": "Israel",
           "nationality": "United States"
@@ -82289,13 +82267,6 @@
           "status": "nba_active",
           "current_team": "Cleveland Cavaliers",
           "country": "USA",
-          "nationality": "United States"
-        },
-        {
-          "player": "Toney Douglas",
-          "status": "overseas_active",
-          "current_team": "Hapoel Galil Elyon",
-          "country": "Israel",
           "nationality": "United States"
         },
         {
@@ -91430,7 +91401,7 @@
           "years": "2012–2019",
           "stint_team": "New Orleans Hornets / New Orleans Pelicans",
           "status": "nba_active",
-          "current_team": "Washington Wizards",
+          "current_team": "Golden State Warriors",
           "current_country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -93660,7 +93631,7 @@
           "player": "Toney Douglas",
           "years": "2015–2016",
           "stint_team": "New Orleans Pelicans",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Hapoel Galil Elyon",
           "current_country": "Israel",
           "nationality": "United States"
@@ -93908,7 +93879,7 @@
         {
           "player": "Anthony Davis",
           "status": "nba_active",
-          "current_team": "Washington Wizards",
+          "current_team": "Golden State Warriors",
           "country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -94462,13 +94433,6 @@
           "current_team": "Hapoel Tel Aviv",
           "country": "Israel",
           "nationality": "Czech Republic"
-        },
-        {
-          "player": "Toney Douglas",
-          "status": "overseas_active",
-          "current_team": "Hapoel Galil Elyon",
-          "country": "Israel",
-          "nationality": "United States"
         },
         {
           "player": "Tony Snell",
@@ -99739,7 +99703,7 @@
           "player": "Toney Douglas",
           "years": "2009–2012",
           "stint_team": "New York Knicks",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Hapoel Galil Elyon",
           "current_country": "Israel",
           "nationality": "United States"
@@ -100590,13 +100554,6 @@
           "status": "nba_active",
           "current_team": "Miami Heat",
           "country": "USA",
-          "nationality": "United States"
-        },
-        {
-          "player": "Toney Douglas",
-          "status": "overseas_active",
-          "current_team": "Hapoel Galil Elyon",
-          "country": "Israel",
           "nationality": "United States"
         },
         {
@@ -119927,7 +119884,7 @@
           "player": "Vyacheslav Kravtsov",
           "years": "2013–14",
           "stint_team": "Phoenix Suns",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Borneo Hornbills",
           "current_country": "Indonesia",
           "nationality": "Ukrainian"
@@ -120702,13 +120659,6 @@
           "current_team": "Hapoel Tel Aviv",
           "country": "Israel",
           "nationality": "Serbian"
-        },
-        {
-          "player": "Vyacheslav Kravtsov",
-          "status": "overseas_active",
-          "current_team": "Borneo Hornbills",
-          "country": "Indonesia",
-          "nationality": "Ukrainian"
         },
         {
           "player": "Yuta Tabuse",
@@ -130465,7 +130415,7 @@
           "player": "Toney Douglas",
           "years": "2013",
           "stint_team": "Sacramento Kings",
-          "status": "overseas_active",
+          "status": "retired",
           "current_team": "Hapoel Galil Elyon",
           "current_country": "Israel",
           "nationality": "United States"
@@ -131419,13 +131369,6 @@
           "current_team": "Leones de Ponce",
           "country": "Puerto Rico",
           "nationality": "American / Lebanese"
-        },
-        {
-          "player": "Toney Douglas",
-          "status": "overseas_active",
-          "current_team": "Hapoel Galil Elyon",
-          "country": "Israel",
-          "nationality": "United States"
         },
         {
           "player": "Trey Lyles",
@@ -144177,10 +144120,10 @@
         },
         {
           "player": "Anthony Davis",
-          "years": "2026–present",
+          "years": "2026",
           "stint_team": "Washington Wizards",
           "status": "nba_active",
-          "current_team": "Washington Wizards",
+          "current_team": "Golden State Warriors",
           "current_country": "USA",
           "nationality": "United States",
           "all_star": true,
@@ -145463,6 +145406,17 @@
           "current_team": "Gießen 46ers",
           "current_country": "Germany",
           "nationality": "United States"
+        },
+        {
+          "player": "Draymond Green",
+          "years": "2026–present",
+          "stint_team": "Washington Wizards",
+          "status": "nba_active",
+          "current_team": "Washington Wizards",
+          "current_country": "USA",
+          "nationality": "United States",
+          "all_star": true,
+          "all_star_count": 4
         },
         {
           "player": "Drew Gooden",
@@ -149174,6 +149128,15 @@
           "nationality": "Canada"
         },
         {
+          "player": "Anthony Davis",
+          "status": "nba_active",
+          "current_team": "Golden State Warriors",
+          "country": "USA",
+          "nationality": "United States",
+          "all_star": true,
+          "all_star_count": 10
+        },
+        {
           "player": "Anzejs Pasecniks",
           "status": "overseas_active",
           "current_team": "Petkim Spor",
@@ -149793,8 +149756,8 @@
           "nationality": "Australia"
         }
       ],
-      "roster_count": 570,
-      "alumni_count": 537,
+      "roster_count": 571,
+      "alumni_count": 538,
       "related": [
         {
           "type": "club",

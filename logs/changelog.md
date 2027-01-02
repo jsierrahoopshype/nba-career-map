@@ -1,3 +1,21 @@
+## 2027-01-02 — incremental run
+
+- Players updated: **521** (0 new)
+- New teams discovered: **1**
+- Team moves detected: **2**
+- Detected-but-not-new stints held back: **1**
+- Logged signings retracted by the source: **0**
+- Club-name pairs held for review: **0**
+- Status changes: **4** (0 → overseas, 4 → retired)
+- Wikipedia requests: 650  ⚠️ budget exhausted — queue truncated, continues next run
+- New teams: San José
+  - Anthony Davis: Washington Wizards → Golden State Warriors
+  - Draymond Green: Golden State Warriors → Washington Wizards
+  - Toney Douglas: [overseas_active → retired]
+  - Travis Leslie: [overseas_active → retired]
+  - Vyacheslav Kravtsov: [overseas_active → retired]
+  - Walter Sharpe: [overseas_active → retired]
+
 ## 2027-01-01 — full_overseas run
 
 - Players updated: **495** (0 new)
